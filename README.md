@@ -4,10 +4,9 @@
 
 > 系统应用单独仓库（36 个系统应用 / 198,095 Java）：<https://github.com/ASHM2011/xtc-z9-system-apps>
 > System apps dedicated repository (36 system apps / 198,095 Java): <https://github.com/ASHM2011/xtc-z9-system-apps>
+>
 > 原始分区与未修改 dump 的姊妹仓库：<https://github.com/ASHM2011/xtc-z9-dump-raw>（private）
 > Companion raw-partition repository: <https://github.com/ASHM2011/xtc-z9-dump-raw> (private)
->
-> System apps dedicated repository: <https://github.com/ASHM2011/xtc-z9-system-apps>
 
 ---
 
