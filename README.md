@@ -143,7 +143,7 @@ awk -F'\t' 'NR>1 && $9 ~ /HIGH_ENT_RODATA|PROTECT_NAME|ZIP_AS_SO/{print $2,$6,$8
 
 ### 使用声明
 
-本仓库仅为个人设备研究、互操作性与安全分析归档。原始应用、商标与代码的版权归小天才及各第三方开发者所有；请勿用于侵权、未授权分发或商业用途，并遵守所在地法律。当前仓库为 GitHub private 仓库。
+本仓库仅为个人设备研究、互操作性与安全分析归档。原始应用、商标与代码的版权归小天才及各第三方开发者所有；请勿用于侵权、未授权分发或商业用途，并遵守所在地法律。当前仓库已在 GitHub 公开，可直接浏览与下载。
 
 ---
 
@@ -278,4 +278,4 @@ awk -F'\t' 'NR>1 && $9 ~ /HIGH_ENT_RODATA|PROTECT_NAME|ZIP_AS_SO/{print $2,$6,$8
 
 ### Legal notice
 
-This archive is for personal device research, interoperability, and security analysis only. All original applications, trademarks, and code belong to XTC and their respective developers. Do not use it for infringement, unauthorized redistribution, or commercial purposes; comply with your local laws. The repository is currently private on GitHub.
+This archive is for personal device research, interoperability, and security analysis only. All original applications, trademarks, and code belong to XTC and their respective developers. Do not use it for infringement, unauthorized redistribution, or commercial purposes; comply with your local laws. The repository is now public on GitHub for browsing and downloading.
