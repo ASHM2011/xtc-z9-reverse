@@ -1,0 +1,180 @@
+# CODE_MAP · com.qiwu.watch
+
+- 包名：`com.qiwu.watch`
+- 版本：`2.4.810` ｜ 应用名：小悟故事
+- 源码目录：`apps/com.qiwu.watch/sources`
+- java 文件数：4462
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.qiwu.watch.activity.LauncherActivity`
+
+### activity（102）
+- 导出：1，其中无权限保护：1
+- `com.yanzhenjie.permission.bridge.BridgeActivity`
+- `com.github.dfqin.grantor.PermissionActivity`
+- `com.lxj.xpopup.util.XPermission$PermissionActivity`
+- `com.centaurstech.tool.utils.UtilsSingleTaskTransActivity`
+- `com.centaurstech.tool.utils.UtilsSingleTopTransActivity`
+- `com.centaurstech.tool.utils.UtilsTransActivity`
+- `com.centaurstech.tool.utils.UtilsTransActivity4MainProcess`
+- `com.centaurstech.commondialog.util.DialogDelegateManager$DialogDelegateActivity`
+- `com.ztapp.antsdk.ChargeActivity`
+- `com.ztapp.antsdk.DiamondPayActivity`
+- `com.ztapp.antsdk.PayActivity`
+- `com.qiwu.watch.activity.WallPaperActivity`
+- `com.qiwu.watch.activity.DecorateActivity`
+- `com.qiwu.watch.activity.DollActivity`
+- `com.qiwu.watch.activity.ChatMoreActivity`
+- `com.qiwu.watch.activity.ShareMessageActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChoosePlotActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChooseEraActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChooseLocationActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChooseOccupationActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChoosePersonalityActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChooseGenderActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChooseNicknameActivity`
+- `com.qiwu.watch.activity.MyShareActivity`
+- `com.qiwu.watch.activity.ReadFunNewsActivity`
+- `com.qiwu.watch.activity.SchoolActivity`
+- `com.qiwu.watch.activity.SelectSchoolActivity`
+- `com.qiwu.watch.activity.SchoolHomeActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryHomeActivity`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryDetailActivity`
+- `com.qiwu.watch.activity.main.FreeActivity`
+- `com.qiwu.watch.activity.character.CharacterVoiceActivity`
+- `com.qiwu.watch.activity.character.CharacterSkinActivity`
+- `com.qiwu.watch.activity.character.CharacterAgeActivity`
+- `com.qiwu.watch.activity.character.CharacterTypeActivity`
+- `com.qiwu.watch.activity.character.CharacterNicknameActivity`
+- `com.qiwu.watch.activity.character.CharacterGenderActivity`
+- `com.qiwu.watch.activity.roles.RoleSquareActivity`
+- `com.qiwu.watch.activity.roles.RoleSelectActivity`
+- `com.qiwu.watch.activity.roles.RoleParamsActivity`
+- `com.qiwu.watch.activity.roles.RoleNicknameActivity`
+- `com.qiwu.watch.activity.roles.RoleGenderActivity`
+- `com.qiwu.watch.activity.roles.RoleDetailActivity`
+- `com.qiwu.watch.activity.roles.RoleCreateActivity`
+- `com.qiwu.watch.activity.guide.LabelSelectActivity`
+- `com.qiwu.watch.activity.CelebrityBookshelvesActivity`
+- `com.qiwu.watch.activity.TestActivity`
+- `com.qiwu.watch.activity.main.HomeActivity`
+- `com.qiwu.watch.activity.CardDetailActivity`
+- `com.qiwu.watch.activity.CardMarkActivity`
+- `com.qiwu.watch.activity.DefaultQrCodeActivity`
+- `com.qiwu.watch.activity.QrCodeActivity`
+- `com.qiwu.watch.activity.QrCodeAgreementActivity`
+- `com.qiwu.watch.activity.pay.XiaoXunPaymentActivity`
+- `com.qiwu.watch.activity.guide.StoryForegroundActivity`
+- `com.qiwu.watch.activity.guide.AgeSelectActivity`
+- `com.qiwu.watch.activity.guide.GenderSelectActivity`
+- `com.qiwu.watch.activity.ranking.AreaRankingActivity`
+- `com.qiwu.watch.activity.WorkEndingActivity`
+- `com.qiwu.watch.activity.region.AddressSelectActivity`
+- … 其余 42 个见 manifest.txt
+
+### service（2）
+- 导出：1，其中无权限保护：1
+- `com.centaurstech.tool.utils.MessengerUtils$ServerService` [exported] actions=messenger
+- `com.qiwu.watch.service.AppService`
+
+### receiver（1）
+- 导出：1，其中无权限保护：0
+- `com.centaurstech.tool.utils.ScreenUtils$ScreenOffAdminReceiver` [exported, perm=BIND_DEVICE_ADMIN] actions=DEVICE_ADMIN_ENABLED
+
+### provider（5）
+- 导出：1，其中无权限保护：1
+- `com.centaurstech.registry.RegistryContentProvider` [exported]
+- `androidx.startup.InitializationProvider`
+- `com.yanzhenjie.permission.FileProvider`
+- `me.jessyan.autosize.InitProvider`
+- `com.centaurstech.tool.utils.UtilsFileProvider`
+
+## 包结构（Top 25）
+- `g.e.a`：833
+- `com.qiwu.watch`：376
+- `com.bumptech.glide`：324
+- `g.a.a`：175
+- `com.efs.sdk`：154
+- `com.umeng.analytics`：150
+- `com.umeng.commonsdk`：128
+- `com.centaurstech.tool`：122
+- `com.google.android`：87
+- `g.e.b`：82
+- `com.iflytek.cloud`：72
+- `g.e.c`：62
+- `d.f.a`：54
+- `g.k.a`：51
+- `d.y`：50
+- `g.g.b`：48
+- `d.h.m`：46
+- `d.b.p`：44
+- `g.m.a`：44
+- `com.xtc.shareapi`：43
+- `androidx.fragment.app`：39
+- `i.a`：34
+- `d.p`：33
+- `g.c.a`：33
+- `androidx.appcompat.widget`：32
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.core.content.FileProvider`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.startup.InitializationProvider`
+- `com.bumptech.glide.load.resource.gif.GifBitmapProvider`
+- `com.bumptech.glide.manager.ConnectivityMonitor`
+- `com.bumptech.glide.manager.ConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitor`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.NullConnectivityMonitor`
+- `com.bumptech.glide.signature.AndroidResourceSignature`
+- `com.bumptech.glide.signature.ApplicationVersionSignature`
+- `com.bumptech.glide.signature.EmptySignature`
+- `com.bumptech.glide.signature.MediaStoreSignature`
+- `com.bumptech.glide.util.FixedPreloadSizeProvider`
+- `com.bumptech.glide.util.ViewPreloadSizeProvider`
+- `com.centaurstech.abstractaction.AudioRecordAction`
+- `com.centaurstech.audiorecordaction.AudioRecordHelper`
+- `com.centaurstech.audiorecordaction.SystemAudioRecordAction`
+- `com.centaurstech.qiwusession.AudioProvider`
+- `com.centaurstech.qiwusession.AudioRecordActionMapping`
+- `com.centaurstech.registry.RegistryContentProvider`
+- `com.centaurstech.tool.utils.ClipboardUtils`
+- `com.centaurstech.tool.utils.EncryptUtils`
+- `com.centaurstech.tool.utils.LocationUtils`
+- `com.centaurstech.tool.utils.ShellUtils`
+- `com.centaurstech.tool.utils.UtilsFileProvider`
+- `com.centaurstech.websocket.WebSocketKit`
+- `com.efs.sdk.base.processor.action.ILogEncryptAction`
+- `com.efs.sdk.base.protocol.record.AbsRecordLog`
+- `com.efs.sdk.memoryinfo.UMMemoryMonitor`
+- `com.efs.sdk.memoryinfo.UMMemoryMonitorApi`
+- `com.iflytek.cloud.DataUploader`
+- `com.iflytek.cloud.record.PcmRecorder`
+- `com.qiwu.watch.activity.OldPaymentInfoActivity`
+- `com.qiwu.watch.activity.PayResultActivity`
+- `com.qiwu.watch.activity.PaymentInfoActivity`
+- `com.qiwu.watch.activity.SignInNewActivity`
+- `com.qiwu.watch.activity.chat.PaymentSettingBean`
+- `com.qiwu.watch.activity.chat.progress.PayForVipDialog`
+- `com.qiwu.watch.activity.login.QrCodeLoginActivity`
+- `com.qiwu.watch.activity.pay.DefaultPaymentActivity`
+- `com.qiwu.watch.activity.pay.OldQrCodePayActivity`
+- `com.qiwu.watch.activity.pay.SanJiPaymentActivity`
+- `com.qiwu.watch.activity.pay.XiaoXunPaymentActivity`
+- `com.qiwu.watch.activity.signIn.SignInActivity`
+- `com.qiwu.watch.activity.signIn.SignInBean`
+- `com.qiwu.watch.activity.signIn.SignInRewardBean`
+- `com.qiwu.watch.activity.ugc.CoCreateStoryChooseLocationActivity`
+- `com.qiwu.watch.activity.xtc.PayAnnouncePageBean`
+- `com.qiwu.watch.activity.xtc.XtcPaymentInfoActivity`
+- `com.qiwu.watch.activity.xtc.XtcPaymentReminderActivity`
+- `com.qiwu.watch.activity.zhangyu.ZhangYuPayResultBean`
+- `com.qiwu.watch.activity.zhangyu.ZhangYuPaymentInfoActivity`
+- `com.qiwu.watch.activity.zhangyu.ZyPayManager`
+- `com.qiwu.watch.api.PayPageSettingEntity`
+- `com.qiwu.watch.api.PaymentEntity`
+- `com.qiwu.watch.api.ScanCodeLoginPageEntity`
+- `com.qiwu.watch.bean.DefaultPayBean`
+- `com.qiwu.watch.bean.PayBean`
+- `com.qiwu.watch.bean.SignInInfoBean`
+

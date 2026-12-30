@@ -1,0 +1,192 @@
+# CODE_MAP · com.netease.xtc.cloudmusic
+
+- 包名：`com.netease.xtc.cloudmusic`
+- 版本：`2.9.121` ｜ 应用名：网易云音乐
+- 源码目录：`apps/com.netease.xtc.cloudmusic/sources`
+- java 文件数：9666
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.netease.cloudmusic.wear.watch.loading.WatchLoadingActivity`
+
+### activity（76）
+- 导出：8，其中无权限保护：8
+- `com.netease.cloudmusic.abtest2.ABTestDebugActivity`
+- `com.netease.cloudmusic.iot.listentogether.debug.ListenTogetherDebugActivity`
+- `com.netease.cloudmusic.iot.listentogether.debug.LongLinkDebugTestActivity`
+- `com.netease.cloudmusic.wear.watch.ringtones.manage.RingtoneManageActivity`
+- `com.netease.cloudmusic.wear.watch.ringtones.page.RingtonePageActivity`
+- `com.netease.cloudmusic.wear.watch.skin.WatchPlayerSkinActivity`
+- `com.netease.cloudmusic.wear.watch.decoration.WatchDecorationActivity`
+- `com.netease.cloudmusic.wear.watch.setting.blacklist.WatchBlacklistActivity`
+- `com.netease.cloudmusic.wear.watch.task.view.WatchTaskCenterActivity`
+- `com.netease.cloudmusic.wear.watch.setting.rating.WatchContentPreferencesActivity`
+- `com.netease.cloudmusic.wear.watch.setting.report.view.WatchGorillaReportActivity` [exported]
+- `com.netease.cloudmusic.module.ringtones.RingtoneActivity` [exported]
+- `com.netease.cloudmusic.module.ringtones.MusicDownloadProgressActivity`
+- `com.netease.cloudmusic.wear.watch.debug.WatchDevAuthActivity`
+- `com.netease.cloudmusic.wear.watch.home.personal.modify.auth.WatchAuthActivity`
+- `com.netease.cloudmusic.wear.watch.home.personal.modify.picture.WatchPictureChooserActivity`
+- `com.netease.cloudmusic.wear.watch.home.personal.modify.ProfileModifyActivity`
+- `com.netease.cloudmusic.wear.watch.songlist.create.WatchAddToPlaylistActivity`
+- `com.netease.cloudmusic.wear.watch.setting.theme.WatchThemeChangeActivity`
+- `com.netease.cloudmusic.wear.watch.playlist.square.PlaylistSquareDetailActivity`
+- `com.netease.cloudmusic.wear.watch.player.playinglist.WatchMusicPlayingListActivity`
+- `com.netease.cloudmusic.wear.watch.playspeed.PlaySpeedActivity`
+- `com.netease.cloudmusic.wear.watch.timeoff.TimeOffActivity`
+- `com.netease.cloudmusic.wear.watch.dialog.WatchFakeWebActivity`
+- `com.netease.cloudmusic.wear.watch.daily_recommend.WatchDailyRecommendActivity`
+- `com.netease.cloudmusic.wear.watch.songlist.MySongListActivity`
+- `com.netease.cloudmusic.wear.watch.setting.feedback.view.WatchHelpCenterQaDetailActivity`
+- `com.netease.cloudmusic.wear.watch.setting.WatchPrivacyManagerActivity`
+- `com.netease.cloudmusic.wear.watch.setting.feedback.view.WatchHelpCenterActivity`
+- `com.netease.cloudmusic.wear.watch.setting.feedback.WatchFeedbackActivity`
+- `com.netease.cloudmusic.wear.watch.vip.pay.WatchPayEmptyActivity`
+- `com.netease.cloudmusic.wear.watch.listentogether.share.WatchLTShareHostActivity` [exported]
+- `com.netease.cloudmusic.wear.watch.listentogether.record.WatchLTRecordActivity`
+- `com.netease.cloudmusic.wear.watch.import.PlaylistImportActivity`
+- `com.netease.cloudmusic.wear.watch.vip.pay.WatchQRPayActivity`
+- `com.netease.cloudmusic.wear.watch.vip.pay.WatchPayActivity`
+- `com.netease.cloudmusic.wear.watch.vip.cashier.SvipUpgradeDaysActivity`
+- `com.netease.cloudmusic.wear.watch.vip.cashier.SvipCashierActivity`
+- `com.netease.cloudmusic.wear.watch.vip.packages.VipPackageActivity`
+- `com.netease.cloudmusic.wear.watch.vip.vipcenter.VipCenterActivity`
+- `com.netease.cloudmusic.wear.watch.vip.my.activity.VipMyActivity`
+- `com.netease.cloudmusic.wear.watch.local.WatchLocalMusicActivityWithTab`
+- `com.netease.cloudmusic.wear.watch.podcast.voice.WatchVoicePlayingListActivity`
+- `com.netease.cloudmusic.wear.watch.playlist.WatchPlaylistActivityWithTab`
+- `com.netease.cloudmusic.wear.watch.podcast.billboard.VoiceListChartActivity`
+- `com.netease.cloudmusic.wear.watch.podcast.voice.WatchVoiceActivity`
+- `com.netease.cloudmusic.wear.watch.podcast.WatchPodcastListActivity`
+- `com.netease.cloudmusic.wear.watch.podcast.favorite.WatchLikedVoiceActivity`
+- `com.netease.cloudmusic.wear.watch.local.WatchScanLocalMusicActivity`
+- `com.netease.cloudmusic.wear.watch.dialog.WatchTimeOutActivity`
+- `com.netease.cloudmusic.wear.watch.billboard.WatchBillBoardActivity`
+- `com.netease.cloudmusic.wear.watch.search.WatchSearchLoadingActivity`
+- `com.netease.cloudmusic.wear.watch.search.WatchSearchResultActivity`
+- `com.netease.cloudmusic.wear.watch.search.WatchSearchActivity`
+- `com.netease.cloudmusic.wear.watch.identify.IdentifyResultActivity`
+- `com.netease.cloudmusic.wear.watch.login.bindphone.WatchBindPhoneActivity`
+- `com.netease.cloudmusic.wear.watch.login.xtc.WatchXtcAccountSecurityActivity`
+- `com.netease.cloudmusic.wear.watch.login.xtc.WatchXtcPasswordActivity`
+- `com.netease.cloudmusic.wear.watch.account.WatchLoginActivity`
+- `com.netease.cloudmusic.wear.watch.setting.WatchSettingActivity`
+- … 其余 16 个见 manifest.txt
+
+### service（7）
+- 导出：3，其中无权限保护：3
+- `com.netease.android.extension.servicekeeper.service.ipc.server.IPCCommunicationAndroidService`
+- `com.kwai.koom.javaoom.monitor.analysis.HeapAnalysisService`
+- `com.netease.cloudmusic.module.player.playerutilmanager.xtc.XtcVoiceAssistantService` [exported]
+- `com.netease.cloudmusic.service.upgrade.LocalMusicTaskService`
+- `com.netease.cloudmusic.service.LocalMusicMatchService`
+- `com.netease.cloudmusic.service.PlayService` [exported] actions=PlayService
+- `com.netease.cloudmusic.service.VoiceControllerService` [exported] actions=VoiceControllerService
+
+### receiver（6）
+- 导出：4，其中无权限保护：3
+- `androidx.profileinstaller.ProfileInstallReceiver` [exported, perm=DUMP] actions=INSTALL_PROFILE
+- `com.xtc.system.music.notification.MusicNotificationReceiver`
+- `com.netease.cloudmusic.appwidget.provider.FmWidgetProvider` [exported] actions=APPWIDGET_UPDATE
+- `com.netease.cloudmusic.appwidget.provider.VinylWidgetProvider` [exported] actions=APPWIDGET_UPDATE
+- `com.netease.cloudmusic.receiver.AlarmAlertBroadcastReceiver`
+- `com.netease.cloudmusic.receiver.MediaButtonEventReceiver` [exported] actions=MEDIA_BUTTON
+
+### provider（7）
+- 导出：2，其中无权限保护：2
+- `org.xjy.android.treasure.provider.TreasureProvider`
+- `com.netease.cloudmusic.iot.IotProvider`
+- `com.netease.cloudmusic.iot.listentogether.longlink.LongLinkInitProvider`
+- `com.netease.cloudmusic.appwidget.provider.PlayerWidgetProvider` [exported]
+- `com.netease.cloudmusic.appwidget.provider.PlayerControlProvider` [exported]
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+
+## 包结构（Top 25）
+- `defpackage`：4622
+- `com.netease.cloudmusic`：1352
+- `kotlin.reflect.jvm`：813
+- `com.facebook.imagepipeline`：249
+- `com.netease.mam`：195
+- `com.xtc.shareapi`：102
+- `androidx.lifecycle`：93
+- `com.netease.mobsec`：92
+- `com.google.android`：87
+- `kotlin.jvm.internal`：86
+- `com.facebook.drawee`：81
+- `com.netease.nis`：79
+- `com.facebook.common`：79
+- `androidx.appcompat.widget`：74
+- `androidx.transition`：62
+- `androidx.core.view`：59
+- `androidx.annotation`：55
+- `okio`：50
+- `androidx.constraintlayout.solver`：47
+- `androidx.core.graphics`：47
+- `androidx.databinding`：46
+- `okhttp3`：41
+- `androidx.databinding.adapters`：39
+- `androidx.fragment.app`：38
+- `androidx.recyclerview.widget`：38
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderKt`
+- `androidx.lifecycle.ViewModelProviders`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.media.VolumeProviderCompatApi21`
+- `androidx.paging.AsyncPagedListDiffer`
+- `androidx.profileinstaller.ProfileInstallReceiver`
+- `androidx.profileinstaller.ProfileInstaller`
+- `androidx.profileinstaller.ProfileInstallerInitializer`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `androidx.startup.InitializationProvider`
+- `com.facebook.drawee.backends.pipeline.info.ImagePerfMonitor`
+- `com.facebook.drawee.generic.RootDrawable`
+- `com.facebook.imagepipeline.animated.factory.AnimatedFactoryProvider`
+- `com.facebook.imagepipeline.animated.impl.AnimatedDrawableBackendProvider`
+- `com.facebook.imagepipeline.bitmaps.PlatformBitmapFactoryProvider`
+- `com.facebook.imagepipeline.cache.NativeMemoryCacheTrimStrategy`
+- `com.facebook.imagepipeline.memory.BitmapCounterProvider`
+- `com.facebook.imagepipeline.memory.DefaultNativeMemoryChunkPoolParams`
+- `com.facebook.imagepipeline.memory.NativeMemoryChunk`
+- `com.facebook.imagepipeline.memory.NativeMemoryChunkPool`
+- `com.facebook.imagepipeline.nativecode.ImagePipelineNativeLoader`
+- `com.facebook.imagepipeline.nativecode.NativeBlurFilter`
+- `com.facebook.imagepipeline.nativecode.NativeFiltersLoader`
+- `com.facebook.imagepipeline.nativecode.NativeImageTranscoderFactory`
+- `com.facebook.imagepipeline.nativecode.NativeJpegTranscoder`
+- `com.facebook.imagepipeline.nativecode.NativeJpegTranscoderFactory`
+- `com.facebook.imagepipeline.nativecode.NativeJpegTranscoderSoLoader`
+- `com.facebook.imagepipeline.nativecode.NativeRoundingFilter`
+- `com.facebook.imagepipeline.nativecode.StaticWebpNativeLoader`
+- `com.facebook.infer.annotation.IgnoreAllocations`
+- `com.facebook.infer.annotation.NoAllocation`
+- `com.facebook.infer.annotation.SynchronizedCollection`
+- `com.facebook.soloader.NativeLibrary`
+- `com.google.webp.libwebpJNI`
+- `com.huawei.hms.update.provider.UpdateProvider`
+- `com.huawei.updatesdk.fileprovider.UpdateSdkFileProvider`
+- `com.kwai.koom.base.MonitorManager`
+- `com.kwai.koom.base.Monitor_ApplicationKt`
+

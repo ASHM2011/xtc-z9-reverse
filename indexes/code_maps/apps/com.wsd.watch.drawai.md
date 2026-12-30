@@ -1,0 +1,161 @@
+# CODE_MAP · com.wsd.watch.drawai
+
+- 包名：`com.wsd.watch.drawai`
+- 版本：`1.0.4` ｜ 应用名：小画家
+- 源码目录：`apps/com.wsd.watch.drawai/sources`
+- java 文件数：5731
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xsmt.module.main.ui.SplashActivity`
+
+### activity（51）
+- 导出：2，其中无权限保护：2
+- `com.lxj.xpopup.util.XPermission$PermissionActivity`
+- `com.xsmt.module.main.ui.SplashActivity` [exported] actions=MAIN
+- `com.xsmt.module.main.ui.MainActivity` [exported] actions=VIEW
+- `com.xsmt.module.main.ui.SleepActivity`
+- `com.xsmt.module.main.ui.RoomNewActivity`
+- `com.xsmt.module.main.ui.AvatarActivity`
+- `com.xsmt.module.main.ui.MyAchievementActivity`
+- `com.xsmt.module.main.SetVoiceActivity`
+- `com.xsmt.module.main.ui.StudyActivity`
+- `com.xsmt.module.main.ui.TimeMachineActivity`
+- `com.xsmt.module.main.ui.MyFriendsActivity`
+- `com.xsmt.module.main.ui.ReleaseActivity`
+- `com.xsmt.module.main.ui.paint.PaintLabelNewActivity`
+- `com.xsmt.module.main.ui.TimeListActivity`
+- `com.xsmt.module.main.ui.SearchResultActivity`
+- `com.xsmt.module.main.ui.SearchActivity`
+- `com.xsmt.module.main.ui.TestActivity`
+- `com.xsmt.module.main.ui.WebActivity`
+- `com.xsmt.module.main.ui.user.HeadImgActivity`
+- `com.xsmt.module.main.ui.vip.VipActivity`
+- `com.xsmt.module.main.ui.user.ResetLoginActivity`
+- `com.xsmt.module.main.ui.user.LoginActivity`
+- `com.xsmt.module.main.ui.work.WorkNoPubActivity`
+- `com.xsmt.module.main.ui.work.WorkMoreReviewActivity`
+- `com.xsmt.module.main.ui.work.WorkMoreLikeActivity`
+- `com.xsmt.module.main.ui.work.WorkInfoActivity`
+- `com.xsmt.module.main.ui.room.RoomInfoActivity`
+- `com.xsmt.module.main.ui.card.DrawCardPayActivity`
+- `com.xsmt.module.main.ui.card.DrawCardActivity`
+- `com.xsmt.module.main.ui.user.MyFollowActivity`
+- `com.xsmt.module.main.ui.MedalActivity`
+- `com.xsmt.module.main.ui.QuestionActivity`
+- `com.xsmt.module.main.ui.doing.DoingAwardWorkActivity`
+- `com.xsmt.module.main.ui.user.TaskActivity`
+- `com.xsmt.module.main.ui.user.UpdateNiceNameActivity`
+- `com.xsmt.module.main.ui.vip.VipTipActivity`
+- `com.xsmt.module.main.ui.vip.VipPayActivity`
+- `com.xsmt.module.main.ui.card.ExchangeCardActivity`
+- `com.xsmt.module.main.ui.user.SkinActivity`
+- `com.xsmt.module.main.ui.paint.PaintWordActivity`
+- `com.xsmt.module.main.ui.paint.PaintStyleActivity`
+- `com.xsmt.module.main.ui.paint.PaintStartActivity`
+- `com.xsmt.module.main.ui.paint.PaintFinishedActivity`
+- `com.xsmt.module.main.ui.BannerContentActivity`
+- `com.xsmt.module.main.ui.UsageGuideActivity`
+- `com.xsmt.module.main.ui.UsageGuideInfoActivity`
+- `com.xsmt.module.main.ui.NetTipActivity`
+- `com.xsmt.module.main.ui.SdcardTipActivity`
+- `com.xsmt.module.main.ui.doing.DoingActivity`
+- `com.xsmt.module.main.ui.room.RoomActivity`
+- `com.xsmt.module.main.ui.user.MyRoomActivity`
+
+### service（1）
+- 导出：1，其中无权限保护：1
+- `com.xsmt.module.main.service.SleepService` [exported]
+
+### provider（1）
+- 导出：0，其中无权限保护：0
+- `androidx.core.content.FileProvider`
+
+## 包结构（Top 25）
+- `com.google.common`：1124
+- `com.google.android`：976
+- `com.xsmt.module`：543
+- `com.bumptech.glide`：321
+- `com.google.zxing`：231
+- `com.airbnb.lottie`：182
+- `kotlin.collections`：123
+- `kotlin`：95
+- `com.lxj.xpopup`：94
+- `kotlin.jvm.internal`：81
+- `kotlin.sequences`：81
+- `androidx.appcompat.widget`：75
+- `com.chad.library`：75
+- `androidx.core.view`：64
+- `com.google.gson`：63
+- `androidx.annotation`：62
+- `androidx.transition`：62
+- `kotlin.text`：56
+- `androidx.constraintlayout.solver`：49
+- `androidx.recyclerview.widget`：43
+- `com.baidu.cloud`：43
+- `okio`：41
+- `androidx.databinding`：39
+- `androidx.databinding.adapters`：39
+- `androidx.fragment.app`：39
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationListenerCompat`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.location.LocationRequestCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.MenuProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `com.airbnb.lottie.network.LottieNetworkCacheProvider`
+- `com.bumptech.glide.load.resource.gif.GifBitmapProvider`
+- `com.bumptech.glide.manager.ConnectivityMonitor`
+- `com.bumptech.glide.manager.ConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitor`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.NullConnectivityMonitor`
+- `com.bumptech.glide.signature.AndroidResourceSignature`
+- `com.bumptech.glide.signature.ApplicationVersionSignature`
+- `com.bumptech.glide.signature.EmptySignature`
+- `com.bumptech.glide.signature.MediaStoreSignature`
+- `com.bumptech.glide.util.FixedPreloadSizeProvider`
+- `com.bumptech.glide.util.ViewPreloadSizeProvider`
+- `com.chad.library.adapter.base.BaseProviderMultiAdapter`
+- `com.chad.library.adapter.base.diff.BrvahAsyncDiffer`
+- `com.chad.library.adapter.base.diff.BrvahAsyncDiffer$submitList$1`
+- `com.chad.library.adapter.base.diff.BrvahAsyncDifferConfig`
+- `com.chad.library.adapter.base.diff.BrvahListUpdateCallback`
+- `com.chad.library.adapter.base.provider.BaseItemProvider`
+- `com.chad.library.adapter.base.provider.BaseNodeProvider`
+- `com.clb.xtc.sdk.XtcPayUtils`
+- `com.clb.xtc.sdk.bean.GsonToken`
+- `com.clb.xtc.sdk.bean.TokenEntity`
+- `com.google.android.exoplayer2.audio.DefaultAudioTrackBufferSizeProvider`
+- `com.google.android.exoplayer2.database.DatabaseProvider`
+- `com.google.android.exoplayer2.database.DefaultDatabaseProvider`
+- `com.google.android.exoplayer2.database.ExoDatabaseProvider`
+- `com.google.android.exoplayer2.database.StandaloneDatabaseProvider`
+- `com.google.android.exoplayer2.drm.DefaultDrmSessionManagerProvider`
+- `com.google.android.exoplayer2.drm.DrmSessionManagerProvider`
+- `com.google.android.exoplayer2.extractor.flv.AudioTagPayloadReader`
+- `com.google.android.exoplayer2.extractor.flv.ScriptTagPayloadReader`
+- `com.google.android.exoplayer2.extractor.flv.TagPayloadReader`
+

@@ -1,0 +1,175 @@
+# CODE_MAP · com.kagami.idioms
+
+- 包名：`com.kagami.idioms`
+- 版本：`V4.17` ｜ 应用名：成语闯天宫
+- 源码目录：`apps/com.kagami.idioms/sources`
+- java 文件数：7125
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.kagami.idioms.ui.SplashActivity`
+
+### activity（71）
+- 导出：1，其中无权限保护：1
+- `com.xunwatch.sdk.xunpay.XunPayActivity`
+- `com.lxj.xpermission.XPermission$PermissionActivity`
+- `com.blankj.utilcode.util.UtilsTransActivity`
+- `com.blankj.utilcode.util.UtilsTransActivity4MainProcess`
+- `com.kagami.idioms.ui.WechatLoginActivity`
+- `com.kagami.idioms.ui.XtcLoginActivity`
+- `com.kagami.idioms.ui.SettActivity`
+- `com.kagami.idioms.ui.GuessingActivity`
+- `com.kagami.idioms.ui.SelectListActivity`
+- `com.kagami.idioms.ui.InterestModelActivity`
+- `com.kagami.idioms.ui.GuessingStartActivity`
+- `com.kagami.idioms.ui.AncientActivity`
+- `com.kagami.idioms.ui.AncientListActivity`
+- `com.kagami.idioms.ui.IdiomList2Activity`
+- `com.kagami.idioms.ui.IdiomListActivity`
+- `com.kagami.idioms.ui.PayQRCodeActivity`
+- `com.kagami.idioms.ui.SeletePortraitActivity`
+- `com.kagami.idioms.ui.RankActivity`
+- `com.kagami.idioms.ui.ReciteActivity`
+- `com.kagami.idioms.ui.Idiom2Activity`
+- `com.kagami.idioms.ui.IdiomActivity`
+- `com.kagami.idioms.ui.SplashActivity` [exported] actions=MAIN
+- `com.kagami.idioms.ui.AgreementDetailActivity`
+- `com.kagami.idioms.ui.AntiAddictionActivity`
+- `com.kagami.idioms.ui.ListenActivity`
+- `com.kagami.idioms.ui.StoryListActivity`
+- `com.kagami.idioms.ui.OpVipXunActivity`
+- `com.kagami.idioms.ui.OpVipOptionsActivity`
+- `com.kagami.idioms.ui.CoursePracticeActivity`
+- `com.kagami.idioms.HomePageActivityV3`
+- `com.kagami.idioms.HomePageActivityV2`
+- `com.kagami.idioms.ui.ShoppingMallActivity`
+- `com.kagami.idioms.ui.UserCenterActivity`
+- `com.kagami.idioms.ui.KnapsackActivity`
+- `com.kagami.idioms.ui.MyFriendListActivity`
+- `com.kagami.idioms.ui.AddFriendActivity`
+- `com.kagami.idioms.ui.FriendLoadingAddActivity`
+- `com.kagami.idioms.ui.UniversityActivity`
+- `com.kagami.idioms.ui.ErrorSubjectListActivity`
+- `com.kagami.idioms.ui.AdoptPetActivity`
+- `com.kagami.idioms.ui.PetCenterInfoActivity`
+- `com.kagami.idioms.ui.ExhibitionCenterActivity`
+- `com.kagami.idioms.ui.PetRankingListActivity`
+- `com.kagami.idioms.ui.BarrierActivity`
+- `com.kagami.idioms.ui.PrivacyAuthActivity`
+- `com.kagami.idioms.ui.PreViewForUserBgActivity`
+- `com.kagami.idioms.ui.FriendInfoActivity`
+- `com.kagami.idioms.ui.EmailActivity`
+- `com.kagami.idioms.ui.RankingOptionsActivity`
+- `com.kagami.idioms.ui.PopularityActivity`
+- `com.kagami.idioms.ui.BtRankingActivity`
+- `com.kagami.idioms.ui.InAnswerActivity`
+- `com.kagami.idioms.ui.WrongPracticeActivity`
+- `com.kagami.idioms.ui.BannerImgPreviewActivity`
+- `com.kagami.idioms.ui.UserTitlesActivity`
+- `com.kagami.idioms.ui.QrCodeShowActivity`
+- `com.kagami.idioms.ui.UserHeaderAlterActivity`
+- `com.kagami.idioms.ui.UserNameAlterActivity`
+- `com.kagami.idioms.ui.PetActivity`
+- `com.kagami.idioms.ui.SelectPropActivity`
+- … 其余 11 个见 manifest.txt
+
+### service（3）
+- 导出：0，其中无权限保护：0
+- `com.blankj.utilcode.util.MessengerUtils$ServerService` actions=messenger
+- `com.kagami.idioms.utils.websocket.JWebSocketClientService$GrayInnerService`
+- `com.kagami.idioms.utils.websocket.JWebSocketClientService`
+
+### provider（3）
+- 导出：0，其中无权限保护：0
+- `androidx.lifecycle.ProcessLifecycleOwnerInitializer`
+- `me.jessyan.autosize.InitProvider`
+- `com.blankj.utilcode.util.UtilsFileProvider`
+
+## 包结构（Top 25）
+- `io.netty.handler`：827
+- `io.reactivex.internal`：634
+- `com.kagami.idioms`：403
+- `com.bumptech.glide`：303
+- `io.netty.channel`：261
+- `io.netty.util`：225
+- `com.google.protobuf`：191
+- `com.airbnb.lottie`：182
+- `kotlinx.coroutines.channels`：151
+- `kotlinx.coroutines`：144
+- `com.alibaba.sdk`：131
+- `com.jakewharton.rxbinding2`：120
+- `com.google.android`：115
+- `org.apache.commons`：115
+- `org.androidannotations.annotations`：105
+- `kotlin.collections`：100
+- `org.jetbrains.anko`：100
+- `com.blankj.utilcode`：88
+- `kotlin`：82
+- `kotlin.jvm.internal`：76
+- `androidx.appcompat.widget`：75
+- `com.alibaba.fastjson`：71
+- `com.lxj.xpopup`：71
+- `com.google.gson`：69
+- `androidx.core.view`：66
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderKt`
+- `androidx.lifecycle.ViewModelProviders`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.media.VolumeProviderCompatApi21`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `androidx.room.EntityDeletionOrUpdateAdapter`
+- `androidx.room.Update`
+- `com.airbnb.lottie.network.LottieNetworkCacheProvider`
+- `com.alibaba.fastjson.parser.JSONToken`
+- `com.alibaba.fastjson.parser.deserializer.ExtraTypeProvider`
+- `com.alibaba.sdk.android.oss.common.auth.HmacSHA1Signature`
+- `com.alibaba.sdk.android.oss.common.auth.OSSAuthCredentialsProvider`
+- `com.alibaba.sdk.android.oss.common.auth.OSSCredentialProvider`
+- `com.alibaba.sdk.android.oss.common.auth.OSSCustomSignerCredentialProvider`
+- `com.alibaba.sdk.android.oss.common.auth.OSSFederationCredentialProvider`
+- `com.alibaba.sdk.android.oss.common.auth.OSSFederationToken`
+- `com.alibaba.sdk.android.oss.common.auth.OSSPlainTextAKSKCredentialProvider`
+- `com.alibaba.sdk.android.oss.common.auth.OSSStsTokenCredentialProvider`
+- `com.alibaba.sdk.android.oss.common.utils.HttpdnsMini`
+- `com.alibaba.sdk.android.oss.internal.BaseMultipartUploadTask`
+- `com.alibaba.sdk.android.oss.internal.MultipartUploadTask`
+- `com.alibaba.sdk.android.oss.internal.OSSAsyncTask`
+- `com.alibaba.sdk.android.oss.internal.ObjectURLPresigner`
+- `com.alibaba.sdk.android.oss.internal.ResumableUploadTask`
+- `com.alibaba.sdk.android.oss.internal.SequenceUploadTask`
+- `com.alibaba.sdk.android.oss.model.AbortMultipartUploadRequest`
+- `com.alibaba.sdk.android.oss.model.AbortMultipartUploadResult`
+- `com.alibaba.sdk.android.oss.model.CompleteMultipartUploadRequest`
+- `com.alibaba.sdk.android.oss.model.CompleteMultipartUploadResult`
+- `com.alibaba.sdk.android.oss.model.GeneratePresignedUrlRequest`
+- `com.alibaba.sdk.android.oss.model.InitiateMultipartUploadRequest`
+- `com.alibaba.sdk.android.oss.model.InitiateMultipartUploadResult`
+- `com.alibaba.sdk.android.oss.model.ListMultipartUploadsRequest`
+- `com.alibaba.sdk.android.oss.model.ListMultipartUploadsResult`
+- `com.alibaba.sdk.android.oss.model.MultipartUpload`
+- `com.alibaba.sdk.android.oss.model.MultipartUploadRequest`
+- `com.alibaba.sdk.android.oss.model.ResumableUploadRequest`
+

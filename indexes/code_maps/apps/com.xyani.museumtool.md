@@ -1,0 +1,172 @@
+# CODE_MAP · com.xyani.museumtool
+
+- 包名：`com.xyani.museumtool`
+- 版本：`V1.11` ｜ 应用名：啊呜游世界
+- 源码目录：`apps/com.xyani.museumtool/sources`
+- java 文件数：6769
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xyani.museumtool.view.SplashActivity`
+
+### activity（50）
+- 导出：9，其中无权限保护：9
+- `com.lxj.xpopup.util.XPermission$PermissionActivity`
+- `com.xyani.museumtool.view.CollectionBallActivity`
+- `com.xyani.museumtool.view.MenuActivity`
+- `com.xyani.museumtool.view.UserActivity` [exported]
+- `com.xyani.museumtool.view.HomeMapActivity` [exported]
+- `com.xyani.museumtool.view.OnePxActivity`
+- `com.xyani.museumtool.view.SpecialColumnActivity`
+- `com.xyani.museumtool.view.TaskActivity`
+- `com.xyani.museumtool.view.OtherExhibitionHallActivity`
+- `com.xyani.museumtool.view.ExhibitionHallActivity`
+- `com.xyani.museumtool.view.PassportActivity`
+- `com.xyani.museumtool.view.SpecialColumnDetailsActivity`
+- `com.xyani.museumtool.view.GuideActivity`
+- `com.xyani.museumtool.view.CollectionRankActivity`
+- `com.xyani.museumtool.view.MuseumRankActivity`
+- `com.xyani.museumtool.view.RankingActivity`
+- `com.xyani.museumtool.view.VipListActivity2`
+- `com.xyani.museumtool.view.VipListActivity`
+- `com.xyani.museumtool.view.BannerImgPreviewActivity`
+- `com.xyani.museumtool.view.TopicActivity`
+- `com.xyani.museumtool.view.TreasureDayActivity`
+- `com.xyani.museumtool.view.SelectAvatarActivity`
+- `com.xyani.museumtool.view.TouristPassportActivity`
+- `com.xyani.museumtool.view.QRCodeSkuInfoActivity`
+- `com.xyani.museumtool.view.QRCodeCoreActivity`
+- `com.xyani.museumtool.view.CommentView`
+- `com.xyani.museumtool.view.CollectDetailsActivity1` [exported]
+- `com.xyani.museumtool.view.ExhibitsDetailsActivity`
+- `com.xyani.museumtool.view.SpecialSubjectListActivity`
+- `com.xyani.museumtool.view.TestActivity`
+- `com.xyani.museumtool.view.NearbyListActivity`
+- `com.xyani.museumtool.view.LookMoreMuseumActivity`
+- `com.xyani.museumtool.view.LookMoreExhibitsActivity`
+- `com.xyani.museumtool.view.MuseumListByModuleActivity`
+- `com.xyani.museumtool.view.ClassificationActivity`
+- `com.xyani.museumtool.view.BindXtcAccountActivity` [exported]
+- `com.xyani.museumtool.view.XTCLoginActivity` [exported]
+- `com.xyani.museumtool.view.MuseumDetailsActivity` [exported]
+- `com.xyani.museumtool.view.SearchResultActivity`
+- `com.xyani.museumtool.view.SearchActivity` [exported]
+- `com.xyani.museumtool.view.SettingActivity`
+- `com.xyani.museumtool.view.CustomerServiceFeedbackActivity`
+- `com.xyani.museumtool.view.AboutActivity`
+- `com.xyani.museumtool.view.RecordingFeedbackActivity`
+- `com.xyani.museumtool.view.ProblemFeedbackActivity`
+- `com.xyani.museumtool.view.ChangeNameActivity`
+- `com.xyani.museumtool.view.AgreementDetailActivity`
+- `com.xyani.museumtool.view.PrivacyAuthActivity`
+- `com.xyani.museumtool.view.SplashActivity` [exported] actions=MAIN
+- `com.xyani.museumtool.view.HomeActivity` [exported]
+
+### service（5）
+- 导出：1，其中无权限保护：1
+- `com.xyani.museumtool.service.KLService`
+- `com.xyani.commlib.meadiaplay.MediaPlayerService2`
+- `com.xyani.commlib.meadiaplay.MediaPlayerService`
+- `com.xyani.museumtool.service.notify.NotificationService` [exported] actions=NOTHING
+- `com.xyani.museumtool.service.UploadService` [perm=BIND_JOB_SERVICE]
+
+### receiver（2）
+- 导出：1，其中无权限保护：1
+- `com.xtc.system.music.notification.MusicNotificationReceiver`
+- `com.xyani.museumtool.service.notify.NotificationMusicReceiver` [exported]
+
+### provider（4）
+- 导出：0，其中无权限保护：0
+- `me.jessyan.autosize.InitProvider`
+- `androidx.startup.InitializationProvider`
+- `com.lzf.easyfloat.EasyFloatInitializer`
+- `com.xyani.commlib.provider.MyAppFileProvider`
+
+## 包结构（Top 25）
+- `io.reactivex.internal`：640
+- `com.xyani.museumtool`：621
+- `com.bumptech.glide`：328
+- `com.google.android`：291
+- `kotlinx.coroutines.flow`：236
+- `com.google.zxing`：231
+- `com.xyani.commlib`：197
+- `com.airbnb.lottie`：190
+- `kotlinx.coroutines`：142
+- `com.jakewharton.rxbinding2`：120
+- `org.apache.commons`：115
+- `androidx.constraintlayout.core`：108
+- `kotlin`：97
+- `kotlin.collections`：95
+- `kotlinx.coroutines.channels`：94
+- `com.tencent.bugly`：89
+- `com.github.penfeizhou`：85
+- `kotlin.jvm.internal`：84
+- `com.lxj.xpopup`：81
+- `androidx.lifecycle`：80
+- `androidx.appcompat.widget`：79
+- `com.chad.library`：75
+- `androidx.core.view`：73
+- `com.alibaba.fastjson`：71
+- `com.google.gson`：69
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.constraintlayout.core.parser.CLToken`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.app.OnMultiWindowModeChangedProvider`
+- `androidx.core.app.OnNewIntentProvider`
+- `androidx.core.app.OnPictureInPictureModeChangedProvider`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.content.OnConfigurationChangedProvider`
+- `androidx.core.content.OnTrimMemoryProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationListenerCompat`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.location.LocationRequestCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.MenuProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.SavedStateHandlesProvider`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderGetKt`
+- `androidx.lifecycle.ViewModelProviders`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `androidx.startup.InitializationProvider`
+- `com.airbnb.lottie.network.LottieNetworkCacheProvider`
+- `com.alibaba.fastjson.parser.JSONToken`
+- `com.alibaba.fastjson.parser.deserializer.ExtraTypeProvider`
+- `com.bumptech.glide.load.resource.gif.GifBitmapProvider`
+- `com.bumptech.glide.manager.ConnectivityMonitor`
+- `com.bumptech.glide.manager.ConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitor`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.NullConnectivityMonitor`
+- `com.bumptech.glide.signature.AndroidResourceSignature`
+- `com.bumptech.glide.signature.ApplicationVersionSignature`
+- `com.bumptech.glide.signature.EmptySignature`
+- `com.bumptech.glide.signature.MediaStoreSignature`
+- `com.bumptech.glide.util.FixedPreloadSizeProvider`
+- `com.bumptech.glide.util.ViewPreloadSizeProvider`
+- `com.chad.library.adapter.base.BaseProviderMultiAdapter`
+- `com.chad.library.adapter.base.diff.BrvahAsyncDiffer`
+- `com.chad.library.adapter.base.diff.BrvahAsyncDiffer$submitList$1`
+- `com.chad.library.adapter.base.diff.BrvahAsyncDifferConfig`
+- `com.chad.library.adapter.base.diff.BrvahListUpdateCallback`
+- `com.chad.library.adapter.base.provider.BaseItemProvider`
+

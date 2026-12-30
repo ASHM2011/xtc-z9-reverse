@@ -1,0 +1,177 @@
+# CODE_MAP · com.leoman.poem
+
+- 包名：`com.leoman.poem`
+- 版本：`3.05` ｜ 应用名：探秘国学
+- 源码目录：`apps/com.leoman.poem/sources`
+- java 文件数：4642
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.leoman.poem.main.SplashActivity`
+
+### activity（69）
+- 导出：2，其中无权限保护：2
+- `com.leoman.helper.photo.PhotoAlbumActivity`
+- `com.leoman.helper.photo.PhotoActivity`
+- `com.leoman.poem.main.personages.PersonIntroduceActivity`
+- `com.leoman.poem.main.personages.PersonTipsActivity`
+- `com.leoman.poem.main.story.StoryStreamModeActivity`
+- `com.leoman.poem.main.story.StoryTipsActivity`
+- `com.leoman.poem.main.story.StoryActivity`
+- `com.leoman.poem.main.personages.WordCollectAllActivity`
+- `com.leoman.poem.main.personages.PickUpCodeActivity`
+- `com.leoman.poem.main.personages.PickUpPiecesActivity`
+- `com.leoman.poem.main.personages.GatherWordActivity`
+- `com.leoman.poem.main.personages.RankActivity`
+- `com.leoman.poem.main.personages.PersonDetailInfoActivity`
+- `com.leoman.poem.main.personages.PersonDetailActivity`
+- `com.leoman.poem.main.personages.MyPersonagesActivity`
+- `com.leoman.poem.main.ancientview.ExTipsDialogActivity`
+- `com.leoman.poem.main.ancientview.ShareDialogActivity`
+- `com.leoman.poem.main.ancientview.ExpenseGoldDialogActivity`
+- `com.leoman.poem.main.ancientview.ComAccountDialogActivity`
+- `com.leoman.poem.main.ancientview.competition.IdiomFinishActivity`
+- `com.leoman.poem.main.ancientview.competition.PoemFinishActivity`
+- `com.leoman.poem.main.ancientview.competition.PrepareActivity`
+- `com.leoman.poem.main.ancientview.competition.IdiomStartActivity`
+- `com.leoman.poem.main.ancientview.competition.PoemMatchingActivity`
+- `com.leoman.poem.main.ancientview.competition.PoemStartActivity`
+- `com.leoman.poem.main.ancientview.GoldTaskQrcodeActivity`
+- `com.leoman.poem.main.ancientview.competition.IdiomMatchingActivity`
+- `com.leoman.poem.main.ancientview.GoldTaskActivity`
+- `com.leoman.poem.main.ancientview.RulerInfosActivity`
+- `com.leoman.poem.main.ancientview.CompetitionRulerActivity`
+- `com.leoman.poem.main.ancientview.AncientCompetitionActivity`
+- `com.leoman.poem.main.ancientview.AncientQrcodeActivity`
+- `com.leoman.poem.main.ancientview.AncientUserActivity`
+- `com.leoman.poem.main.ancientview.AncientProtocolInfoActivity`
+- `com.leoman.poem.main.ancientview.AncientSettingActivity`
+- `com.leoman.poem.main.ancientview.AncientPoetryActivity`
+- `com.leoman.poem.main.ancientview.SeaSonRankActivity`
+- `com.leoman.poem.main.NormalQrcodeActivity`
+- `com.leoman.poem.main.ServiceQrcodeActivity`
+- `com.leoman.poem.main.VipActActivity`
+- `com.leoman.poem.main.SetAgeActivity`
+- `com.leoman.poem.main.SettingActivity`
+- `com.leoman.poem.main.UserInfoActivity`
+- `com.leoman.poem.main.BeiAnDetailActivity`
+- `com.leoman.poem.main.Protocol2025Activity`
+- `com.leoman.poem.main.ProtocolDetailActivity`
+- `com.leoman.poem.main.RestTimeActivity`
+- `com.leoman.poem.main.ShareActivity` [exported]
+- `com.leoman.poem.main.XtcPayActivity`
+- `com.leoman.poem.main.WXLoginActivity`
+- `com.leoman.poem.main.PlayActivity`
+- `com.leoman.poem.main.CompleteActivity`
+- `com.leoman.poem.main.WebActivity`
+- `com.leoman.poem.main.AnswerGradeActivity`
+- `com.leoman.poem.main.AnswerActivity`
+- `com.leoman.poem.main.GradeActivity`
+- `com.leoman.poem.main.PoetryListActivity`
+- `com.leoman.poem.main.QrCodeActivity`
+- `com.leoman.poem.main.XtcAuthActivity`
+- `com.leoman.poem.main.HomeMainActivity`
+- … 其余 9 个见 manifest.txt
+
+### service（2）
+- 导出：1，其中无权限保护：1
+- `com.leoman.poem.service.MusicService` [exported]
+- `com.leoman.poem.service.RestTimesService`
+
+### receiver（2）
+- 导出：0，其中无权限保护：0
+- `com.xtc.system.music.notification.MusicNotificationReceiver`
+- `com.leoman.poem.receiver.MyMusicNotificationReceiver`
+
+### provider（1）
+- 导出：0，其中无权限保护：0
+- `android.support.v4.content.FileProvider`
+
+## 包结构（Top 25）
+- `com.leoman.poem`：348
+- `com.bumptech.glide`：296
+- `android.support.v4`：293
+- `gnu.trove.impl`：249
+- `com.google.zxing`：231
+- `com.tonyodev.fetch2`：193
+- `com.facebook.imagepipeline`：182
+- `com.alibaba.fastjson`：174
+- `android.support.v7`：173
+- `gnu.trove.map`：136
+- `kotlin.collections`：129
+- `com.leoman.helper`：110
+- `net.lingala.zip4j`：97
+- `kotlin`：82
+- `kotlin.sequences`：79
+- `com.facebook.common`：78
+- `gnu.trove.decorator`：77
+- `kotlin.jvm.internal`：77
+- `gnu.trove.iterator`：74
+- `android.support.transition`：74
+- `gnu.trove.procedure`：73
+- `com.google.gson`：63
+- `kotlin.text`：61
+- `com.facebook.drawee`：59
+- `android.support.design`：52
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `android.arch.lifecycle.ViewModelProvider`
+- `android.arch.persistence.room.EntityDeletionOrUpdateAdapter`
+- `android.arch.persistence.room.Update`
+- `android.support.v4.app.BackStackRecord`
+- `android.support.v4.content.AsyncTaskLoader`
+- `android.support.v4.content.FileProvider`
+- `android.support.v4.content.ModernAsyncTask`
+- `android.support.v4.media.VolumeProviderCompat`
+- `android.support.v4.media.VolumeProviderCompatApi21`
+- `android.support.v4.net.DatagramSocketWrapper`
+- `android.support.v4.os.CancellationSignal`
+- `android.support.v4.view.ActionProvider`
+- `android.support.v4.view.AsyncLayoutInflater`
+- `android.support.v4.view.ViewPropertyAnimatorUpdateListener`
+- `android.support.v4.view.accessibility.AccessibilityNodeProviderCompat`
+- `android.support.v4.view.accessibility.AccessibilityRecordCompat`
+- `android.support.v7.recyclerview.extensions.AsyncDifferConfig`
+- `android.support.v7.recyclerview.extensions.AsyncListDiffer`
+- `android.support.v7.util.AdapterListUpdateCallback`
+- `android.support.v7.util.AsyncListUtil`
+- `android.support.v7.util.BatchingListUpdateCallback`
+- `android.support.v7.util.ListUpdateCallback`
+- `android.support.v7.widget.ShareActionProvider`
+- `bolts.CancellationToken`
+- `bolts.CancellationTokenRegistration`
+- `bolts.CancellationTokenSource`
+- `com.alibaba.fastjson.parser.JSONToken`
+- `com.alibaba.fastjson.parser.deserializer.ExtraTypeProvider`
+- `com.alibaba.fastjson.serializer.ASMSerializerFactory`
+- `com.alibaba.fastjson.support.jaxrs.FastJsonProvider`
+- `com.bumptech.glide.load.resource.gif.GifBitmapProvider`
+- `com.bumptech.glide.manager.ConnectivityMonitor`
+- `com.bumptech.glide.manager.ConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitor`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.NullConnectivityMonitor`
+- `com.bumptech.glide.signature.ApplicationVersionSignature`
+- `com.bumptech.glide.signature.EmptySignature`
+- `com.bumptech.glide.signature.MediaStoreSignature`
+- `com.bumptech.glide.util.FixedPreloadSizeProvider`
+- `com.bumptech.glide.util.ViewPreloadSizeProvider`
+- `com.facebook.drawee.generic.RootDrawable`
+- `com.facebook.imagepipeline.animated.factory.AnimatedFactoryProvider`
+- `com.facebook.imagepipeline.cache.NativeMemoryCacheTrimStrategy`
+- `com.facebook.imagepipeline.memory.BitmapCounterProvider`
+- `com.facebook.imagepipeline.memory.DefaultNativeMemoryChunkPoolParams`
+- `com.facebook.imagepipeline.memory.NativeMemoryChunk`
+- `com.facebook.imagepipeline.memory.NativeMemoryChunkPool`
+- `com.facebook.imagepipeline.memory.NativePooledByteBuffer`
+- `com.facebook.imagepipeline.memory.NativePooledByteBufferFactory`
+- `com.facebook.imagepipeline.memory.NativePooledByteBufferOutputStream`
+- `com.facebook.imagepipeline.nativecode.ImagePipelineNativeLoader`
+- `com.facebook.imagepipeline.nativecode.NativeBlurFilter`
+- `com.google.gson.reflect.TypeToken`
+- `com.google.gson.stream.JsonToken`
+- `com.google.zxing.aztec.encoder.BinaryShiftToken`
+- `com.google.zxing.aztec.encoder.SimpleToken`
+- `com.google.zxing.aztec.encoder.Token`
+- `com.google.zxing.client.result.SMSMMSResultParser`
+- `com.google.zxing.client.result.SMSParsedResult`
+

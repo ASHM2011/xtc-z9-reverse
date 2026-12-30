@@ -1,0 +1,176 @@
+# CODE_MAP · com.eg.android.AlipayGphone
+
+- 包名：`com.eg.android.AlipayGphone`
+- 版本：`10.6.43.261119` ｜ 应用名：支付宝
+- 源码目录：`apps/com.eg.android.AlipayGphone/sources`
+- java 文件数：4708
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.alipay.watch.ui.MainActivity`
+
+### activity（207）
+- 导出：10，其中无权限保护：10
+- `com.alipay.watch.common.activities.NetworkHelpActivity`
+- `com.alipay.watch.common.ranking.AuthActivity` [exported]
+- `com.alipay.watch.appcenter.ui.AppCenterHomeActivity`
+- `com.alipay.watch.common.ui.error.ErrorActivity`
+- `com.alipay.watch.npay.ui.NFCRedPacketActivity`
+- `com.alipay.watch.npay.ui.NFCHongbaoResultActivity`
+- `com.alipay.watch.npay.ui.NFCClaimHongbaoActivity`
+- `com.alipay.watch.npay.ui.NFCOpenFastPayActivity`
+- `com.alipay.watch.npay.ui.NFCFastPayOpenedActivity`
+- `com.alipay.watch.npay.ui.NFCPayCodeActivity`
+- `com.alipay.watch.npay.ui.NFCFindDeviceCodeActivity`
+- `com.alipay.watch.npay.ui.NFCQuickPaySuccessActivity`
+- `com.alipay.watch.npay.ui.NFCPermissionEnnableActivity`
+- `com.alipay.watch.npay.ui.NFCPayErrorActivity`
+- `com.alipay.watch.npay.ui.NFCPaySuccessActivity`
+- `com.alipay.watch.npay.ui.NFCConfirmPayActivity`
+- `com.alipay.watch.npay.ui.NFCPayLoadingActivity`
+- `com.alipay.watch.npay.ui.NFCFastPayActivity`
+- `com.alipay.watch.npay.ui.NFCOfflineModelSuccessActivity`
+- `com.alipay.watch.npay.ui.NFCHGPayActivity`
+- `com.alipay.watch.npay.ui.NFCPayActivity`
+- `com.alipay.watch.ui.NFCScanActivity`
+- `com.alipay.watch.acousticpay.ui.SNFCPermissionActivity`
+- `com.alipay.watch.acousticpay.ui.SNFCScanPayActivity`
+- `com.alipay.watch.dynamic.ui.PayFailActivity`
+- `com.alipay.watch.dynamic.ui.PaySuccessActivity`
+- `com.alipay.watch.dynamic.ui.QuantitySelectActivity`
+- `com.alipay.watch.dynamic.ui.DynamicActivity`
+- `com.alipay.watch.goldbean.ui.GoldBeanRecordListActivity`
+- `com.alipay.watch.goldbean.ui.GoldBeanOpenFailActivity`
+- `com.alipay.watch.goldbean.ui.GoldBeanOpenActivity`
+- `com.alipay.watch.goldbean.pubwelfare.activity.ParentSupportActivity`
+- `com.alipay.watch.goldbean.pubwelfare.activity.ProjectDonateActivity`
+- `com.alipay.watch.goldbean.pubwelfare.activity.ProjectDetailActivity`
+- `com.alipay.watch.goldbean.pubwelfare.activity.CertificateDetailActivity`
+- `com.alipay.watch.goldbean.pubwelfare.activity.CertificateListActivity`
+- `com.alipay.watch.goldbean.pubwelfare.activity.CertificateAndAcquisitionChannelActivity`
+- `com.alipay.watch.goldbean.ui.GoldBeanHomeActivity`
+- `com.alipay.watch.goldbean.ui.GoldBeanShareResponseActivity` [exported]
+- `com.alipay.watch.takeout.ui.TakeOutDetailActivity`
+- `com.alipay.watch.takeout.ui.TakeOutShareActivity`
+- `com.alipay.watch.takeout.ui.TakeOutHomeActivity`
+- `com.alipay.watch.member.point.ui.PointCouponDetailActivity`
+- `com.alipay.watch.member.point.ui.PointNewAchievementActivity`
+- `com.alipay.watch.member.point.ui.PointAchievementActivity`
+- `com.alipay.watch.member.personal.ui.MagicHeadActivity`
+- `com.alipay.watch.member.personal.ui.BindPhoneNumActivity`
+- `com.alipay.watch.member.personal.ui.SelectPhotoActivity`
+- `com.alipay.watch.member.personal.ui.HeadPortraitActivity`
+- `com.alipay.watch.member.personal.ui.PhoneModifyAvatarActivity`
+- `com.alipay.watch.member.verify.ui.CheckNameContactParentActivity`
+- `com.alipay.watch.member.verify.ui.CheckNameActivity`
+- `com.alipay.watch.member.verify.ui.CheckNameGuideActivity`
+- `com.alipay.watch.member.personal.ui.PointAuthTipActivity`
+- `com.alipay.watch.member.personal.ui.AuthTipActivity`
+- `com.alipay.watch.member.personal.ui.PersonalInfoActivity`
+- `com.alipay.watch.member.personal.ui.PersonalCenterActivity`
+- `com.alipay.watch.member.skin.ui.SkinShareResponseActivity` [exported]
+- `com.alipay.watch.member.skin.ui.ExChangeSkinConfirmActivity`
+- `com.alipay.watch.member.skin.ui.ExchangeSkinResultActivity`
+- … 其余 147 个见 manifest.txt
+
+### service（1）
+- 导出：1，其中无权限保护：1
+- `com.alipay.iot.iotiny.cl.CLocalRocketService` [exported]
+
+### receiver（1）
+- 导出：1，其中无权限保护：1
+- `com.alipay.watch.appwidget.PayShortcutsWidgetProvider` [exported] actions=APPWIDGET_UPDATE,WidgetProvider,UPDATE
+
+### provider（2）
+- 导出：2，其中无权限保护：2
+- `com.xtc.alipay.card.CardDataProvider` [exported]
+- `com.xtc.alipay.card.NormalCardProvider` [exported]
+
+## 包结构（Top 25）
+- `com.alipay.watch`：1289
+- `com.alipay.payinnovation`：386
+- `com.bumptech.glide`：327
+- `com.alipay.android`：299
+- `com.mobile.auth`：252
+- `com.alipay.mobilesecurity`：237
+- `com.airbnb.lottie`：163
+- `com.alipay.membercenter`：79
+- `com.nirvana.tools`：72
+- `androidx.appcompat.widget`：71
+- `com.alibaba.fastjson`：71
+- `com.xtc.shareapi`：67
+- `kotlin.collections`：64
+- `androidx.constraintlayout.core`：63
+- `com.alibaba.wireless`：50
+- `com.alipay.iot`：50
+- `kotlin.jvm.internal`：48
+- `com.alipay.mobile`：46
+- `kotlin.text`：43
+- `kotlin.sequences`：42
+- `androidx.core.e`：37
+- `kotlin`：37
+- `a.a.a`：36
+- `androidx.fragment.app`：35
+- `com.alipay.stream`：35
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `acoustic.AcousticTransmitterJNI`
+- `androidx.constraintlayout.core.parser.CLToken`
+- `androidx.loader.content.ModernAsyncTask`
+- `com.alibaba.fastjson.parser.JSONToken`
+- `com.alibaba.fastjson.parser.deserializer.ExtraTypeProvider`
+- `com.alibaba.wireless.security.framework.utils.UserTrackMethodJniBridge`
+- `com.alibaba.wireless.security.open.SecurityGuardManager`
+- `com.alibaba.wireless.security.open.SecurityGuardParamContext`
+- `com.alibaba.wireless.security.open.atlasencrypt.IAtlasEncryptComponent`
+- `com.alibaba.wireless.security.open.dynamicdataencrypt.IDynamicDataEncryptComponent`
+- `com.alibaba.wireless.security.open.initialize.ISecurityGuardPlugin`
+- `com.alibaba.wireless.security.open.safetoken.ISafeTokenComponent`
+- `com.alibaba.wireless.security.open.securesignature.ISecureSignatureComponent`
+- `com.alibaba.wireless.security.open.securesignature.SecureSignatureDefine`
+- `com.alibaba.wireless.security.open.securitybody.ISecurityBodyComponent`
+- `com.alibaba.wireless.security.open.securitybody.SecurityBodyDefine`
+- `com.alibaba.wireless.security.open.staticdataencrypt.IStaticDataEncryptComponent`
+- `com.alibaba.wireless.security.open.statickeyencrypt.IStaticKeyEncryptComponent`
+- `com.alipay.android.phone.inside.log.PublicKeyUpdateException`
+- `com.alipay.android.phone.inside.security.PublicKeyUpdateException`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.ChangeCodeIncomeRecordInfo`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.rpc.facade.iotpay.CheckPaySameUserRequest`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.rpc.facade.iotpay.CheckPaySameUserResponse`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.IotPayCodeEncodeReq`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.IotPayCodeEncodeRes`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.IotPayQueryRes`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.IotPayToolDetail`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.ScanCodeDirectPayReq`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.ScanCodeDirectPayRes`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.ScanCodePayResultReq`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayConsultReq`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayConsultRes`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayDirectPayReq`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayDirectPayRes`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayFreeIpReq`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayFreeIpRes`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayQueryReq`
+- `com.alipay.android.watchsdk.rpc.alideviceinfo.biz.shared.iotpay.model.StandardProxyPayQueryRes`
+- `com.alipay.android.watchsdk.rpc.mobilesecurity.model.GenerateTokenReqPB`
+- `com.alipay.android.watchsdk.rpc.mobilesecurity.model.GenerateTokenResultPB`
+- `com.alipay.android.watchsdk.rpc.mobilesecurity.model.MobileSecurityResultPB`
+- `com.alipay.android.watchsdk.rpc.nfc.PayTokenModel`
+- `com.alipay.android.watchsdk.rpc.nfc.ScenePayOrderConfirmReq`
+- `com.alipay.android.watchsdk.rpc.nfc.ScenePayProductAgreementModelVO`
+- `com.alipay.android.watchsdk.rpc.nfc.SceneTokenModel`
+- `com.alipay.android.watchsdk.rpc.nfc.npay.NpayConfirmPayRequest`
+- `com.alipay.android.watchsdk.rpc.nfc.npay.NpayConfirmPayResponse`
+- `com.alipay.android.watchsdk.rpc.nfc.npay.NpayTokenDTO`
+- `com.alipay.android.watchsdk.rpc.payresult.model.UnifyPayResultButtonItem`
+- `com.alipay.android.watchsdk.rpc.sky.model.AccountTypeEnum`
+- `com.alipay.android.watchsdk.rpc.sky.model.SkyPayFailGuideActions`
+- `com.alipay.android.watchsdk.rpc.sky.model.SkyPayFailGuideRes`
+- `com.alipay.android.watchsdk.rpc.sky.model.SkyPayFailRes`
+- `com.alipay.android.watchsdk.rpc.sky.model.SkyPayFailStatusEnum`
+- `com.alipay.android.watchsdk.rpc.sky.model.SkyPayResultEnum`
+- `com.alipay.android.watchsdk.rpc.utp.QueryPayReq`
+- `com.alipay.android.watchsdk.rpc.utp.QueryPayRes`
+- `com.alipay.android.watchsdk.rpc.utp.QueryPayResWrapper`
+- `com.alipay.android.watchsdk.rpc.utp.ScanPayReq`
+- `com.alipay.android.watchsdk.rpc.utp.ScanPayRes`
+

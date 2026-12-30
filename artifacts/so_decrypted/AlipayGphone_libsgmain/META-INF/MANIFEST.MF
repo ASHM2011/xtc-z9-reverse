@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Built-By: Generated-by-ADT
+Created-By: Android Gradle 3.1.4
+
+Name: AndroidManifest.xml
+SHA1-Digest: tpoklFejVmqtR9AvzKsG83oYnUk=
+
+Name: classes.dex
+SHA1-Digest: Eg2u4/Xpu90yuSlCl3Uwch79F7c=
+
+Name: resources.arsc
+SHA1-Digest: ECkNGR/dC34AM+D11SfjMYX2+Mg=
+

@@ -1,0 +1,181 @@
+# CODE_MAP · com.ximalayaos.wearkid
+
+- 包名：`com.ximalayaos.wearkid`
+- 版本：`5.2.08.20_pre` ｜ 应用名：喜马拉雅少儿
+- 源码目录：`apps/com.ximalayaos.wearkid/sources`
+- java 文件数：7401
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.ximalayaos.wearkid.MainActivity`
+
+### activity（167）
+- 导出：6，其中无权限保护：6
+- `com.xtc.controlapi.module.view.ContactManagerActivity` [exported] actions=ContactManagerActivity
+- `com.ximalayaos.wearkid.xtcpermission.XTCPermissionActivity` [exported]
+- `com.ximalayaos.wearkid.ui.user.UserUpdateNameVoiceActivity`
+- `com.ximalayaos.wearkid.ui.feedback.FeedbackVoiceActivity`
+- `com.ximalayaos.wearkid.ui.voice_search.PermissionAskActivity`
+- `com.ximalayaos.wearkid.ui.voice_search.VoiceSearchResultActivity`
+- `com.ximalayaos.wearkid.ui.voice_search.VoiceSearchActivity`
+- `com.ximalayaos.wearkid.history.question.HistoryQuestionActivity`
+- `com.ximalayaos.wearkid.history.chapter.HistoryChapterActivity`
+- `com.ximalayaos.wearkid.history.home.HistoryDynastyActivity`
+- `com.ximalayaos.wearkid.superscholar.SuperScholarSelectLevelActivity`
+- `com.ximalayaos.wearkid.competition.ui.CompetitionUserDetailActivity`
+- `com.ximalayaos.wearkid.superscholar.SuperScholarThemeActivity`
+- `com.ximalayaos.wearkid.superscholar.SuperScholarRoomActivity`
+- `com.ximalayaos.wearkid.competition.ui.CompetitionLoadActivity`
+- `com.ximalayaos.wearkid.competition.ui.CompetitionMatchActivity`
+- `com.ximalayaos.wearkid.competition.ui.CompetitionActivity`
+- `com.ximalayaos.wearkid.competition.ui.CompetitionEntranceActivity`
+- `com.ximalayaos.wearkid.ui.GlobalTravelDailyStationActivity`
+- `com.ximalayaos.wearkid.ui.GlobalRuleActivity`
+- `com.ximalayaos.wearkid.ui.GlobalDailySurpriseActivity`
+- `com.ximalayaos.wearkid.ui.GlobalTravelTicketActivity`
+- `com.ximalayaos.wearkid.ui.GlobalTravelTrackActivity`
+- `com.ximalayaos.wearkid.ui.GlobalTravelRankListActivity`
+- `com.ximalayaos.wearkid.ui.GlobalTravelRoomActivity`
+- `com.ximalayaos.wearkid.ui.GlobalTravelStationActivity`
+- `com.ximalayaos.wearkid.ui.GlobalTravelHomeActivity`
+- `com.ximalayaos.wearkid.ui.recommend.IPRecommendAct`
+- `com.ximalayaos.wearkid.ui.learn.calcuate.CalcLearnPartnerActivity`
+- `com.ximalayaos.wearkid.ui.learn.safe.SafeEduStatusActivity`
+- `com.ximalayaos.wearkid.ui.coupon.CouponListActivity`
+- `com.ximalayaos.wearkid.ui.learn.encyclopedia.EncyclopediaAct`
+- `com.ximalayaos.wearkid.ui.friend.LikeListActivity`
+- `com.ximalayaos.wearkid.ui.play.ip.PlayIPWallActivity`
+- `com.ximalayaos.wearkid.ui.play.PlayShareActivity`
+- `com.ximalayaos.wearkid.ui.activity.NewcomerPackActivity`
+- `com.ximalayaos.wearkid.ui.activity.ActivityList`
+- `com.ximalayaos.wearkid.ui.friend.GiftSelectNumActivity`
+- `com.ximalayaos.wearkid.ui.friend.FriendListActivity`
+- `com.ximalayaos.wearkid.ui.setting.ReportContentActivity`
+- `com.ximalayaos.wearkid.ui.noteRace.NoteRaceRankActivity`
+- `com.ximalayaos.wearkid.ui.noteRace.NoteRaceRoomActivity`
+- `com.ximalayaos.wearkid.ui.noteRace.NoteRaceListActivity`
+- `com.ximalayaos.wearkid.ui.welfare.WelfareRecordActivity`
+- `com.ximalayaos.wearkid.ui.welfare.WelfareActivity`
+- `com.ximalayaos.wearkid.ui.rule.LocalRuleActivity`
+- `com.ximalayaos.wearkid.ui.feedback.FeedbackEntranceActivity`
+- `com.ximalayaos.wearkid.ui.avatar.AvatarSelectActivity`
+- `com.ximalayaos.wearkid.ui.feedback.FeedbackReplyActivity`
+- `com.ximalayaos.wearkid.ui.feedback.FeedbackListActivity`
+- `com.ximalayaos.wearkid.ui.setting.MoreSettingActivity`
+- `com.ximalayaos.wearkid.ui.learn.safe.SafeEduRuleActivity`
+- `com.ximalayaos.wearkid.ui.learn.safe.SafeEduRoomActivity`
+- `com.ximalayaos.wearkid.ui.learn.safe.SafeEduRankListActivity`
+- `com.ximalayaos.wearkid.ui.learn.safe.SafeEduLessonActivity`
+- `com.ximalayaos.wearkid.ui.learn.safe.SafeEduEntranceActivity`
+- `com.ximalayaos.wearkid.ui.home.popular.PopularSubjectActivity`
+- `com.ximalayaos.wearkid.ui.bookroom.BookRoomActivity`
+- `com.ximalayaos.wearkid.ui.learn.newconcept.NewConceptLessonActivity`
+- `com.ximalayaos.wearkid.ui.learn.newconcept.NewConceptCourseActivity`
+- … 其余 107 个见 manifest.txt
+
+### service（3）
+- 导出：2，其中无权限保护：2
+- `androidx.room.MultiInstanceInvalidationService`
+- `com.ximalayaos.wearkid.PlayerBrowserService` [exported] actions=MediaBrowserService
+- `com.fmxos.platform.player.audio.core.local.PlayerService` [exported]
+
+### receiver（3）
+- 导出：0，其中无权限保护：0
+- `com.xtc.system.music.notification.MusicNotificationReceiver`
+- `com.fmxos.platform.player.audio.core.local.PlaySingleTrackMediaButtonIntentReceiver`
+- `com.fmxos.platform.player.audio.core.local.MediaButtonIntentReceiver`
+
+### provider（3）
+- 导出：2，其中无权限保护：2
+- `androidx.core.content.FileProvider`
+- `com.ximalayaos.wearkid.ui.card.PlayDataProvider` [exported]
+- `com.ximalayaos.wearkid.ui.card.PlayCardWidgetProvider` [exported]
+
+## 包结构（Top 25）
+- `h.k.b`：2515
+- `com.ximalayaos.wearkid`：581
+- `h.h.a`：459
+- `h.c.a`：253
+- `h.a.a`：156
+- `com.ximalaya.xiaoya`：153
+- `com.efs.sdk`：150
+- `com.ximalaya.ting`：145
+- `com.umeng.analytics`：143
+- `com.google.android`：127
+- `com.umeng.commonsdk`：123
+- `i.a.y`：85
+- `k.a`：78
+- `k.a.d2`：78
+- `kotlinx.coroutines.flow`：71
+- `com.xtc.shareapi`：67
+- `h.j.a`：65
+- `f.b.i`：55
+- `io.reactivex.internal`：55
+- `h.h.b`：54
+- `h.k.a`：54
+- `f.h.j`：38
+- `h.i.a`：38
+- `a.a.a`：37
+- `com.chad.library`：37
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.core.content.FileProvider`
+- `androidx.fragment.app.BackStackRecordState`
+- `androidx.loader.content.ModernAsyncTask$Status`
+- `com.chad.library.adapter.base.diff.BaseQuickAdapterListUpdateCallback`
+- `com.chad.library.adapter.base.provider.BaseItemProvider`
+- `com.chad.library.adapter.base.util.ItemProviderException`
+- `com.chad.library.adapter.base.util.ProviderDelegate`
+- `com.efs.sdk.base.processor.action.ILogEncryptAction`
+- `com.efs.sdk.base.protocol.record.AbsRecordLog`
+- `com.efs.sdk.memoryinfo.UMMemoryMonitor`
+- `com.efs.sdk.memoryinfo.UMMemoryMonitorApi`
+- `com.google.android.exoplayer2.drm.DecryptionException`
+- `com.google.android.exoplayer2.extractor.flv.TagPayloadReader`
+- `com.google.android.exoplayer2.metadata.scte35.TimeSignalCommand`
+- `com.google.gson.stream.JsonToken`
+- `com.google.webp.libwebpJNI`
+- `com.nohttp.OnUploadListener`
+- `com.nohttp.SimpleUploadListener`
+- `com.nohttp.download.SyncDownloadExecutor`
+- `com.nohttp.rest.AsyncRequestExecutor`
+- `com.nohttp.rest.SyncRequestExecutor`
+- `com.nohttp.ssl.CompatSSLSocketFactory`
+- `com.nohttp.tools.Encryption`
+- `com.sina.util.dnscache.model.HttpDnsPack`
+- `com.tencent.mmkv.MMKVContentProvider`
+- `com.uc.crashsdk.JNIBridge`
+- `com.uc.crashsdk.export.CustomLogInfo`
+- `com.umeng.analytics.vshelper.PageNameMonitor`
+- `com.umeng.ccg.ConfigUpdateListener`
+- `com.umeng.umcrash.UMCustomLogInfoBuilder`
+- `com.ximalaya.ting.android.encryptservice.DeviceTokenUtil`
+- `com.ximalaya.ting.android.encryptservice.EncryptUtil`
+- `com.ximalaya.ting.android.host.xdcs.EventRecordApp`
+- `com.ximalaya.ting.android.opensdk.util.EncryptUtilForSDK`
+- `com.ximalaya.ting.android.xmlog.action.IUploadHandler`
+- `com.ximalaya.ting.android.xmlog.manager.IUploadXlogFileFullHandler`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.EncryptUtil`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.LogUploadHandler`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.OnUploadFiles`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.SyncLogUploadDispatcher`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.SyncLogUploadHandler`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.SyncLogUploadHandlerNew`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.UploadFailStrategy`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.UploadReceiver`
+- `com.ximalaya.ting.android.xmlogmanager.uploadlog.UploadService`
+- `com.ximalaya.ting.android.xmlymmkv.broadcast.receiver.UpdateBroadCastReceiver`
+- `com.ximalaya.ting.android.xmtrace.AutoTraceHelper$IDataProvider`
+- `com.ximalaya.ting.android.xmtrace.model.UploadEvent`
+- `com.ximalaya.ting.android.xmutil.CallByNativeCode`
+- `com.ximalaya.ting.android.xmutil.IChannelProvider`
+- `com.ximalaya.ting.android.xmutil.ShellUtils`
+- `com.ximalaya.ting.android.xmutil.webview.FixCrashWebViewClient`
+- `com.ximalaya.ting.android.xmutil.webview.WebViewAutoSetWebClient`
+- `com.ximalaya.ting.android.xmutil.webview.WebViewLoadUrlListener`
+- `com.ximalaya.xiaoya.NativeFuncManager`
+- `com.ximalaya.xiaoya.bean.NluPayload`
+- `com.ximalaya.xiaoya.internal.business.account.IAccountSdk`
+- `com.ximalaya.xiaoya.internal.business.account.TokenCallBack`
+- `com.ximalaya.xiaoya.internal.business.account.bean.XYToken`
+- `com.ximalaya.xiaoya.internal.business.logupload.ILogUploadSdk`
+

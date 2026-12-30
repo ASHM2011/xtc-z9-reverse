@@ -1,0 +1,198 @@
+# CODE_MAP · com.baidu.xtc.pan
+
+- 包名：`com.baidu.xtc.pan`
+- 版本：`1.0.86` ｜ 应用名：百度网盘
+- 源码目录：`apps/com.baidu.xtc.pan/sources`
+- java 文件数：6683
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.baidu.xtc.pan.activity.MainActivity`
+
+### activity（72）
+- 导出：29，其中无权限保护：29
+- `com.baidu.pass.permissions.PermissionsHelperActivity`
+- `com.baidu.sofire.MyActivity` actions=VIEW
+- `com.baidu.validation.activity.ExternalWebviewActivity`
+- `com.baidu.validation.activity.ValidationActivity`
+- `com.baidu.pass.biometrics.face.liveness.activity.YYProtocolActivity`
+- `com.baidu.pass.biometrics.face.liveness.activity.PassLivenessRecogActivity`
+- `com.baidu.sapi2.ecommerce.activity.InvoiceBuildExternalActivity`
+- `com.baidu.sapi2.ecommerce.activity.InvoiceBuildActivity`
+- `com.baidu.sapi2.ecommerce.activity.MapLocationAddrActivity`
+- `com.baidu.sapi2.ecommerce.activity.AddressEditActivity`
+- `com.baidu.sapi2.ecommerce.activity.AddressListActivity`
+- `com.baidu.sapi2.ecommerce.activity.GetContactActivty`
+- `com.blankj.utilcode.util.UtilsTransActivity`
+- `com.blankj.utilcode.util.UtilsTransActivity4MainProcess`
+- `com.baidu.sapi2.activity.LoadQrUrlActivity`
+- `com.baidu.sapi2.activity.PersonalInfoActivity`
+- `com.baidu.sapi2.activity.DoubleListActivity`
+- `com.baidu.sapi2.activity.ChangeUserNameActivity`
+- `com.baidu.sapi2.activity.CertGuardianActivity`
+- `com.baidu.sapi2.activity.BindVerifyActivity` actions=BIND_VERIFY
+- `com.baidu.sapi2.activity.AuthWidgetOnlyPhoneActivity`
+- `com.baidu.sapi2.activity.IdCardOcrCameraActivity`
+- `com.baidu.sapi2.activity.ChildVerifyActivity`
+- `com.baidu.sapi2.activity.ShareResultProxyActivity`
+- `com.baidu.sapi2.activity.CurrentProcessWebviewActivity`
+- `com.baidu.sapi2.activity.RemoteProcessWebviewActivity`
+- `com.baidu.sapi2.activity.SwitchAccountActivity`
+- `com.baidu.sapi2.activity.GrantWebActivity` [exported] actions=VIEW
+- `com.baidu.sapi2.activity.ImageClipActivity`
+- `com.baidu.sapi2.activity.AuthWidgetForCashierActivity` actions=AUTH_WIDGET_FOR_CASHIER
+- `com.baidu.sapi2.activity.AuthWidgetActivity`
+- `com.baidu.sapi2.activity.NormalizeGuestAccountActivity`
+- `com.baidu.sapi2.activity.AccountToolsActivity`
+- `com.baidu.sapi2.activity.QrLoginActivity`
+- `com.baidu.sapi2.activity.BindWidgetActivity`
+- `com.baidu.sapi2.activity.AccountRealNameActivity`
+- `com.baidu.sapi2.activity.AccountCenterExternalActivity`
+- `com.baidu.sapi2.activity.AccountCenterActivity`
+- `com.baidu.sapi2.activity.RegisterActivity`
+- `com.baidu.sapi2.activity.ForgetPwdActivity`
+- `com.baidu.sapi2.activity.LoadExternalWebViewActivity`
+- `com.baidu.sapi2.activity.HorizontalScreenLoginActivity`
+- `com.baidu.sapi2.activity.YouthStyleLoginActivity`
+- `com.baidu.sapi2.activity.LoginActivity`
+- `com.baidu.sapi2.activity.OauthActivity` [exported] actions=OAUTH_ACTIVITY
+- `com.baidu.sapi2.share.ShareActivity` [exported]
+- `com.baidu.sapi2.activity.ShareActivity` [exported] actions=SHARE_ACTIVITY
+- `com.baidu.xtc.pan.activity.MainActivity` [exported] actions=MAIN
+- `com.baidu.xtc.pan.activity.AlbumActivity` [exported]
+- `com.baidu.xtc.pan.activity.AutomaticBackupActivity` [exported]
+- `com.baidu.xtc.pan.activity.HomeActivity` [exported]
+- `com.baidu.xtc.pan.activity.LoginActivity` [exported]
+- `com.baidu.xtc.pan.activity.PersonalActivity` [exported]
+- `com.baidu.xtc.pan.activity.CloudAlbumActivity` [exported]
+- `com.baidu.xtc.pan.activity.ExplainActivity` [exported]
+- `com.baidu.xtc.pan.activity.VipActivity` [exported]
+- `com.baidu.xtc.pan.activity.ImagePlayerActivity` [exported]
+- `com.baidu.xtc.pan.activity.VideoPlayerActivity` [exported]
+- `com.baidu.xtc.pan.activity.LearNingActivity` [exported]
+- `com.baidu.xtc.pan.activity.MusicActivity` [exported]
+- … 其余 12 个见 manifest.txt
+
+### service（11）
+- 导出：0，其中无权限保护：0
+- `com.baidu.sofire.MyService` actions=VIEW
+- `com.liulishuo.filedownloader.services.FileDownloadService$SeparateProcessService`
+- `com.liulishuo.filedownloader.services.FileDownloadService$SharedMainProcessService`
+- `com.blankj.utilcode.util.MessengerUtils$ServerService` actions=messenger
+- `androidx.room.MultiInstanceInvalidationService`
+- `com.baidu.netdisk.upload.service.NetdiskJobServiceMirroring2` [perm=BIND_JOB_SERVICE]
+- `com.baidu.netdisk.upload.service.NetdiskServiceMirroring2`
+- `com.baidu.netdisk.upload.service.NetdiskJobServiceMirroring1` [perm=BIND_JOB_SERVICE]
+- `com.baidu.netdisk.upload.service.NetdiskServiceMirroring1`
+- `com.baidu.netdisk.upload.service.NetdiskService`
+- `com.baidu.netdisk.upload.service.NetdiskJobService` [perm=BIND_JOB_SERVICE]
+
+### receiver（3）
+- 导出：2，其中无权限保护：2
+- `com.baidu.android.commmon.utils.GalaxyProvider` [exported] actions=GALAXY
+- `com.sdk.mobile.manager.login.cucc.ConnectionChangeReceiver` [exported] actions=mybroad
+- `com.baidu.xtc.pan.baserx.DiskReceive`
+
+### provider（12）
+- 导出：0，其中无权限保护：0
+- `com.baidu.cesium.provider.SyncProvider`
+- `com.baidu.pyramid.runtime.multiprocess.components.ServerProvider`
+- `com.baidu.sofire.MyProvider`
+- `androidx.startup.InitializationProvider`
+- `com.blankj.utilcode.util.UtilsFileProvider`
+- `com.baidu.sapi2.provider.FileProvider`
+- `com.baidu.netdisk.backup.db.provider.BackupProvider`
+- `com.baidu.netdisk.stats.storage.db.StatsProvider`
+- `com.baidu.netdisk.component.base.provider.FileSystemProviderMirroring2`
+- `com.baidu.netdisk.component.base.provider.FileSystemProviderMirroring1`
+- `com.baidu.netdisk.component.base.provider.FileSystemProvider`
+- `androidx.core.content.FileProvider`
+
+## 包结构（Top 25）
+- `com.baidu.netdisk`：521
+- `com.baidu.sapi2`：407
+- `com.google.android`：397
+- `com.baidu.xtc`：313
+- `androidx.core.view`：268
+- `com.baidu.pass`：238
+- `androidx.core.app`：203
+- `com.bumptech.glide`：161
+- `androidx.core.graphics`：142
+- `com.baidu.searchbox`：137
+- `com.baidu.sofire`：122
+- `androidx.core.content`：121
+- `androidx.constraintlayout.core`：116
+- `androidx.appcompat.widget`：101
+- `com.baidu.android`：90
+- `com.baidu.ubc`：84
+- `androidx.transition`：75
+- `com.blankj.utilcode`：75
+- `androidx.room`：74
+- `com.baidu.sso`：71
+- `com.baidu.vast`：68
+- `androidx.annotation`：67
+- `com.xtc.shareapi`：67
+- `com.baidu.cesium`：59
+- `com.cmic.sso`：59
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.constraintlayout.core.parser.CLToken`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.app.OnMultiWindowModeChangedProvider`
+- `androidx.core.app.OnNewIntentProvider`
+- `androidx.core.app.OnPictureInPictureModeChangedProvider`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.content.OnConfigurationChangedProvider`
+- `androidx.core.content.OnTrimMemoryProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationListenerCompat`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.location.LocationRequestCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.MenuProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.SavedStateHandlesProvider`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderGetKt`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `androidx.room.EntityDeletionOrUpdateAdapter`
+- `androidx.room.Update`
+- `androidx.startup.InitializationProvider`
+- `com.baidu.bdhttpdns.BDHttpDns`
+- `com.baidu.cesium.provider.SyncProvider`
+- `com.baidu.cloudsdk.common.imgloader.AsyncImageLoader`
+- `com.baidu.netdisk.IBackupFile`
+- `com.baidu.netdisk.IUploadListener`
+- `com.baidu.netdisk.account.AccountApi`
+- `com.baidu.netdisk.account.AccountLevel`
+- `com.baidu.netdisk.account.AccountUtils`
+- `com.baidu.netdisk.account.BindAccountResponse`
+- `com.baidu.netdisk.account.constant.AccountErrorCode`
+- `com.baidu.netdisk.account.io.model.AccountThirdInfo`
+- `com.baidu.netdisk.backup.BackupConfig`
+- `com.baidu.netdisk.backup.BackupInfo`
+- `com.baidu.netdisk.backup.IBackupListener`
+- `com.baidu.netdisk.backup.constant.BackupType`
+- `com.baidu.netdisk.backup.constant.DocumentBackupType`
+- `com.baidu.netdisk.backup.db.provider.BackupProvider`
+- `com.baidu.netdisk.backup.model.BackupState`
+- `com.baidu.netdisk.base.network.NetWorkMonitor`
+- `com.baidu.netdisk.base.provider.NetdiskProviderProxy`
+- `com.baidu.netdisk.cloudfile.storage.db.CloudFileProviderInfo`
+

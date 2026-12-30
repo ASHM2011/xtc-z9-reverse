@@ -1,0 +1,172 @@
+# CODE_MAP · com.tme.karaokewatch
+
+- 包名：`com.tme.karaokewatch`
+- 版本：`2.3.3.0` ｜ 应用名：WeSing
+- 源码目录：`apps/com.tme.karaokewatch/sources`
+- java 文件数：5140
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.tme.karaokewatch.module.main.HomeActivity`
+
+### activity（54）
+- 导出：14，其中无权限保护：14
+- `com.journeyapps.barcodescanner.CaptureActivity`
+- `com.tme.karaokewatch.ime.activity.InputMethodActivity` [exported]
+- `com.tme.karaokewatch.module.play.guide_to_tv.CustomCaptureActivity`
+- `com.tme.karaokewatch.module.longaudio.SearchAlbumResultActivity`
+- `com.tme.karaokewatch.module.longaudio.AlbumListActivity`
+- `com.tme.karaokewatch.module.longaudio.LongAudioLearnActivity`
+- `com.tme.karaokewatch.module.favourite.FavLongAudioListActivity`
+- `com.tme.karaokewatch.module.longaudio.AlbumDetailActivity`
+- `com.tme.karaokewatch.module.discover.page.ChipRuleActivity`
+- `com.tme.karaokewatch.module.discover.page.MakeCouponActivity`
+- `com.tme.karaokewatch.module.discover.page.record.DiscoverRecordActivity`
+- `com.tme.karaokewatch.module.discover.page.ReceiveChipActivity` [exported]
+- `com.tme.karaokewatch.module.discover.page.ShareChipActivity` [exported]
+- `com.tme.karaokewatch.module.discover.page.DiscoverResultActivity`
+- `com.tme.karaokewatch.module.vip.VipActivity`
+- `com.tme.karaokewatch.module.notice.NoticeActivity`
+- `com.tme.karaokewatch.module.recognize.RecognizeActivity`
+- `com.tme.karaokewatch.module.longaudio.LongAudioPlayActivity` [exported]
+- `com.tme.karaokewatch.code_login.LoginQrCodeActivity`
+- `com.tme.karaokewatch.module.rank.ui.RankListActivity`
+- `com.tme.karaokewatch.module.rank.ui.RankFriendActivity`
+- `com.tme.karaokewatch.module.rank.ui.RankActivity`
+- `com.tme.karaokewatch.module.pk.OnlinePKActivity` [exported]
+- `com.tme.karaokewatch.module.speedgame.SpeedGameActivity` [exported]
+- `com.tme.karaokewatch.module.third.ThirdStartActivity` [exported]
+- `com.tme.karaokewatch.module.publish.FinishRecordActivity` [exported]
+- `com.tme.karaokewatch.module.play.ui.PlaylistActivity`
+- `com.tme.karaokewatch.module.listen.ListenActivity` [exported]
+- `com.tme.karaokewatch.module.play.ui.PlayActivity` [exported]
+- `com.tme.karaokewatch.module.play.ui.PlayBookActivity` [exported]
+- `com.tme.karaokewatch.module.problemfeedback.ProblemFeedbackActivity`
+- `com.tme.karaokewatch.app.PageLoaderActivity`
+- `com.tme.karaokewatch.module.singer.SingerSongListActivity`
+- `com.tme.karaokewatch.module.search.SearchResultActivity`
+- `com.tme.karaokewatch.module.search.SearchActivity`
+- `com.tme.karaokewatch.module.theme.ThemeSongListActivity`
+- `com.tme.karaokewatch.module.user.ProfileModifyActivity`
+- `com.tme.karaokewatch.module.main.SubTabActivity`
+- `com.tme.karaokewatch.module.favourite.FavSongListActivity` [exported]
+- `com.tme.karaokewatch.module.songlist.PlaylistSongListActivity`
+- `com.tme.karaokewatch.module.recommend.RecomSongListActivity`
+- `com.tme.karaokewatch.module.ranksong.TopSongListActivity`
+- `com.tme.karaokewatch.module.game.ui.GuessGameActivity` [exported]
+- `com.tme.karaokewatch.module.setting.SettingActivity`
+- `com.tme.karaokewatch.module.user.PersonalCenterActivity`
+- `com.tme.karaokewatch.module.login.LoginActivity`
+- `com.tme.karaokewatch.module.user.RecordNumberActivity`
+- `com.tme.karaokewatch.module.protocol.UserAgreementActivity`
+- `com.tme.karaokewatch.module.main.HomeActivity` [exported] actions=MAIN
+- `com.tme.karaokewatch.module.protocol.ProtocolActivity`
+- `com.tme.karaokewatch.module.util.AgeSelectionActivity`
+- `com.tme.karaokewatch.module.report.MenuActivity`
+- `com.tme.karaokewatch.module.report.ReportMisconductActivity`
+- `com.tme.karaokewatch.module.protocol.QRCodeActivity`
+
+### service（3）
+- 导出：0，其中无权限保护：0
+- `com.tencent.base.os.clock.JobClockReceiver` [perm=BIND_JOB_SERVICE]
+- `com.tencent.wns.service.WnsMain` actions=WnsMain
+- `com.tme.karaokewatch.common.KaraokeMusicService`
+
+### receiver（3）
+- 导出：1，其中无权限保护：1
+- `com.xtc.system.music.notification.MusicNotificationReceiver`
+- `com.tme.karaokewatch.common.NotificationBroadcastReceiver` [exported] actions=NOTIFICATION_PREVIOUS,NOTIFICATION_NEXT,NOTIFICATION_PLAY_PAUSE
+- `com.tme.karaokewatch.module.push.WnsPushReceiver` actions=karaokewatch
+
+### provider（1）
+- 导出：0，其中无权限保护：0
+- `me.jessyan.autosize.InitProvider`
+
+## 包结构（Top 25）
+- `com.tme.karaokewatch`：626
+- `proto_ktvdata`：399
+- `com.bumptech.glide`：276
+- `com.google.android`：222
+- `com.tencent.beacon`：174
+- `com.tencent.mtt`：161
+- `com.google.zxing`：149
+- `kotlinx.coroutines`：100
+- `com.tencent.qmsp`：97
+- `androidx.datastore.preferences`：90
+- `proto_kg_tv`：85
+- `com.tencent.karaoke`：84
+- `com.tme.fireeye`：82
+- `androidx.appcompat.widget`：73
+- `com.tencent.wns`：66
+- `com.xtc.shareapi`：66
+- `com.qq.wx`：63
+- `proto_kg_tv.cnst`：57
+- `com.google.gson`：54
+- `kotlinx.coroutines.flow`：54
+- `com.tencent.tmachine`：50
+- `com.tme.lib_guess_game`：49
+- `PROTO_UGC_WEBAPP`：48
+- `proto_ktvdata.cnst`：48
+- `androidx.lifecycle`：47
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `FileUpload.FileUploadControlReq`
+- `FileUpload.PhotoUploadInfoRsp`
+- `FileUpload.PicUploadControlInfo`
+- `FileUpload.SongUploadControlInfo`
+- `FileUpload.SongUploadInfoRsp`
+- `androidx.core.content.FileProvider`
+- `androidx.datastore.core.SingleProcessDataStore$handleUpdate$1`
+- `androidx.datastore.core.SingleProcessDataStore$readAndInit$api$1$updateData$1`
+- `androidx.datastore.preferences.core.PreferenceDataStore$updateData$2`
+- `com.google.gson.stream.JsonToken`
+- `com.google.webp.libwebpJNI`
+- `com.journeyapps.barcodescanner.CameraPreview`
+- `com.journeyapps.barcodescanner.camera.CameraSettings`
+- `com.meituan.android.walle.SignatureNotFoundException`
+- `com.qq.wx.voice.embed.recognizer.GrammarNative`
+- `com.qq.wx.voice.embed.recognizer.InfoRecorder`
+- `com.qq.wx.voice.embed.recognizer.VoiceRecordState`
+- `com.qq.wx.voice.embed.vad.EVadNative`
+- `com.qq.wx.voice.recognizer.InfoRecorder`
+- `com.qq.wx.voice.recognizer.VoiceRecordState`
+- `com.qq.wx.voice.util.ManagerInfoRecord`
+- `com.qq.wx.voice.vad.EVadNative`
+- `com.qq.wx.voice.vad.TRSilkNative`
+- `com.tencent.base.os.Native`
+- `com.tencent.base.os.info.ServiceProvider`
+- `com.tencent.beacon.pack.EventRecordV2`
+- `com.tencent.beacon.pack.SocketRequestPackage`
+- `com.tencent.beacon.pack.SocketResponsePackage`
+- `com.tencent.beacon.qimei.IAsyncQimeiListener`
+- `com.tencent.beacon.upload.UploadHandleListener`
+- `com.tencent.karaoke.audiobasesdk.commom.RecordPublicProcessorModule`
+- `com.tencent.karaoke.recordsdk.media.KaraRecordService`
+- `com.tencent.libunifydownload.unifybase.os.info.ServiceProvider`
+- `com.tencent.mmkv.MMKVContentProvider`
+- `com.tencent.qqmusic.business.lyricnew.QRCDesDecrypt`
+- `com.tencent.tmachine.trace.core.IProviderListener`
+- `com.tencent.tmachine.trace.provider.IProvider`
+- `com.tencent.tmachine.trace.provider.Provider`
+- `com.tencent.tmachine.trace.provider.stacktrace.StackTraceMonitor`
+- `com.tencent.wns.data.JniUserData`
+- `com.tencent.wns.data.JniUserMapData`
+- `com.tencent.wns.jce.QMF_PROTOCAL.QmfTokenInfo`
+- `com.tencent.wns.openssl.OpenSSLNative`
+- `com.tencent.wns.service.LogUploadDataSource`
+- `com.tencent.wns.service.WnsNative`
+- `com.tencent.wns.service.WnsNativeCallback`
+- `com.tencent.wns.service.WnsUploadWrapper`
+- `com.tme.fireeye.crash.comm.crashrecord.CrashRecordBean`
+- `com.tme.fireeye.crash.crashmodule.anr.SignalAnrTracer`
+- `com.tme.fireeye.crash.crashmodule.jni.NativeCrashHandler`
+- `com.tme.fireeye.crash.crashmodule.jni.NativeExceptionHandler`
+- `com.tme.fireeye.crash.crashmodule.jni.NativeExceptionHandlerImp`
+- `com.tme.fireeye.crash.protocol.fireeye.ExceptionUpload`
+- `com.tme.fireeye.crash.protocol.fireeye.ExceptionUploadPackage`
+- `com.tme.fireeye.crash.protocol.fireeye.RqdSecurity`
+- `com.tme.karaoke.upload.IUploadRequestCallback`
+- `com.tme.karaoke.upload.IUploadTaskDataSource`
+- `com.tme.karaoke.upload.UploadManager`
+- `com.tme.karaoke.upload.UploadNativeCallback`
+- `com.tme.karaokewatch.common.reporter.click.UploadReportReq`
+

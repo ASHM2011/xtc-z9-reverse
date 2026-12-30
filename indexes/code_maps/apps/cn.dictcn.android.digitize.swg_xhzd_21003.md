@@ -1,0 +1,187 @@
+# CODE_MAP · cn.dictcn.android.digitize.swg_xhzd_21003
+
+- 包名：`cn.dictcn.android.digitize.swg_xhzd_21003`
+- 版本：`3.0.638` ｜ 应用名：新华字典
+- 源码目录：`apps/cn.dictcn.android.digitize.swg_xhzd_21003/sources`
+- java 文件数：6398
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`cn.dictcn.android.digitize.module.home.activity.HaidiiWearInitActivity`
+
+### activity（89）
+- 导出：3，其中无权限保护：3
+- `com.journeyapps.barcodescanner.CaptureActivity`
+- `com.haidii.policy.ui.UserComplaintActivity`
+- `com.haidii.policy.ui.UserFeedBackActivity`
+- `com.haidii.policy.ui.HelpAndFeedbackActivity` actions=feedback
+- `com.haidii.policy.ui.UserAccountCancellationActivity`
+- `com.haidii.policy.ui.WebImageShowActivity`
+- `com.haidii.policy.ui.AboutAppShowActivity`
+- `com.haidii.policy.ui.UserPolicyShowActivity`
+- `com.haidii.framework.ui.activity.AppPermissionDescActivity`
+- `com.haidii.framework.ui.activity.AppImageShowActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearYCDetailActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearYCUnitActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearRestReminderActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationAddRecordingActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationChoosePinyinActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationAccordingWordAddWordActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationAccordingPinyinAddWordActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationSelectInputActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationSettingActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationFinishActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationPlayActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationWordListActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationEditLessonActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationMainActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearVolumeControlActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearListenIdiomActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearExtraWordsActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearSuggestionActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearInnerKeyBoardInputActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearKeyBoardInputActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearJinfanActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearFuluStudyActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearBianxiActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWordPlayStrokeActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWordPlaySoundActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearGroupOfWordActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWordListActivity`
+- `cn.dictcn.android.digitize.module.home.activity.HaidiiWearNoviceLoginHelpActivity`
+- `cn.dictcn.android.digitize.module.home.activity.HaidiiWearNoviceTaskFinishActivity`
+- `cn.dictcn.android.digitize.module.home.activity.HaidiiWearNoviceTaskActivity`
+- `cn.dictcn.android.digitize.module.home.activity.HaidiiWearWelcomeActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearPermissionActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWordEasyWrongActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearIndexWordListActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictInputActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearIndexInputActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearIndexChildActivity`
+- `cn.dictcn.android.digitize.module.other.activity.HaidiiWearCacheClearActivity`
+- `cn.dictcn.android.digitize.module.other.activity.HaidiiWearPrivacyPolicyActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWordBushouActivity`
+- `cn.dictcn.android.digitize.module.hms.activity.HaidiiWearAdDetailActivity`
+- `cn.dictcn.android.digitize.module.hms.activity.HaidiiWearQrCodeActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDailyBdcAchievementActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDailyBdcProcessActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDailyBdcActivity` [exported] actions=bdc
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearHistoryActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWordZuciActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWordDetailActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearVoiceInputActivity`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearWriteInputActivity`
+- … 其余 29 个见 manifest.txt
+
+### service（3）
+- 导出：1，其中无权限保护：0
+- `androidx.work.impl.background.systemjob.SystemJobService` [exported, perm=BIND_JOB_SERVICE]
+- `androidx.work.impl.background.systemalarm.SystemAlarmService`
+- `cn.dictcn.android.digitize.module.media.HaidiiAudioService` actions=MediaBrowserService
+
+### receiver（8）
+- 导出：1，其中无权限保护：1
+- `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver` actions=UpdateProxies
+- `androidx.work.impl.background.systemalarm.RescheduleReceiver` actions=BOOT_COMPLETED,TIME_SET,TIMEZONE_CHANGED
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy` actions=CONNECTIVITY_CHANGE
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy` actions=DEVICE_STORAGE_LOW,DEVICE_STORAGE_OK
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy` actions=BATTERY_OKAY,BATTERY_LOW
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy` actions=ACTION_POWER_CONNECTED,ACTION_POWER_DISCONNECTED
+- `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver`
+- `android.support.v4.media.session.MediaButtonReceiver` [exported] actions=MEDIA_BUTTON
+
+### provider（4）
+- 导出：1，其中无权限保护：1
+- `android.arch.lifecycle.ProcessLifecycleOwnerInitializer`
+- `androidx.work.impl.WorkManagerInitializer`
+- `android.support.v4.content.FileProvider`
+- `cn.dictcn.android.digitize.provider.DailyBdcDataUpdateProvider` [exported]
+
+## 包结构（Top 25）
+- `kotlin.reflect.jvm`：1215
+- `cn.dictcn.android`：889
+- `org.apache.commons`：347
+- `kotlinx.coroutines.flow`：268
+- `android.support.v4`：233
+- `com.bumptech.glide`：211
+- `b.c.b`：191
+- `com.alibaba.sdk`：171
+- `android.support.v7`：164
+- `kotlinx.coroutines`：148
+- `com.haidii.framework`：135
+- `kotlin.collections`：126
+- `android.support.design`：107
+- `kotlinx.coroutines.channels`：107
+- `kotlin`：97
+- `android.support.constraint`：86
+- `kotlin.jvm.internal`：84
+- `kotlin.sequences`：84
+- `androidx.work.impl`：83
+- `com.google.gson`：79
+- `kotlinx.coroutines.internal`：71
+- `kotlin.text`：62
+- `b.d.c`：58
+- `android.support.annotation`：51
+- `android.support.transition`：49
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `android.arch.persistence.room.Update`
+- `android.support.v4.content.AsyncTaskLoader`
+- `android.support.v4.content.FileProvider`
+- `android.support.v4.content.res.FontResourcesParserCompat$ProviderResourceEntry`
+- `android.support.v4.media.VolumeProviderCompat$ControlType`
+- `android.support.v4.util.Pools$SynchronizedPool`
+- `android.support.v7.widget.ShareActionProvider`
+- `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver`
+- `androidx.work.impl.utils.SynchronousExecutor`
+- `cn.dictcn.android.digitize.databinding.ActivityAccountCancellationBinding`
+- `cn.dictcn.android.digitize.databinding.ActivityDictationAddRecordingBinding`
+- `cn.dictcn.android.digitize.databinding.ActivityNoviceLoginHelpBinding`
+- `cn.dictcn.android.digitize.databinding.ActivityNoviceLoginHelpNextBinding`
+- `cn.dictcn.android.digitize.databinding.DialogLayoutAccountCancellationConfirmBinding`
+- `cn.dictcn.android.digitize.databinding.FragmentPkUnloginLayoutBinding`
+- `cn.dictcn.android.digitize.databinding.FragmentRecordLayoutBinding`
+- `cn.dictcn.android.digitize.databinding.ItemRecordEmptyLayoutBinding`
+- `cn.dictcn.android.digitize.databinding.ItemRecordHeaderLayoutBinding`
+- `cn.dictcn.android.digitize.databinding.ItemRecordInfoLayoutBinding`
+- `cn.dictcn.android.digitize.databinding.LayoutOpenGiftPackUnloginBinding`
+- `cn.dictcn.android.digitize.databinding.LayoutOpenGiftPackUnloginHelpBinding`
+- `cn.dictcn.android.digitize.module.dict.activity.HaidiiWearDictationAddRecordingActivity`
+- `cn.dictcn.android.digitize.module.dict.adapter.HaidiiWearRecordAdapter`
+- `cn.dictcn.android.digitize.module.dict.fragment.HaidiiWearRecordFragment`
+- `cn.dictcn.android.digitize.module.home.activity.HaidiiWearNoviceLoginHelpActivity`
+- `cn.dictcn.android.digitize.pojo.AccountInfo`
+- `cn.dictcn.android.digitize.pojo.AccountUserBean`
+- `cn.dictcn.android.digitize.pojo.DictRecord`
+- `cn.dictcn.android.digitize.pojo.DictRecordJsonAdapter`
+- `cn.dictcn.android.digitize.pojo.UpdateBean`
+- `cn.dictcn.android.digitize.provider.DailyBdcDataUpdateProvider`
+- `cn.dictcn.android.digitize.receiver.ApkInstallReceiver`
+- `cn.dictcn.android.digitize.view.signaturepad.views.SignaturePad`
+- `com.alibaba.idst.nui.INativeFileTransCallback`
+- `com.alibaba.idst.nui.INativeNuiCallback`
+- `com.alibaba.idst.nui.INativeSpeechRecognizerCallback`
+- `com.alibaba.idst.nui.INativeSpeechTranscriberCallback`
+- `com.alibaba.idst.nui.INativeStreamInputTtsCallback`
+- `com.alibaba.idst.nui.INativeTtsCallback`
+- `com.alibaba.idst.nui.NativeNui`
+- `com.alibaba.sdk.android.httpdns.HTTPDNSResult`
+- `com.alibaba.sdk.android.httpdns.HttpDns`
+- `com.alibaba.sdk.android.httpdns.HttpDnsService`
+- `com.alibaba.sdk.android.httpdns.HttpDnsSettings`
+- `com.alibaba.sdk.android.httpdns.SyncService`
+- `com.alibaba.sdk.android.httpdns.log.HttpDnsLog`
+- `com.alibaba.sdk.android.httpdns.net.HttpDnsNetworkDetector`
+- `com.alibaba.sdk.android.logger.interceptor.ILogInterceptor`
+- `com.chad.library.adapter.base.diff.BaseQuickAdapterListUpdateCallback`
+- `com.chad.library.adapter.base.provider.BaseItemProvider`
+- `com.chad.library.adapter.base.util.ItemProviderException`
+- `com.chad.library.adapter.base.util.ProviderDelegate`
+- `com.haidii.framework.api.HaidiiAppAccountApi`
+- `com.haidii.framework.api.HaidiiAppClipboardApi`
+- `com.haidii.framework.api.HaidiiAppSocketApi`
+- `com.haidii.framework.api.HaidiiAppSocketApi$Companion$TAG$2`
+- `com.haidii.framework.api.HaidiiAppSocketApi$Companion$startConnecting$1`
+- `com.haidii.framework.base.AppDispatcherActivity$addUserLoginListener$1`
+- `com.haidii.framework.constant.AppPayConstant$AppCtype`
+- `com.haidii.framework.constant.AppWebSocketConstant$AppEventAction`
+

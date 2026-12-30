@@ -1,0 +1,172 @@
+# CODE_MAP · com.xtc.datacenter
+
+- 包名：`com.xtc.datacenter`
+- 版本：`13.1.31.Develop_AW_DataCenter_J420_Gfffc55d` ｜ 应用名：数据中心
+- 源码目录：`apps/com.xtc.datacenter/sources`
+- java 文件数：9586
+
+## 入口 / 组件
+- LAUNCHER Activity：无（系统服务型/无界面，或静态注册被剥离）
+
+### activity（8）
+- 导出：5，其中无权限保护：5
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.xtc.ui.NotificationActivity` [exported]
+- `com.xtc.ui.AltitudeThemeTipActivity`
+- `com.xtc.ui.TripSosActivity` [exported]
+- `com.xtc.location.module.view.LocationPathActivity` [exported] actions=LOCATION_PATH
+- `com.xtc.location.module.view.LocationStatusActivity` [exported] actions=LOCATION_STATUS
+- `com.xtc.dataservice.sync.selftest.ui.DataCenterSelfTestActivity` [exported]
+
+### service（19）
+- 导出：11，其中无权限保护：10
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.common.keepalive.KeepAliveHostService` [exported] actions=KEEP_ALIVE
+- `com.xtc.dataservice.core.android.AndroidProvideService` [exported] actions=provide_client
+- `com.xtc.dataservice.core.android.AndroidSessionService` [exported] actions=session_service
+- `com.xtc.dataservice.core.android.AndroidHistoryService` [exported] actions=history_service
+- `com.xtc.dataservice.core.android.AndroidSensorService` [exported] actions=sensor_service
+- `com.xtc.protocol.receiver.SyncDataService`
+- `com.xtc.protocol.SportHealthService` [exported] actions=SportHealthService,trigger,action_pull_protocol_data
+- `com.amap.api.location.APSService`
+- `com.tencent.map.geolocation.s`
+- `com.baidu.location.f`
+- `com.xtc.location.module.service.SyncDataService`
+- `com.xtc.location.module.service.ExternalLctService` [exported] actions=LCT_STATUS,START_LOC
+- `com.xtc.location.module.service.PathGuardLctService`
+- `com.xtc.location.module.service.LockedUploadPhotoService` [exported] actions=LOCKED_UPLOAD_PHOTO
+- `com.xtc.location.module.service.WakeupService` [exported] actions=WAKE_UP
+- `com.xtc.location.module.service.LocationService` [exported, perm=LOCATION] actions=LocationService
+- `com.xtc.iot.ipcserver.XtcBleService` [exported] actions=XtcBleService
+- `com.xtc.iot.XtcIotService` actions=ACTION_START_DELAY_TIMES_ALARM,ACTION_STOP_DELAY_TIMES_ALARM,ACTION_DELAY_BLUETOOTH_CLOSE_TIMES_FIRST
+
+### receiver（26）
+- 导出：21，其中无权限保护：19
+- `androidx.profileinstaller.ProfileInstallReceiver` [exported, perm=DUMP] actions=INSTALL_PROFILE,SKIP_FILE,SAVE_PROFILE
+- `com.xtc.dataservice.common.service.ScheduleServiceImpl$TriggerReceiver` [exported]
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.dataservice.event.auto.AutoRebootReceiver` actions=action_Auto_Reboot
+- `com.xtc.dataservice.event.im.DataCenterImReceiver` [exported] actions=data
+- `com.xtc.dataservice.config.android.PushConfigRefreshReceiver` [exported] actions=conf_update,FIRST_BIND_WATCH
+- `com.xtc.dataservice.sync.common.DataServiceImReceiver` [exported] actions=data
+- `com.xtc.remote_config.PushConfigImReceiver` [exported] actions=conf_update,data
+- `com.xtc.protocol.receiver.McuCommandIMPushReceiver` [exported] actions=data
+- `com.xtc.protocol.receiver.SyncDataReceiver` [exported] actions=SYNC_DATA_DATACENTER
+- `com.xtc.protocol.receiver.OnBindReceiver` [exported] actions=FIRST_BIND_WATCH
+- `com.xtc.location.gps.ConfigurationReceiver` [exported] actions=Config_Gps,Reset_Interval,Set_Interval
+- `com.xtc.location.receiver.SyncDataReceiver` [exported] actions=SYNC_DATA_DATACENTER
+- `com.xtc.location.receiver.NaviReceiver` [exported, perm=NAVI] actions=board
+- `com.xtc.location.receiver.LctLauncherReceiver` [exported] actions=SYSTEM_ALARM_LCT_INIT
+- `com.xtc.location.receiver.LocationHeartBeatReceiver` [exported] actions=trigger
+- `com.xtc.location.receiver.AlarmReceiver` [exported] actions=SYSTEM_GUARD_GET_BASE_DATA,SYSTEM_GUARD_SEND_BASE_DATA,SYSTEM_TIMELY_LOCATION_STOP
+- `com.xtc.location.lct.receiver.LctWatchLossReceiver` actions=LOSS
+- `com.xtc.location.lct.receiver.LctPowerSaveReceiver` [perm=Lct] actions=POWER_SAVE_CHANGE
+- `com.xtc.location.lct.statenew.receiver.TrackLocationReceiver` [perm=Lct] actions=action_Track_Location
+- `com.xtc.location.lct.receiver.LctReceiver` [perm=Lct] actions=action_SCHEDULE_LCT,action_PASSIVE_LCT,SYSTEM_ALARM_PATH_CHECK_CONFIG
+- `com.xtc.location.receiver.LocationReceiver` [exported] actions=data,REQUEST_LOCATION,requestLocation
+- `com.xtc.iot.IotImReceiver` [exported] actions=data
+- `com.xtc.dataservice.sync.selftest.DataCenterSelfTestLaunchReceiver` [exported] actions=LAUNCH_SELF_TEST_UI
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.datacenter.DataCenterTestReceiver` [exported] actions=Test
+
+### provider（8）
+- 导出：6，其中无权限保护：6
+- `androidx.startup.InitializationProvider`
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.protocol.provider.SportSummaryProvider` [exported]
+- `com.xtc.protocol.provider.XtcSensorProvider` [exported]
+- `com.xtc.protocol.provider.HeartRateContentProvider` [exported]
+- `com.xtc.location.provider.SdkLocationProvider` [exported]
+- `com.xtc.datacenter.SensitiveProvider` [exported]
+- `com.xtc.datacenter.MultiDexInitProvider`
+
+## 包结构（Top 25）
+- `com.xtc.datacenter`：3399
+- `kotlin.reflect.jvm`：510
+- `com.xtc.location`：491
+- `com.xtc.dataservice`：455
+- `c.t.m`：260
+- `com.sharedream.geek`：180
+- `com.google.protobuf`：172
+- `com.xtc.ui`：161
+- `com.j256.ormlite`：159
+- `com.qiniu.android`：151
+- `com.baidu.location`：133
+- `com.baidu.mapauto`：126
+- `org.conscrypt`：123
+- `com.xtc.business_guard`：120
+- `com.baidu.mshield`：118
+- `com.xtc.im`：113
+- `com.xtc.ultraframework`：108
+- `kotlinx.coroutines.flow`：100
+- `com.baidu.placesemantic`：98
+- `com.xtc.datacollector`：98
+- `rx.internal.operators`：93
+- `com.vividsolutions.jts`：75
+- `androidx.annotation`：68
+- `androidx.constraintlayout.core`：67
+- `androidx.appcompat.widget`：64
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.app.ActionBarDrawerToggle$DelegateProvider`
+- `androidx.appcompat.widget.ShareActionProvider$OnShareTargetSelectedListener`
+- `androidx.core.app.OnMultiWindowModeChangedProvider`
+- `androidx.core.app.OnNewIntentProvider`
+- `androidx.core.app.OnPictureInPictureModeChangedProvider`
+- `androidx.core.app.OnUserLeaveHintProvider`
+- `androidx.core.content.FileProvider$PathStrategy`
+- `androidx.core.content.OnConfigurationChangedProvider`
+- `androidx.core.content.OnTrimMemoryProvider`
+- `androidx.core.location.LocationListenerCompat`
+- `androidx.core.location.LocationRequestCompat$Quality`
+- `androidx.core.os.CancellationSignal$OnCancelListener`
+- `androidx.core.provider.FontProvider$ContentQueryWrapper`
+- `androidx.core.view.ActionProvider$SubUiVisibilityListener`
+- `androidx.core.view.ActionProvider$VisibilityListener`
+- `androidx.core.view.DifferentialMotionFlingController$DifferentialVelocityProvider`
+- `androidx.core.view.MenuProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.dynamicanimation.animation.DynamicAnimation$OnAnimationUpdateListener`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider$Factory`
+- `androidx.loader.content.ModernAsyncTask$Status`
+- `androidx.profileinstaller.ProfileInstallReceiver`
+- `androidx.profileinstaller.ProfileInstaller$DiagnosticCode`
+- `androidx.profileinstaller.ProfileInstaller$DiagnosticsCallback`
+- `androidx.profileinstaller.ProfileInstaller$ResultCode`
+- `androidx.profileinstaller.ProfileInstallerInitializer`
+- `androidx.recyclerview.widget.AsyncListDiffer$ListListener`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `androidx.recyclerview.widget.RecyclerView$SmoothScroller$ScrollVectorProvider`
+- `androidx.savedstate.SavedStateRegistry$SavedStateProvider`
+- `androidx.startup.InitializationProvider`
+- `com.amap.api.location.AMapLocation`
+- `com.amap.api.location.AMapLocationClient`
+- `com.amap.api.location.AMapLocationClientOption`
+- `com.amap.api.location.AMapLocationListener`
+- `com.amap.api.location.AMapLocationQualityReport`
+- `com.amap.api.location.IReGeoLocationCallback`
+- `com.amap.api.location.UmidtokenInfo`
+- `com.baidu.bdhttpdns.BDHttpDns`
+- `com.baidu.bdhttpdns.BDHttpDnsResult`
+- `com.baidu.lbsapi.auth.HttpAsyncTask`
+- `com.baidu.lbsapi.auth.HttpSyncTask`
+- `com.baidu.location.BDAbstractLocationListener`
+- `com.baidu.location.BDLocation`
+- `com.baidu.location.BDLocationListener`
+- `com.baidu.location.Jni`
+- `com.baidu.location.LocationClient`
+- `com.baidu.location.LocationClientOption`
+- `com.baidu.location.LocationConst`
+- `com.baidu.location.indoor.mapversion.IndoorJni`
+- `com.baidu.mapapi.JNIInitializer`
+- `com.baidu.mapapi.NetworkUpdate2MapListener`
+- `com.baidu.mapapi.http.AsyncHttpClient`
+- `com.baidu.mapapi.http.wrapper.AsyncResponse`
+- `com.baidu.mapapi.http.wrapper.SignUtils`
+- `com.baidu.mapsdkplatform.comapi.NativeLoader`
+- `com.baidu.mapsdkplatform.comapi.util.IAdvPermissionUpdateListener`
+- `com.baidu.mapsdkplatform.comapi.util.SyncSysInfo`
+- `com.baidu.mapsdkplatform.comapi.util.SysUpdateObservable`
+

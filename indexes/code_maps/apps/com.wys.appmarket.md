@@ -1,0 +1,201 @@
+# CODE_MAP · com.wys.appmarket
+
+- 包名：`com.wys.appmarket`
+- 版本：`4.1` ｜ 应用名：微思应用商店
+- 源码目录：`apps/com.wys.appmarket/sources`
+- java 文件数：10183
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.wys.appmarket.ui.main.MainActivity`
+
+### activity（116）
+- 导出：3，其中无权限保护：3
+- `com.mobads.vivask.base.common.LandscapeTransparentAdActivity`
+- `com.mobads.vivask.base.common.PortraitTransparentAdActivity`
+- `com.mobads.vivask.base.common.LandscapeAdActivity`
+- `com.mobads.vivask.base.common.PortraitAdActivity`
+- `com.mobads.vivask.base.common.AdActivity`
+- `com.mobads.vivask.base.common.TransparentAdActivity`
+- `com.bytedance.msdk.api.activity.TTTransparentActivity`
+- `com.bytedance.msdk.api.activity.TTDelegateActivity`
+- `com.byted.live.lite.Activity_bytelive_singleInstance1`
+- `com.byted.live.lite.Activity_main_singleTop4`
+- `com.byted.live.lite.Activity_main_singleTop3`
+- `com.byted.live.lite.Activity_main_singleTop6`
+- `com.byted.live.lite.Activity_main_singleTop5`
+- `com.byted.live.lite.Activity_main_singleInstance1`
+- `com.byted.live.lite.Activity_main_singleTop2`
+- `com.byted.live.lite.Activity_main_singleTop1`
+- `com.byted.live.lite.Activity_main_standard`
+- `com.byted.live.lite.Activity_main_singleTask4`
+- `com.byted.live.lite.Activity_main_singleTask3`
+- `com.byted.live.lite.Activity_main_singleTask2`
+- `com.byted.live.lite.Activity_main_singleTask1`
+- `com.byted.live.lite.Activity_bytelive_singleTask3`
+- `com.byted.live.lite.Activity_bytelive_singleTask2`
+- `com.byted.live.lite.Activity_bytelive_singleTop6`
+- `com.byted.live.lite.Activity_bytelive_singleTask1`
+- `com.byted.live.lite.Activity_bytelive_singleTop1`
+- `com.byted.live.lite.Activity_bytelive_standard`
+- `com.byted.live.lite.Activity_bytelive_singleTop4`
+- `com.byted.live.lite.Activity_bytelive_singleTop5`
+- `com.byted.live.lite.Activity_bytelive_singleTop2`
+- `com.byted.live.lite.Activity_bytelive_singleTop3`
+- `com.byted.live.lite.Activity_bytelive_singleTask4`
+- `com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait5`
+- `com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait4`
+- `com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait3`
+- `com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait2`
+- `com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait`
+- `com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityLiveProcessProxy` [exported]
+- `com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityProxy` [exported]
+- `com.byazt.nu.ApiDownloadHandleNotificationActivity`
+- `com.byazt.qde.Stub_SingleTask_Activity`
+- `com.byazt.qde.Stub_SingleTask_Activity_T`
+- `com.byazt.qde.Stub_Activity`
+- `com.byazt.qde.Stub_Standard_Landscape_Activity`
+- `com.byazt.qde.Stub_Standard_Activity_T`
+- `com.byazt.qde.Stub_Standard_Portrait_Activity`
+- `com.byazt.qde.Stub_Standard_Activity`
+- `com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoLandscapeActivity`
+- `com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoLandscapeActivity`
+- `com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity`
+- `com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoActivity`
+- `com.bytedance.sdk.openadsdk.core.activity.base.TTDelegateActivity`
+- `com.bytedance.sdk.openadsdk.core.activity.base.TTVideoScrollWebPageActivity`
+- `com.bytedance.sdk.openadsdk.core.activity.base.TTVideoWebPageActivity`
+- `com.bytedance.sdk.openadsdk.core.activity.base.TTSevenScreenWebPageActivity`
+- `com.bytedance.sdk.openadsdk.core.activity.base.TTWebPageActivity`
+- `com.bytedance.sdk.openadsdk.core.activity.base.TTNativePageActivity`
+- `com.byazt.y.JumpUnknownSourceActivity`
+- `com.ss.android.socialbase.appdownloader.view.DownloadTaskDeleteActivity`
+- `com.ss.android.socialbase.appdownloader.view.DownloadHandleNotificationActivity`
+- … 其余 56 个见 manifest.txt
+
+### service（11）
+- 导出：0，其中无权限保护：0
+- `com.byazt.nu.ApiDownloadHandlerService`
+- `com.byazt.wzi.BinderPoolService`
+- `com.byazt.zz.CSJIndependentProcessDownloadService` actions=remote
+- `com.byazt.zz.SqlDownloadCacheService`
+- `com.byazt.b.DownloadHandleService`
+- `com.byazt.zz.CSJDownloadService`
+- `com.byazt.n.DownloadNotificationService`
+- `com.byazt.z.RetryJobSchedulerService` [perm=BIND_JOB_SERVICE]
+- `com.byazt.z.DownloadHandlerService`
+- `com.octopus.ad.DownloadService`
+- `com.qq.e.comm.DownloadService`
+
+### receiver（3）
+- 导出：1，其中无权限保护：0
+- `androidx.profileinstaller.ProfileInstallReceiver` [exported, perm=DUMP] actions=INSTALL_PROFILE,SKIP_FILE,SAVE_PROFILE
+- `com.byazt.zs.DownloadReceiver`
+- `com.byazt.za.Collector`
+
+### provider（15）
+- 导出：0，其中无权限保护：0
+- `androidx.startup.InitializationProvider`
+- `com.mobads.vivask.SigmobFileProvider`
+- `com.byted.live.lite.ServerManager_downloader`
+- `com.byted.live.lite.ServerManager_push`
+- `com.byted.live.lite.ServerManager_bytelive`
+- `com.bytedance.android.openliveplugin.process.server.LiveServerManager`
+- `com.byazt.uk.FileProvider`
+- `com.byazt.sj.MainProcessProviderProxy`
+- `com.byazt.quv.MainServerManager`
+- `com.byazt.vf.TTMultiProvider`
+- `com.byazt.gg.MainServerManager`
+- `com.byazt.gg.DownloaderServerManager`
+- `com.octopus.ad.OctopusProvider`
+- `com.baidu.mobads.sdk.api.BdFileProvider`
+- `androidx.core.content.FileProvider`
+
+## 包结构（Top 25）
+- `com.hzhj.libs`：2696
+- `com.mobads.vivask`：607
+- `com.wys.appmarket`：382
+- `com.mobads.vivatb`：254
+- `com.google.zxing`：231
+- `com.baidu.mobads`：223
+- `com.bykv.vk`：193
+- `com.mobads.vivacn`：119
+- `com.qq.e`：117
+- `com.mobads.wire`：116
+- `ms.bz.bd`：105
+- `com.byazt.omf`：94
+- `com.google.gson`：75
+- `com.byazt.ete`：72
+- `com.bytedance.android`：61
+- `retrofit2`：54
+- `com.mobads.devicehelper`：47
+- `com.bytedance.pangle`：46
+- `com.byazt.qx`：45
+- `com.google.android`：44
+- `com.mobads.volley`：44
+- `com.byazt.aas`：41
+- `com.byazt.c`：40
+- `com.byazt.fs`：40
+- `com.hzhj.openads`：38
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.core.content.FileProvider`
+- `androidx.profileinstaller.ProfileInstallReceiver`
+- `androidx.profileinstaller.ProfileInstallerInitializer`
+- `androidx.startup.InitializationProvider`
+- `com.baidu.mobads.sdk.api.BaiduNativeManager`
+- `com.baidu.mobads.sdk.api.BdFileProvider`
+- `com.baidu.mobads.sdk.api.BdShellActivity`
+- `com.baidu.mobads.sdk.api.FeedNativeView`
+- `com.baidu.mobads.sdk.api.INativeVideoListener`
+- `com.baidu.mobads.sdk.api.IPromoteInstallAdInfo`
+- `com.baidu.mobads.sdk.api.NativeBookmarkView`
+- `com.baidu.mobads.sdk.api.NativeCPUAdData`
+- `com.baidu.mobads.sdk.api.NativeCPUManager`
+- `com.baidu.mobads.sdk.api.NativeResponse`
+- `com.baidu.mobads.sdk.api.PatchVideoNative`
+- `com.baidu.mobads.sdk.api.PromoteInstallManager`
+- `com.baidu.mobads.sdk.api.XAdNativeResponse`
+- `com.baidu.mobads.sdk.api.XNativeView`
+- `com.baidu.mobads.sdk.api.XNativeViewManager`
+- `com.baidu.oauth.sdkbqt.view.WebViewActivity`
+- `com.byakv.q.YogaNative`
+- `com.byakv.q.YogaNodeJNIBase`
+- `com.byakv.z.TTEncryptUtils`
+- `com.byazt.apd.EcBackUpWebView`
+- `com.byazt.apd.EcMallWebView`
+- `com.byazt.c.IDownloadFileUriProvider`
+- `com.byazt.el.SSWebView`
+- `com.byazt.ff.SSWebViewVideoPage`
+- `com.byazt.kf.PageWebView`
+- `com.byazt.ouz.BackupView`
+- `com.byazt.ouz.FullRewardExpressBackupView`
+- `com.byazt.ouz.NativeExpressDrawVideoView`
+- `com.byazt.ouz.NativeExpressVideoView`
+- `com.byazt.ouz.NativeExpressView`
+- `com.byazt.ouz.SplashExpressBackupView`
+- `com.byazt.qg.BaseWebView`
+- `com.byazt.qg.BizWebView`
+- `com.byazt.qg.MultiWebview`
+- `com.byazt.qg.MultiWebview$1`
+- `com.byazt.qg.MultiWebview$2`
+- `com.byazt.qg.MultiWebview$3`
+- `com.byazt.qg.MultiWebview$4`
+- `com.byazt.qg.MultiWebview$5`
+- `com.byazt.qg.WebViewImpl`
+- `com.byazt.qzm.NativeVideoView`
+- `com.byazt.rpt.SlideUpLoadMoreArrow`
+- `com.byazt.sj.MainProcessProviderProxy`
+- `com.byazt.sy.InteractWebView`
+- `com.byazt.sy.PlayableFeedWebView`
+- `com.byazt.tm.DynamicRoot`
+- `com.byazt.tm.DynamicRootView`
+- `com.byazt.tp.BannerExpressBackupView`
+- `com.byazt.uk.FileProvider`
+- `com.byazt.un.NativeDrawVideoTsView`
+- `com.byazt.un.NativeVideoTsView`
+- `com.byazt.vf.TTMultiProvider`
+- `com.byazt.yv.TTEncryptUtils`
+- `com.bykv.vk.component.ttvideo.log.VideoEventEngineUploader`
+- `com.bykv.vk.component.ttvideo.mediakit.net.AVMDLCustomHTTPDNSParser`
+- `com.bykv.vk.component.ttvideo.mediakit.net.AVMDLCustomHTTPDNSParserResult`
+

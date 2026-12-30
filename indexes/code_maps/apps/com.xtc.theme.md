@@ -1,0 +1,217 @@
+# CODE_MAP · com.xtc.theme
+
+- 包名：`com.xtc.theme`
+- 版本：`14.7.00.Develop_AW_Theme_J324_Ga2719a4` ｜ 应用名：个性主题
+- 源码目录：`apps/com.xtc.theme/sources`
+- java 文件数：10683
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.theme.business.home.module.main.presentation.HomeActivity`
+
+### activity（71）
+- 导出：24，其中无权限保护：24
+- `com.xtc.utils.imagepick.view.ImagePickActivity`
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.watchfaceformat.wearinteractive.MusicBoxInteractiveActivity` [exported] actions=musicbox
+- `com.xtc.watchfaceformat.wearinteractive.CrownInteractiveActivity` [exported] actions=interactive
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.xtc.architecture.mvp.PermissionListActivity`
+- `com.xtc.web.client.activity.WebViewActivity` [exported] actions=browser
+- `com.xtc.compliance.permission.view.manage.ManagePermissionActivity` actions=ACTION_MANAGE_PERMISSION
+- `com.xtc.compliance.permission.view.request.RequestPermissionActivity` actions=ACTION_REQUEST_PERMISSION
+- `com.xtc.theme.basics.tools.widget.activity.ShowH5Activity` [exported] actions=theme_h5
+- `com.xtc.theme.basics.tools.widget.activity.preview.PreviewVideoActivity`
+- `com.xtc.theme.basics.tools.widget.activity.preview.PreviewImageActivity`
+- `com.xtc.theme.basics.tools.module.listpage.presentation.NormalListActivity`
+- `com.xtc.theme.core.create.pick.PhotoPickerProxyActivity`
+- `com.xtc.create.ebadge.presentation.BadgePreviewActivity`
+- `com.xtc.create.common.presentation.delete.DeleteExceedActivity`
+- `com.xtc.create.common.presentation.SourceExceedActivity`
+- `com.xtc.create.ebadge.presentation.WhereToUseBadgeActivity`
+- `com.xtc.create.ebadge.presentation.EBadgeDetailActivity`
+- `com.xtc.create.ebadge.presentation.EBadgeMyListActivity`
+- `com.xtc.create.ebadge.presentation.PhotoEditActivity`
+- `com.xtc.create.ebadge.presentation.EBadgeMakeActivity` actions=make
+- `com.xtc.theme.assistant.ui.view.AssistantPreviewActivity` [exported]
+- `com.xtc.theme.assistant.ui.view.AssistantActivity` [exported] actions=mine
+- `com.xtc.theme.hall.presentation.HallActivity` [exported] actions=mine,deeplink
+- `com.xtc.theme.hall.presentation.HallNavigationActivity` [exported] actions=hallNavigationActivity
+- `com.xtc.edgelight.presentation.EasterEggPreviewActivity` actions=EASTER_EGG_PREVIEW
+- `com.xtc.edgelight.presentation.SceneWeatherPreviewActivity` actions=SCENE_WEATHER_PREVIEW
+- `com.xtc.font.presentation.RebootSystemActivity` actions=reboot_system
+- `com.xtc.font.presentation.MineFontActivity` [exported] actions=mine
+- `com.xtc.tmp.list.presentation.DiyDialListActivity`
+- `com.xtc.dialstore.module.compose.badge.dial.BadgeDialTemplateSelectActivity` actions=badge_dial_template_select
+- `com.xtc.dialstore.module.compose.badge.BadgeSelectActivity`
+- `com.xtc.tmp.common.shareutils.ShareDiyActivity` [exported] actions=share_diy
+- `com.xtc.dialstore.module.watchfaceformat.activity.ChooseBgActivity`
+- `com.xtc.dialstore.module.watchfaceformat.activity.ChooseDataTypeActivity`
+- `com.xtc.dialstore.module.watchfaceformat.activity.ChooseWidgetActivity`
+- `com.xtc.dialstore.module.watchfaceformat.activity.CustomizeActivity` [exported] actions=watch_face_dial_customize
+- `com.xtc.dialstore.module.mine.view.MineDialExceedActivity` [exported] actions=dial_exceed
+- `com.xtc.dialstore.module.mine.view.DeleteDialActivity`
+- `com.xtc.dialstore.module.compose.activity.CustomBackgroundActivity`
+- `com.xtc.dialstore.module.compose.activity.ApkElementSettingActivity`
+- `com.xtc.dialstore.module.compose.activity.PaiPaiConfigActivity`
+- `com.xtc.dialstore.module.compose.tmp.presentation.ui.ComposeDialEditActivityRefactor` [exported] actions=edit_compose_dial
+- `com.xtc.dialstore.module.compose.activity.ElementSelectActivity`
+- `com.xtc.tmp.common.shareutils.ShareActivity` [exported]
+- `com.xtc.dialstore.view.ProxyActivity` [exported]
+- `com.xtc.dialstore.module.photo.ChoosePhotoActivity` [exported] actions=photo
+- `com.xtc.dialstore.module.custom.activity.CustomDialSplachActivity`
+- `com.xtc.dialstore.module.custom.activity.CustomDialSwitchActivity` [exported]
+- `com.xtc.dialstore.module.mine.view.MineDialActivity` [exported] actions=mine,mine
+- `com.xtc.personalitydress.presentation.PreviewActivity`
+- `com.xtc.personalitydress.module.mine.MineActivity` [exported] actions=MineActivity
+- `com.xtc.personalitydress.presentation.AutoRenewManageActivity` actions=RENEWAL
+- `com.xtc.personalitydress.presentation.NotificationActivity`
+- `com.xtc.personalitydress.presentation.ExpiredActivity`
+- `com.xtc.wallpaper.presentation.CustomWallpaperActivity`
+- `com.xtc.wallpaper.presentation.LocalWallpaperCheckActivity`
+- `com.xtc.wallpaper.presentation.MineWallpaperActivity`
+- … 其余 11 个见 manifest.txt
+
+### activity-alias（3）
+- 导出：3，其中无权限保护：3
+- `com.xtc.theme.upgrade.module.view.ShowH5Activity` [exported]
+- `com.xtc.pack.ThemeGroupActivity` [exported]
+- `com.xtc.theme.view.MainActivity` [exported]
+
+### service（18）
+- 导出：13，其中无权限保护：13
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.downloadlib.service.NetworkMonitorService` [exported]
+- `com.xtc.edgelight.component.server.UpdateTransparentVideoResourceService`
+- `com.xtc.edgelight.component.server.UpdateTransparentVideoService` [exported] actions=UpdateTransparentVideoService
+- `com.xtc.personalicon.component.service.SyncIconService`
+- `com.xtc.dialstore.server.SyncDialService` [exported] actions=SyncDialService
+- `com.xtc.dialstore.module.compose.service.ComposeDialService` [exported] actions=SYNC_COMPOSE_DIAL,QUICK_CREATE_DIY_DIAL
+- `com.xtc.dialstore.server.HundredService` [exported] actions=HUNDRED_DIAL
+- `com.xtc.dialstore.server.PhotoDialService` [exported]
+- `com.xtc.dialstore.server.UpdateDialResourceService`
+- `com.xtc.personalitydress.component.service.DressServiceV2` [exported] actions=DressServiceV2
+- `com.xtc.personalitydress.component.service.ThemePackDressService` [exported] actions=ThemePackDressService
+- `com.xtc.personalitydress.component.service.DressServiceV1` [exported] actions=DressService
+- `com.xtc.personalitydress.component.service.DressDownloadSwitchService` [exported] actions=DressDownloadSwitchService
+- `com.xtc.pack.component.service.ThemeApplyService` [exported] actions=ThemeApplyService
+- `com.xtc.pack.component.service.SyncThemePackService`
+- `com.xtc.theme.business.home.assistant.PageJumpService` [exported] actions=directive
+- `com.xtc.theme.business.home.component.service.UpdateThemeService` [exported] actions=update_theme
+
+### receiver（9）
+- 导出：5，其中无权限保护：4
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `androidx.profileinstaller.ProfileInstallReceiver` [exported, perm=DUMP] actions=INSTALL_PROFILE,SKIP_FILE,SAVE_PROFILE
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.theme.core.censor.CensorReceiver` actions=data
+- `com.xtc.dialstore.receiver.PhotoDialReceiver` [exported] actions=clock
+- `com.xtc.personalitydress.component.receiver.DressReceiver` actions=data
+- `com.xtc.pack.component.receiver.ThemeApplyCompleteReceiver` [exported] actions=THEME_PACK_CHANGE_OVER,ACTION_OS_TYPE_CHANGED
+- `com.xtc.theme.business.home.component.receiver.AlarmClockReceiver` actions=update_local_dial
+- `com.xtc.theme.home.im.PushDataReceiver` actions=data
+
+### provider（12）
+- 导出：11，其中无权限保护：11
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `androidx.startup.InitializationProvider`
+- `com.xtc.xtcoco.EcFileProvider` [exported]
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.theme.assistant.provider.AssistantSkinProvider` [exported]
+- `com.xtc.theme.hall.component.provider.HallProvider` [exported]
+- `com.xtc.edgelight.component.provider.TransparentVideoProvider` [exported]
+- `com.xtc.font.component.provider.FontResourceProvider` [exported]
+- `com.xtc.dialstore.provider.HundredProvider` [exported]
+- `com.xtc.dialstore.provider.DialResourceProvider` [exported]
+- `com.xtc.dialstore.provider.DbDialProvider` [exported]
+- `com.xtc.pack.component.provider.DbThemePackageProvider` [exported]
+
+## 包结构（Top 25）
+- `kotlin.reflect.jvm`：870
+- `com.xtc.theme`：606
+- `com.xtc.dialstore`：401
+- `com.xtc.watchfaceformat`：329
+- `com.bumptech.glide`：290
+- `com.xtc.ui`：265
+- `com.xtc.personalitydress`：249
+- `kotlinx.coroutines.flow`：237
+- `com.j256.ormlite`：236
+- `com.googlecode.mp4parser`：221
+- `com.xtc.create`：183
+- `com.alibaba.fastjson`：172
+- `rx.internal.operators`：164
+- `com.airbnb.lottie`：161
+- `com.google.protobuf`：151
+- `com.qiniu.android`：151
+- `com.xtc.web`：140
+- `kotlinx.coroutines`：140
+- `com.xtc.utils`：123
+- `org.conscrypt`：123
+- `androidx.collection`：116
+- `kotlinx.serialization.internal`：115
+- `com.coremedia.iso`：114
+- `org.mp4parser.aspectj`：113
+- `com.xtc.bigdata`：105
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.app.OnMultiWindowModeChangedProvider`
+- `androidx.core.app.OnNewIntentProvider`
+- `androidx.core.app.OnPictureInPictureModeChangedProvider`
+- `androidx.core.app.OnUserLeaveHintProvider`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.content.OnConfigurationChangedProvider`
+- `androidx.core.content.OnTrimMemoryProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationListenerCompat`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.location.LocationManagerCompat$$ExternalSyntheticLambda2`
+- `androidx.core.location.LocationRequestCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.MenuProvider`
+- `androidx.core.view.ScrollFeedbackProviderCompat`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.core.view.insets.SystemBarStateMonitor`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.SavedStateHandlesProvider`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderGetKt`
+- `androidx.lifecycle.viewmodel.internal.DefaultViewModelProviderFactory`
+- `androidx.lifecycle.viewmodel.internal.JvmViewModelProviders`
+- `androidx.lifecycle.viewmodel.internal.SynchronizedObject`
+- `androidx.lifecycle.viewmodel.internal.SynchronizedObjectKt`
+- `androidx.lifecycle.viewmodel.internal.SynchronizedObject_jvmKt`
+- `androidx.lifecycle.viewmodel.internal.ViewModelProviderImpl`
+- `androidx.lifecycle.viewmodel.internal.ViewModelProviderImpl_androidKt`
+- `androidx.lifecycle.viewmodel.internal.ViewModelProviders`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.profileinstaller.ProfileInstallReceiver`
+- `androidx.profileinstaller.ProfileInstallReceiver$$ExternalSyntheticLambda0`
+- `androidx.profileinstaller.ProfileInstaller`
+- `androidx.profileinstaller.ProfileInstallerInitializer`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `androidx.savedstate.internal.SynchronizedObject`
+- `androidx.savedstate.internal.SynchronizedObjectKt`
+- `androidx.savedstate.internal.SynchronizedObject_jvmKt`
+- `androidx.startup.InitializationProvider`
+- `com.alibaba.fastjson.parser.JSONToken`
+- `com.alibaba.fastjson.parser.deserializer.ExtraTypeProvider`
+- `com.alibaba.fastjson.serializer.ASMSerializerFactory`
+- `com.alibaba.fastjson.support.jaxrs.FastJsonProvider`
+- `com.bumptech.glide.load.resource.gif.GifBitmapProvider`
+

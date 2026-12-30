@@ -1,0 +1,79 @@
+pkg	apks	dex_n	dex_mb	lib_n	packers	susp_n	suspicious
+cn.dictcn.android.digitize.oxford_learnerdict_17204	1	1	6.19	32	Qihoo_360加固	4	asset:assets/libjiagu.so:855500:7f454c4601010100;asset:assets/libjiagu_a64.so:1177848:7f454c4602010100;asset:assets/libjiagu_x64.so:914088:7f454c4602010100;asset:assets/libjiagu_x86.so:814140:7f454c4601010100
+cn.dictcn.android.digitize.oxford_necdict_17001	1	1	5.83	32	Qihoo_360加固	4	asset:assets/libjiagu.so:830312:7f454c4601010100;asset:assets/libjiagu_a64.so:1149696:7f454c4602010100;asset:assets/libjiagu_x64.so:834632:7f454c4602010100;asset:assets/libjiagu_x86.so:742452:7f454c4601010100
+cn.dictcn.android.digitize.sw_gjcydcd_10011	1	1	12.08	18		0	
+cn.dictcn.android.digitize.swg_xdhycd_21004	1	1	10.91	36		0	
+cn.dictcn.android.digitize.swg_xhzd_21003	1	1	11.15	36		0	
+cn.kuwo.wearplayer	1	1	4.67	13		1	asset:assets/cldnn_ns_16k.bin:2527744:39f4a3bc4ab9243d
+cn.wearbbs.note	1	1	7.86	0		0	
+com.app.android.yingfu.watch	1	1	4.79	2		0	
+com.baicizhan.watch	1	1	7.14	8		0	
+com.baidu.xtc.pan	1	2	12.95	10		1	protect-so:libbaiduprotect_sec_jni_facect.so
+com.changba.watch	1	1	1.45	5	Qihoo_360加固	2	asset:assets/libjiagu.so:863728:7f454c4601010100;asset:assets/libjiagu_x86.so:761260:7f454c4601010100
+com.clb.watch.seaworld	1	1	4.49	0		0	
+com.fancyar.watchstars	1	1	0.3	4		2	asset:assets/bin/Data/Managed/Metadata/global-metadata.dat:3790236:af1bb1fa1f000000;asset:assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat:337563:c900000007000000
+com.fzbosun.watch.music	1	1	6.74	0		0	
+com.gan.genius	1	4	34.88	42		1	asset:assets/org/threeten/bp/TZDB.dat:102994:010004545a444200
+com.grieferpig.papernome	1	1	6.08	5		0	
+com.hhdd.kada.watch	1	1	5.47	9		1	nonelf-so:lib/armeabi-v7a/libvad.dnn.so:40076:234d5553455f4e45
+com.hprt.geniuswatch	1	2	10.79	7		0	
+com.hprt.heyphoto.watch	1	2	11.33	34		0	
+com.huanli233.systemplus	1	1	5.02	0		0	
+com.igc.main	1	2	9.33	12		0	
+com.ihuman.ff.watch	1	3	20.92	4		0	
+com.ishowedu.peiyin.genius	1	3	16.69	10		0	
+com.jxw.kdxxj.watch.xwktos	1	2	16.21	14		1	protect-so:libdexvmp.so
+com.kagami.idioms	1	3	17.5	1		0	
+com.ks.kaishustory.watch	1	1	7.78	24		2	asset:assets/dynamic/plugintest.apk:2202:504b030414000808;asset:assets/dynamic/plugintest.dex:1660:6465780a30333500
+com.kugou.android.watch.lite	1	2	14.41	25		0	
+com.kugou.xtcwatchkgringtone	1	1	5.91	4		0	
+com.leoman.poem	1	1	4.86	4	Qihoo_360加固	1	asset:assets/libjiagu.so:713276:7f454c4601010100
+com.magic.ball.sport.watch	1	1	9.78	11		0	
+com.meike.happypoetry	1	1	5.78	0		0	
+com.melody.audio_player_sd	1	1	4.23	7		0	
+com.moji.wear	1	1	6.42	6		0	
+com.mygolbs.mybuswatch	1	1	3.82	14	Qihoo_360加固	12	asset:assets/ae/res.zip:344290:504b030414000800;asset:assets/eyrie/navi_speed_view.zip:71011:504b030414000000;asset:assets/libjiagu.so:845100:7f454c4601010100;asset:assets/libjiagu_x86.so:751124:7f454c4601010100;asset:assets/map_assets/icons-for-custom_5_18_1616413149.data:148798:1f8b080000000000;asset:assets/map_assets/icons_11_18_1611742683.data:127441:1f8b080000000000;asset:assets/map_assets/icons_5_18_1616413149.data:148798:1f8b080000000000;asset:assets/map_assets/icons_9_18_1609147790.data:314655:1f8b080000000000;asset:assets/navi/default_config.bin:1237404:749e33018c9a9be8;asset:assets/navi/default_config_eng.bin:154336:749e3301ecca759c;asset:assets/navi/odd_config.bin:567860:749e3301bbcf1b52;asset:assets/tts/languagedata_embedded.bin:4825854:4d696e644a421900
+com.qingqikeji.blackhorse.xtc	1	2	12.29	6		0	
+com.qiwu.watch	1	2	10.25	14		0	
+com.qjkj.story	1	1	5.79	0		0	
+com.quark.clouddrive.watch	1	3	11.97	13	Alibaba_阿里加固	5	zip-as-so:lib/armeabi-v7a/libsgmain.so;protect-so:libsgmain.so;protect-so:libsgmainso-6.7.250903.so;nonelf-so:lib/armeabi-v7a/libsgmainso.version.so:10:362e372e32353039;protect-so:libsgmainso.version.so
+com.qukan.witisports	1	1	4.18	2		0	
+com.qyzqtmz.audiobook	1	1	9.71	9		2	protect-so:libzxprotect.so;protect-so:libzxprotect.so
+com.saker.app.huhuwear	1	2	13.05	4		0	
+com.shuxuebaodian.formula	1	1	5.28	0		0	
+com.sinyee.babybus.story.xtcwatch	1	2	12.43	11		0	
+com.sisensing.wear	1	2	14.27	62		0	
+com.sohu.sohuvideo.watch	1	1	2.47	6		0	
+com.tencent.qqmusicwatch	1	2	12.36	25		0	
+com.tencent.taxichild	1	1	6.4	7		2	asset:assets/tencentmap/mapsdk_vector/icon_incr.dat:1520103:0000000000000000;asset:assets/tencentmap/mapsdk_vector/mapconfig_crc.bin.xz:432308:fd377a585a000001
+com.tgelec.zsxq	1	2	16.05	1		0	
+com.tme.karaokewatch	1	2	9.0	21		1	asset:assets/libwxvoiceembed.bin:740971:990300003a272c2b
+com.topjohnwu.magisk	1	1	2.81	20		1	asset:assets/main.jar:2785:504b030414000808
+com.wsd.watch.drawai	1	2	14.68	0		0	
+com.ximalayaos.wearkid	1	1	9.48	13		0	
+com.xtc.calendar	1	1	6.45	2		0	
+com.xtc.devicemanager	1	2	10.81	3		0	
+com.xtc.fm.qingting	1	2	13.64	7		0	
+com.xtc.freematch	1	2	9.69	4		0	
+com.xtc.funride	1	1	9.02	19		2	asset:assets/ae/res.zip:344030:504b030414000808;asset:assets/map_assets/icons_5_17_1597739000.data:102726:1f8b080000000000
+com.xtc.habit	1	1	6.66	6		0	
+com.xtc.periodhelper	1	1	3.99	7		0	
+com.xtc.planetarydiary	1	2	11.88	6		0	
+com.xtc.podcast	1	2	13.69	13		0	
+com.xtc.schedule	1	1	5.66	3		0	
+com.xtc.shakeandshake	1	1	7.68	4		0	
+com.xtc.sportpk	1	2	10.5	2		0	
+com.xtc.virtualself	1	2	15.25	7		0	
+com.xtc.vlog	1	3	19.63	30		0	
+com.xtc.worldclock	1	1	6.6	6		0	
+com.xtc.xtcime	1	1	4.69	18		1	asset:assets/dict/dict_V1.0.11_1795596348.zip:8750218:504b030414000000
+com.xueersi.abczone	1	2	14.27	14		0	
+com.xyani.museumtool	1	2	16.46	5		1	asset:assets/myAudio.zip:1930954:504b030414000000
+com.youdao.leduwatch	1	2	11.64	5		4	asset:assets/Panda_HomePage_Happy.zip:26528:504b03040a000000;asset:assets/Panda_HomePage_Sayhi.zip:22694:504b03040a000000;asset:assets/Panda_HomePage_Stand.zip:22699:504b03040a000000;asset:assets/loading.zip:5598:504b030414000000
+com.youyou.starwalkkids2.xxsb	1	1	2.15	0		0	
+com.ytchildwatch.cnr.okii	1	1	7.43	44		0	
+com.yuedong.sport	1	4	0.08	12	Tencent_乐固	2	protect-so:libshell-super.com.yuedong.sport.so;protect-so:libshella-4.5.4.1.so
+com.zx.kidwatch.cgm	1	5	43.55	12		0	
+ink.bishen.bishenwatch	1	1	4.35	20		4	nonelf-so:lib/arm64-v8a/libbd_easr_s1_merge_normal_20151216.dat.so:2287158:0000000000000000;nonelf-so:lib/arm64-v8a/libvad.dnn.so:40076:234d5553455f4e45;nonelf-so:lib/armeabi-v7a/libbd_easr_s1_merge_normal_20151216.dat.so:2287158:0000000000000000;nonelf-so:lib/armeabi-v7a/libvad.dnn.so:40076:234d5553455f4e45
+io.moreless.tide.okii	1	2	13.45	6		0	
+rnapkapp.xiaobty.btbb.cn	1	1	2.08	0		0	

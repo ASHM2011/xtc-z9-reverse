@@ -1,0 +1,186 @@
+# CODE_MAP · com.ishowedu.peiyin.genius
+
+- 包名：`com.ishowedu.peiyin.genius`
+- 版本：`2.2.19` ｜ 应用名：英语趣配音
+- 源码目录：`apps/com.ishowedu.peiyin.genius/sources`
+- java 文件数：9131
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.ishowedu.genius.pages.login.splash.SplashActivity`
+
+### activity（64）
+- 导出：9，其中无权限保护：9
+- `com.huawei.hms.activity.EnableServiceActivity`
+- `com.huawei.hms.activity.BridgeActivity`
+- `com.huawei.hms.account.internal.ui.activity.AccountSignInHubActivity`
+- `com.huawei.hms.hwid.internal.ui.activity.HwIdSignInHubActivity`
+- `com.bytedance.sdk.open.douyin.ui.DouYinWebAuthorizeActivity`
+- `com.facebook.CustomTabActivity` [exported] actions=VIEW
+- `com.facebook.CustomTabMainActivity`
+- `com.facebook.FacebookActivity`
+- `com.fz.peiyin.FacebookActivity` [exported]
+- `com.ishowedu.peiyin.FacebookActivity` [exported]
+- `com.ishowedu.peiyin.mini.douyinapi.DouYinEntryActivity` [exported]
+- `com.ishowedu.peiyin.douyinapi.DouYinEntryActivity` [exported]
+- `com.ishowedu.child.peiyin.douyinapi.DouYinEntryActivity` [exported]
+- `com.fz.lib.loginshare.TikTokFinishActivity`
+- `com.tencent.tauth.AuthActivity` [exported] actions=VIEW
+- `com.tencent.connect.common.AssistActivity`
+- `com.fz.module.account.authCodeLogin.AgreementActivity`
+- `com.fz.module.account.bindPhone.BindPhoneActivity`
+- `com.fz.module.account.logout.LogoutActivity`
+- `com.fz.module.account.inputAuthCode.InputAuthCodeActivity`
+- `com.fz.module.account.password.ForgetPasswordActivity`
+- `com.fz.module.account.password.ChangePasswordActivity`
+- `com.fz.module.account.passwordLogin.PasswordLoginActivity`
+- `com.fz.module.account.authCodeLogin.AuthCodeLoginActivity`
+- `com.ishowedu.module.stencil.page.GeniusShareActivity` [exported]
+- `com.ishowedu.genius.pages.nwords.searchdetail.SearchWordDetailActivity`
+- `com.ishowedu.genius.pages.home.reportqr.FZReportQrActivity`
+- `com.ishowedu.genius.pages.me.downloadhint.DownLoadHintActivity`
+- `com.ishowedu.genius.pages.me.levelchange.LevelChangeActivity`
+- `com.ishowedu.genius.pages.fmaudio.fzdetail.FZFmCourseAudioDetailActivity`
+- `com.ishowedu.genius.pages.nwords.wordsentence.WordSentenceActivity`
+- `com.ishowedu.genius.pages.me.consumer.ConsumerActivity`
+- `com.ishowedu.genius.pages.nwords.worddetail.WordDetailActivity`
+- `com.ishowedu.genius.pages.nwords.wordsearch.WordSearchActivity`
+- `com.ishowedu.genius.pages.dubbing.dubhint.DubbingHintActivity`
+- `com.ishowedu.genius.pages.dubbing.share.ShareActivity`
+- `com.ishowedu.genius.pages.dubbing.show.DubbingShowActivity`
+- `com.ishowedu.genius.pages.fmaudio.audiolist.FmAudioListActivity`
+- `com.ishowedu.genius.pages.fmaudio.album.FmCourseActivity`
+- `com.ishowedu.genius.pages.dubbing.addword.AddWordDetailActivity`
+- `com.ishowedu.genius.pages.nwords.wordmain.WordMainActivity`
+- `com.ishowedu.genius.pages.me.mywork.MyWorkActivity`
+- `com.ishowedu.genius.pages.dubbing.volume.VolumeChangeActivity`
+- `com.ishowedu.genius.pages.dubbing.album.AlbumActivity`
+- `com.ishowedu.genius.pages.dubbing.preview.DubbingPreviewActivity`
+- `com.ishowedu.genius.pages.dubbing.result.DubResultActivity`
+- `com.ishowedu.genius.pages.me.personal.PersonalActivity`
+- `com.ishowedu.genius.pages.login.rest.RestActivity`
+- `com.ishowedu.genius.pages.login.LoginActivity`
+- `com.ishowedu.genius.pages.vip.BuyVipActivity`
+- `com.ishowedu.genius.pages.fmaudio.detail.FmCourseDetailPlayActivity`
+- `com.ishowedu.genius.pages.dubbing.courselist.CourseListActivity`
+- `com.ishowedu.genius.pages.dubbing.course.CourseDetailActivity`
+- `com.fz.lib.permission.FZPermissionActivity`
+- `com.ishowedu.genius.pages.dubbing.dub.DubbingActivity`
+- `com.ishowedu.genius.pages.home.HomeActivity`
+- `com.ishowedu.dubbing.MainActivity`
+- `com.ishowedu.genius.pages.me.BindActivity`
+- `com.ishowedu.genius.pages.fmaudio.albums.FmAlbumListActivity`
+- `com.ishowedu.genius.pages.dubbing.albums.AlbumListActivity`
+- … 其余 4 个见 manifest.txt
+
+### service（7）
+- 导出：0，其中无权限保护：0
+- `com.huawei.agconnect.core.ServiceDiscovery`
+- `androidx.room.MultiInstanceInvalidationService`
+- `com.fz.lib.media.audio.FZIjkPlaysevice`
+- `com.fz.lib.media.audio.FZAudioPlaysevice`
+- `com.fz.module.account.UpdateUserInfoService`
+- `com.ishowedu.genius.pages.login.service.FZUpdateUserInfoService`
+- `com.ishowedu.genius.common.audioPlay.FZAudioPlaysevice`
+
+### receiver（2）
+- 导出：0，其中无权限保护：0
+- `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver` actions=ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED
+- `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver` actions=ACTION_CURRENT_ACCESS_TOKEN_CHANGED
+
+### provider（5）
+- 导出：0，其中无权限保护：0
+- `com.huawei.agconnect.core.provider.AGConnectInitializeProvider`
+- `com.noober.background.BackgroundContentProvider`
+- `androidx.lifecycle.ProcessLifecycleOwnerInitializer`
+- `com.facebook.internal.FacebookInitProvider`
+- `com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider`
+
+## 包结构（Top 25）
+- `com.tencent.cos`：1457
+- `com.google.android`：893
+- `com.huawei.hms`：503
+- `com.fz.lib`：492
+- `io.reactivex.internal`：281
+- `com.google.zxing`：231
+- `com.googlecode.mp4parser`：221
+- `com.ishowedu.genius`：219
+- `com.bumptech.glide`：213
+- `com.tencent.beacon`：189
+- `com.fz.module`：165
+- `org.apache.commons`：150
+- `com.qiniu.android`：147
+- `com.tencent.qcloud`：147
+- `org.conscrypt`：120
+- `com.coremedia.iso`：114
+- `com.ishowedu.dubbing`：95
+- `com.tencent.mm`：93
+- `com.sensorsdata.analytics`：92
+- `com.facebook.appevents`：86
+- `com.google.gson`：75
+- `androidx.appcompat.widget`：74
+- `com.xtc.shareapi`：67
+- `androidx.core.view`：66
+- `com.facebook.internal`：65
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.browser.customtabs.CustomTabsSessionToken`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.content.FileProvider`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.util.Pools$SynchronizedPool`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.room.EntityDeletionOrUpdateAdapter`
+- `bolts.CancellationToken`
+- `bolts.CancellationTokenRegistration`
+- `bolts.CancellationTokenSource`
+- `com.alibaba.android.arouter.facade.template.IProvider`
+- `com.alibaba.android.arouter.facade.template.IProviderGroup`
+- `com.alibaba.android.arouter.facade.template.IRouteRoot`
+- `com.alibaba.android.arouter.routes.ARouter$$Group$$account`
+- `com.alibaba.android.arouter.routes.ARouter$$Group$$serviceAccount`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$arouterapi`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$moduleaccount`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$moduleservice`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$arouterapi`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$moduleaccount`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$moduleservice`
+- `com.alibaba.sdk.android.httpdns.HttpDns`
+- `com.alibaba.sdk.android.httpdns.HttpDnsService`
+- `com.android.dingtalk.share.ddsharemodule.plugin.SignatureCheck`
+- `com.android.installreferrer.api.InstallReferrerClient`
+- `com.android.installreferrer.api.InstallReferrerClientImpl`
+- `com.android.installreferrer.api.InstallReferrerStateListener`
+- `com.android.installreferrer.commons.InstallReferrerCommons`
+- `com.bumptech.glide.load.resource.bitmap.FileDescriptorBitmapDataLoadProvider`
+- `com.bumptech.glide.load.resource.bitmap.ImageVideoDataLoadProvider`
+- `com.bumptech.glide.load.resource.bitmap.StreamBitmapDataLoadProvider`
+- `com.bumptech.glide.load.resource.file.StreamFileDataLoadProvider`
+- `com.bumptech.glide.load.resource.gif.GifBitmapProvider`
+- `com.bumptech.glide.load.resource.gif.GifDrawableLoadProvider`
+- `com.bumptech.glide.load.resource.gifbitmap.ImageVideoGifDrawableLoadProvider`
+- `com.bumptech.glide.manager.ConnectivityMonitor`
+- `com.bumptech.glide.manager.ConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitor`
+- `com.bumptech.glide.manager.NullConnectivityMonitor`
+- `com.bumptech.glide.provider.ChildLoadProvider`
+- `com.bumptech.glide.provider.DataLoadProvider`
+- `com.bumptech.glide.provider.DataLoadProviderRegistry`
+- `com.bumptech.glide.provider.EmptyDataLoadProvider`
+- `com.bumptech.glide.provider.FixedLoadProvider`
+- `com.bumptech.glide.provider.LoadProvider`
+- `com.bumptech.glide.signature.ApplicationVersionSignature`
+- `com.bumptech.glide.signature.EmptySignature`
+- `com.bumptech.glide.signature.StringSignature`
+

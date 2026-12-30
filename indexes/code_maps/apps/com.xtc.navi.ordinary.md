@@ -1,0 +1,174 @@
+# CODE_MAP · com.xtc.navi.ordinary
+
+- 包名：`com.xtc.navi.ordinary`
+- 版本：`11.5.00.Develop_AW_Navigation_J146_G1804f92` ｜ 应用名：导航
+- 源码目录：`apps/com.xtc.navi.ordinary/sources`
+- java 文件数：11665
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.baidu.map.navi.ui.AuthorityManageActivity`
+
+### activity（50）
+- 导出：4，其中无权限保护：4
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.web.client.activity.WebViewActivity` [exported] actions=browser
+- `com.xtc.architecture.mvp.PermissionListActivity`
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.baidu.navisdk.ui.video.BNVideoActivity`
+- `com.xtc.baidu.map.navi.ui.NavigationTrackActivity`
+- `com.xtc.baidu.map.navi.ui.NaviCalibrationTipsActivity`
+- `com.xtc.baidu.map.navi.ui.OfflineMapsProvinceActivity`
+- `com.xtc.baidu.map.navi.ui.OfflineMapsDownloadedActivity`
+- `com.xtc.baidu.map.navi.ui.OfflineMapMenuActivity`
+- `com.xtc.baidu.map.navi.ui.OfflineMapActivity`
+- `com.xtc.baidu.map.navi.ui.RemindActivity`
+- `com.xtc.baidu.map.navi.ui.FavoritePointActivity`
+- `com.xtc.baidu.map.navi.ui.NearLocationActivity`
+- `com.xtc.baidu.map.navi.ui.BackRemindLocationActivity`
+- `com.xtc.baidu.map.navi.ui.TimeSelectActivity`
+- `com.xtc.baidu.map.navi.ui.BackRemindSettingActivity`
+- `com.xtc.baidu.map.navi.ui.BackRemindActivity`
+- `com.xtc.baidu.map.navi.ui.BackNaviActivity`
+- `com.xtc.baidu.map.navi.ui.BackRouteActivity`
+- `com.xtc.baidu.map.navi.ui.HomeLocationActivity`
+- `com.xtc.baidu.map.navi.ui.BusRouteDetailsActivity`
+- `com.xtc.baidu.map.navi.ui.HistoryActivity`
+- `com.xtc.baidu.map.navi.ui.ComplianceActivity`
+- `com.xtc.baidu.map.navi.ui.BackLocationActivity`
+- `com.xtc.baidu.map.navi.ui.MarkLocActivity`
+- `com.xtc.baidu.map.navi.ui.DestinationChoseActivity`
+- `com.xtc.baidu.map.navi.ui.DestinationSearchActivity`
+- `com.xtc.baidu.map.navi.ui.BusRouteNaviActivity`
+- `com.xtc.baidu.map.navi.ui.BusRoutePreviewActivity`
+- `com.xtc.baidu.map.navi.ui.BusLinesSelectActivity`
+- `com.xtc.baidu.map.navi.ui.DrivingNavigationActivity`
+- `com.xtc.baidu.map.navi.ui.TravelModeActivity`
+- `com.xtc.baidu.map.navi.ui.WalkBikeNavigationActivity`
+- `com.xtc.baidu.map.navi.ui.RouteDetailsActivity`
+- `com.xtc.baidu.map.navi.ui.RoutePreviewActivity`
+- `com.xtc.baidu.map.navi.ui.DestinationConfirmActivity`
+- `com.xtc.baidu.map.navi.ui.WebActivity`
+- `com.xtc.baidu.map.navi.ui.RequestParentAuthorizeActivity`
+- `com.xtc.baidu.map.navi.ui.PoiDetailActivity`
+- `com.xtc.baidu.map.navi.ui.SearchStartEndKtActivity`
+- `com.xtc.baidu.map.navi.ui.TravelModeKtActivity`
+- `com.xtc.baidu.map.navi.ui.RoutePreviewKtActivity`
+- `com.xtc.baidu.map.navi.ui.PoiSearchActivity`
+- `com.xtc.baidu.map.navi.ui.NearPoiActivity`
+- `com.xtc.baidu.map.navi.ui.HomePageNavigationKtActivity`
+- `com.xtc.baidu.map.navi.ui.HomePageNavigationActivity`
+- `com.xtc.baidu.map.navi.ui.AuthorityManageActivity` [exported] actions=MAIN,VIEW
+- `com.xtc.baidu.map.navi.TestActivity` [exported]
+
+### service（4）
+- 导出：2，其中无权限保护：2
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.downloadlib.service.NetworkMonitorService` [exported]
+- `com.xtc.baidu.map.navi.assistantapi.AssistantService` [exported] actions=directive
+- `com.baidu.location.f`
+
+### receiver（4）
+- 导出：4，其中无权限保护：4
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.baidu.map.navi.broadcast.BackRemindReceiver` [exported] actions=set_back_remind,reset_back_remind,new_city_change
+- `com.xtc.baidu.map.navi.broadcast.AlarmReceiver` [exported] actions=ALARM_REMIND_LOCATION,NAVI_CLOSE
+- `com.xtc.baidu.map.navi.receiver.ImReceiver` [exported] actions=data
+
+### provider（5）
+- 导出：2，其中无权限保护：2
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `org.extra.tools.ContextProvider`
+- `androidx.lifecycle.ProcessLifecycleOwnerInitializer`
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.baidu.navisdk.adapter.BNavFileProvider`
+
+## 包结构（Top 25）
+- `com.baidu.navisdk`：2845
+- `com.baidu.ar`：767
+- `com.baidu.platform`：734
+- `com.xtc.baidu`：543
+- `com.baidu.mapapi`：535
+- `com.google.android`：291
+- `com.bumptech.glide`：282
+- `com.xtc.ui`：262
+- `com.baidu.tts`：211
+- `com.baidu.location`：192
+- `rx.internal.operators`：163
+- `com.j256.ormlite`：159
+- `com.google.protobuf`：157
+- `com.baidu.mshield`：144
+- `com.xtc.web`：135
+- `kotlinx.coroutines`：135
+- `kotlinx.coroutines.flow`：135
+- `com.baidu.mapauto`：127
+- `androidx.constraintlayout.core`：106
+- `com.baidu.mapsdkplatform`：99
+- `com.xtc.im`：98
+- `kotlin`：96
+- `com.xtc.httplib`：93
+- `com.xtc.bigdata`：92
+- `kotlin.jvm.internal`：83
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.core.content.FileProvider`
+- `androidx.loader.content.ModernAsyncTask`
+- `com.baidu.ar.algo.ARAlgoJniClient`
+- `com.baidu.ar.algo.ARVPASJniClient`
+- `com.baidu.ar.algo.JNICCallJava`
+- `com.baidu.ar.algotrack2d.AR2DJniClient`
+- `com.baidu.ar.algovo.ARVOJniClient`
+- `com.baidu.ar.arplay.core.engine.engine3d.IARPCamera`
+- `com.baidu.ar.arplay.core.engine3d.ARPCamera`
+- `com.baidu.ar.auth.AuthJni`
+- `com.baidu.ar.baidumap.ILocationService`
+- `com.baidu.ar.bean.ARCameraInputSize`
+- `com.baidu.ar.camera.CameraHandlerThread`
+- `com.baidu.ar.camera.CameraManager`
+- `com.baidu.ar.face.algo.FaceJniClient`
+- `com.baidu.ar.marker.IMarkerDataProvider`
+- `com.baidu.ar.marker.IMarkerLocationTimeCallBack`
+- `com.baidu.ar.marker.JniTransDataCalback`
+- `com.baidu.ar.marker.MarkerARAlgoJniClient`
+- `com.baidu.ar.marker.model.LocationMarkerData`
+- `com.baidu.ar.mdl.ARMdlInterfaceJNI`
+- `com.baidu.ar.record.IRecord`
+- `com.baidu.ar.record.MovieRecorderCallback`
+- `com.baidu.ar.record.RecordCallback`
+- `com.baidu.ar.recorder.MovieRecorder`
+- `com.baidu.ar.recorder.MovieRecorderCallback`
+- `com.baidu.ar.vps.IARInnerLocationTransService`
+- `com.baidu.datahub.AsyncHttpClient`
+- `com.baidu.datahub.ShareLocationInfo`
+- `com.baidu.datahub.ShareLocationManager`
+- `com.baidu.datahub.URLProvider`
+- `com.baidu.datahub.protocol.ShareLocationInfoProtocol`
+- `com.baidu.datahub.protocol.SyncShareImpl`
+- `com.baidu.datahub.protocol.TokenInfoProtocol`
+- `com.baidu.location.BDAbstractLocationListener`
+- `com.baidu.location.BDLocation`
+- `com.baidu.location.BDLocationListener`
+- `com.baidu.location.Jni`
+- `com.baidu.location.LocationClient`
+- `com.baidu.location.LocationClientOption`
+- `com.baidu.location.LocationConst`
+- `com.baidu.location.indoor.mapversion.IndoorJni`
+- `com.baidu.mapapi.JNIInitializer`
+- `com.baidu.mapapi.bikenavi.adapter.IBikeNaviLocationListener`
+- `com.baidu.mapapi.bikenavi.model.BikeNaviLocationResult`
+- `com.baidu.mapapi.http.AsyncHttpClient`
+- `com.baidu.mapapi.http.wrapper.AsyncResponse`
+- `com.baidu.mapapi.http.wrapper.SignUtils`
+- `com.baidu.mapapi.map.FileTileProvider`
+- `com.baidu.mapapi.map.MapStatusUpdate`
+- `com.baidu.mapapi.map.MapStatusUpdateFactory`
+- `com.baidu.mapapi.map.MyLocationConfiguration`
+- `com.baidu.mapapi.map.MyLocationData`
+- `com.baidu.mapapi.map.TileProvider`
+- `com.baidu.mapapi.map.TrackAnimationUpdateListener`
+- `com.baidu.mapapi.map.UrlTileProvider`
+- `com.baidu.mapapi.map.offline.MKOLSearchRecord`
+- `com.baidu.mapapi.map.offline.MKOLUpdateElement`
+- `com.baidu.mapapi.search.share.LocationShareURLOption`
+- `com.baidu.mapapi.search.weather.WeatherSearchLocation`
+

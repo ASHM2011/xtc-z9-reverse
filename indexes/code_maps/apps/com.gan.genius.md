@@ -1,0 +1,175 @@
+# CODE_MAP · com.gan.genius
+
+- 包名：`com.gan.genius`
+- 版本：`1.0.38` ｜ 应用名：魔方星球(CubeStation)手表端
+- 源码目录：`apps/com.gan.genius/sources`
+- java 文件数：14261
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.gan.genius.MainActivity`
+
+### activity（27）
+- 导出：4，其中无权限保护：4
+- `com.google.ar.core.InstallActivity`
+- `com.tencent.android.tpush.inappmessage.InAppMessageActivity`
+- `com.tencent.android.tpush.InnerTpnsActivity` actions=OPEN_TPNS_ACTIVITY_V2,VIEW,action
+- `com.tencent.android.tpush.TpnsActivity` [exported] actions=OPEN_TPNS_ACTIVITY,VIEW,action
+- `per.goweii.anylayer.LayerActivity`
+- `com.yhao.floatwindow.FloatActivity`
+- `pub.devrel.easypermissions.AppSettingsDialogHolderActivity`
+- `com.blankj.utilcode.util.UtilsTransActivity`
+- `com.blankj.utilcode.util.UtilsTransActivity4MainProcess`
+- `zendesk.answerbot.AnswerBotArticleActivity`
+- `zendesk.classic.messaging.MessagingActivity`
+- `zendesk.support.guide.HelpCenterActivity`
+- `zendesk.support.guide.ViewArticleActivity`
+- `zendesk.support.requestlist.RequestListActivity`
+- `zendesk.support.request.RequestActivity`
+- `com.yanzhenjie.album.app.camera.CameraActivity`
+- `com.yanzhenjie.album.app.gallery.GalleryAlbumActivity`
+- `com.yanzhenjie.album.app.gallery.GalleryActivity`
+- `com.yanzhenjie.album.app.album.NullActivity`
+- `com.yanzhenjie.album.app.album.GalleryActivity`
+- `com.yanzhenjie.album.app.album.AlbumActivity`
+- `com.goldze.mvvmhabit.game.boss.BossActivity`
+- `com.google.zxing.activity.ScanCodeActivity`
+- `com.gan.BleScanActivity`
+- `com.gan.genius.AgreementActivity` [exported]
+- `com.gan.genius.WebActivity` [exported]
+- `com.gan.genius.MainActivity` [exported] actions=MAIN
+
+### service（15）
+- 导出：0，其中无权限保护：0
+- `com.huawei.agconnect.core.ServiceDiscovery`
+- `com.tencent.tpns.mqttchannel.services.MqttService`
+- `com.tencent.android.tpush.rpc.XGRemoteService` actions=XGVIP_PUSH_ACTION
+- `com.tencent.android.tpush.service.XGVipPushService`
+- `com.liulishuo.filedownloader.services.FileDownloadService$SeparateProcessService`
+- `com.liulishuo.filedownloader.services.FileDownloadService$SharedMainProcessService`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` [perm=BIND_JOB_SERVICE]
+- `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery`
+- `com.google.android.gms.measurement.AppMeasurementJobService` [perm=BIND_JOB_SERVICE]
+- `com.google.android.gms.measurement.AppMeasurementService`
+- `com.google.firebase.components.ComponentDiscoveryService`
+- `com.google.firebase.messaging.FirebaseMessagingService` actions=MESSAGING_EVENT
+- `no.nordicsemi.android.support.v18.scanner.ScannerService`
+- `com.blankj.utilcode.util.MessengerUtils$ServerService` actions=messenger
+- `com.gan.dfu.DFUService`
+
+### receiver（7）
+- 导出：3，其中无权限保护：2
+- `com.tencent.android.tpush.XGPushReceiver` actions=SDK,INTERNAL_PUSH_MESSAGE,ACTION_SDK_KEEPALIVE
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver`
+- `com.google.android.gms.measurement.AppMeasurementReceiver`
+- `com.google.firebase.iid.FirebaseInstanceIdReceiver` [exported, perm=SEND] actions=RECEIVE
+- `no.nordicsemi.android.support.v18.scanner.PendingIntentReceiver` [exported] actions=ACTION_FOUND
+- `zendesk.support.DeepLinkingBroadcastReceiver` actions=support
+- `com.goldze.main.receiver.MessageReceiver` [exported] actions=PUSH_MESSAGE,FEEDBACK
+
+### provider（15）
+- 导出：0，其中无权限保护：0
+- `com.huawei.agconnect.core.provider.AGConnectInitializeProvider`
+- `com.tencent.tpns.baseapi.base.SettingsContentProvider`
+- `com.tencent.android.tpush.XGVipPushKAProvider`
+- `com.tencent.android.tpush.SettingsContentProvider`
+- `com.tencent.android.tpush.XGPushProvider`
+- `com.noober.background.BackgroundContentProvider`
+- `androidx.startup.InitializationProvider`
+- `zendesk.belvedere.BelvedereFileProvider`
+- `com.google.firebase.provider.FirebaseInitProvider`
+- `com.squareup.picasso.PicassoProvider`
+- `com.blankj.utilcode.util.UtilsFileProvider`
+- `zendesk.support.guide.GuideSdkStartupProvider`
+- `zendesk.support.SupportSdkStartupProvider`
+- `com.yanzhenjie.album.provider.CameraFileProvider`
+- `androidx.core.content.FileProvider`
+
+## 包结构（Top 25）
+- `com.google.android`：1489
+- `kotlin.reflect.jvm`：856
+- `io.reactivex.internal`：640
+- `com.google.common`：554
+- `com.google.ar`：396
+- `com.bumptech.glide`：312
+- `no.nordicsemi.android`：274
+- `com.tencent.android`：269
+- `com.goldze.mvvmhabit`：260
+- `com.google.zxing`：251
+- `kotlinx.coroutines.flow`：236
+- `zendesk.support`：226
+- `zendesk.core`：209
+- `zendesk.chat`：206
+- `com.alibaba.fastjson`：190
+- `com.google.firebase`：170
+- `arrow.core`：168
+- `androidx.paging`：167
+- `com.github.mikephil`：159
+- `com.google.protobuf`：151
+- `kotlinx.coroutines`：142
+- `zendesk.classic.messaging`：123
+- `com.jakewharton.rxbinding2`：119
+- `io.grpc.internal`：114
+- `androidx.constraintlayout.core`：108
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.constraintlayout.core.parser.CLToken`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.app.OnMultiWindowModeChangedProvider`
+- `androidx.core.app.OnNewIntentProvider`
+- `androidx.core.app.OnPictureInPictureModeChangedProvider`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.content.OnConfigurationChangedProvider`
+- `androidx.core.content.OnTrimMemoryProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationListenerCompat`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.location.LocationRequestCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.MenuProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.SavedStateHandlesProvider`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderGetKt`
+- `androidx.lifecycle.ViewModelProviders`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.media.VolumeProviderCompatApi21`
+- `androidx.paging.AsyncPagedListDiffer`
+- `androidx.paging.AsyncPagedListDiffer$loadStateListener$1`
+- `androidx.paging.AsyncPagingDataDiffer`
+- `androidx.paging.AsyncPagingDataDiffer$differBase$1`
+- `androidx.paging.AsyncPagingDataDiffer$differBase$1$presentNewList$1`
+- `androidx.paging.AsyncPagingDataDiffer$differBase$1$presentNewList$diffResult$1`
+- `androidx.paging.AsyncPagingDataDiffer$submitData$2`
+- `androidx.paging.FlattenedPageController$record$1`
+- `androidx.paging.OffsettingListUpdateCallback`
+- `androidx.paging.PagedList$dispatchStateChangeAsync$1`
+- `androidx.paging.PagingData$filterSync$$inlined$transform$1`
+- `androidx.paging.PagingData$filterSync$$inlined$transform$1$2$lambda$1`
+- `androidx.paging.PagingData$flatMapSync$$inlined$transform$1`
+- `androidx.paging.PagingData$flatMapSync$$inlined$transform$1$2$lambda$1`
+- `androidx.paging.PagingData$mapSync$$inlined$transform$1`
+- `androidx.paging.PagingData$mapSync$$inlined$transform$1$2$lambda$1`
+- `androidx.paging.RecordingCallback`
+- `androidx.recyclerview.selection.ItemKeyProvider`
+- `androidx.recyclerview.selection.OperationMonitor`
+- `androidx.recyclerview.selection.StableIdKeyProvider`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+

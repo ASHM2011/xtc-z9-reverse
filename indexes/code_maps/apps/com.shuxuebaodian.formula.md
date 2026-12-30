@@ -1,0 +1,118 @@
+# CODE_MAP · com.shuxuebaodian.formula
+
+- 包名：`com.shuxuebaodian.formula`
+- 版本：`1.2.10` ｜ 应用名：数学宝典
+- 源码目录：`apps/com.shuxuebaodian.formula/sources`
+- java 文件数：2004
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.math.formula.ui.activity.SplashActivity`
+
+### activity（16）
+- 导出：1，其中无权限保护：1
+- `com.math.formula.ui.activity.QRDisplayActivity`
+- `com.math.formula.ui.activity.LevelSelectActivity`
+- `com.math.formula.ui.activity.CustomerServiceActivity`
+- `com.math.formula.ui.activity.MemberInfoActivity`
+- `com.math.formula.ui.activity.UserAgreeDetailActivity`
+- `com.math.formula.ui.activity.AppAgreementActivity`
+- `com.math.formula.ui.activity.MyInfoActivity`
+- `com.math.formula.ui.activity.PayQRActivity`
+- `com.math.formula.ui.activity.PayDetailActivity`
+- `com.math.formula.ui.activity.LoginActivity`
+- `com.math.formula.ui.activity.CollectionListActivity`
+- `com.math.formula.ui.activity.FormulaDetailActivity`
+- `com.math.formula.ui.activity.FormulaListActivity`
+- `com.math.formula.ui.activity.GradeListActivity`
+- `com.math.formula.ui.activity.SplashActivity` [exported] actions=MAIN
+- `com.math.formula.ui.activity.MainActivity`
+
+## 包结构（Top 25）
+- `com.bumptech.glide`：312
+- `kotlin`：97
+- `kotlin.collections`：95
+- `kotlin.jvm.internal`：84
+- `com.math.formula`：75
+- `com.google.gson`：69
+- `androidx.core.view`：58
+- `androidx.annotation`：53
+- `kotlin.sequences`：53
+- `androidx.core.graphics`：47
+- `kotlin.text`：41
+- `androidx.recyclerview.widget`：38
+- `okhttp3`：36
+- `com.xxun.xunstatusbar`：32
+- `org.greenrobot.eventbus`：32
+- `android.support.v4`：31
+- `kotlin.reflect`：31
+- `androidx.core.app`：30
+- `androidx.lifecycle`：29
+- `kotlin.ranges`：29
+- `okio`：28
+- `androidx.core.util`：26
+- `kotlin.io`：26
+- `androidx.core.content`：25
+- `kotlin.jvm.functions`：24
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.media.VolumeProviderCompatApi21`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `com.bumptech.glide.load.resource.gif.GifBitmapProvider`
+- `com.bumptech.glide.manager.ConnectivityMonitor`
+- `com.bumptech.glide.manager.ConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitor`
+- `com.bumptech.glide.manager.DefaultConnectivityMonitorFactory`
+- `com.bumptech.glide.manager.NullConnectivityMonitor`
+- `com.bumptech.glide.signature.AndroidResourceSignature`
+- `com.bumptech.glide.signature.ApplicationVersionSignature`
+- `com.bumptech.glide.signature.EmptySignature`
+- `com.bumptech.glide.signature.MediaStoreSignature`
+- `com.bumptech.glide.util.FixedPreloadSizeProvider`
+- `com.bumptech.glide.util.ViewPreloadSizeProvider`
+- `com.google.gson.internal.PreJava9DateFormatProvider`
+- `com.google.gson.reflect.TypeToken`
+- `com.google.gson.stream.JsonToken`
+- `com.math.formula.helper.LoginHelper`
+- `com.math.formula.helper.PayHelper`
+- `com.math.formula.model.GotoLoginEvent`
+- `com.math.formula.model.LoginQRInfo`
+- `com.math.formula.model.LoginResultInfo`
+- `com.math.formula.model.LoginStateChangeEvent`
+- `com.math.formula.model.PayButtonInfo`
+- `com.math.formula.model.PayConfigInfo`
+- `com.math.formula.model.PayContentInfo`
+- `com.math.formula.model.PayDetailInfo`
+- `com.math.formula.model.PayStateChangeEvent`
+- `com.math.formula.model.PayStateInfo`
+- `com.math.formula.ui.activity.LoginActivity`
+- `com.math.formula.ui.activity.MainActivity$checkAccountState$1`
+- `com.math.formula.ui.activity.PayDetailActivity`
+- `com.math.formula.ui.activity.PayDetailActivity$getPageContent$1`
+- `com.math.formula.ui.activity.PayQRActivity`
+- `com.math.formula.ui.activity.PayQRActivity$getPayInfo$1`
+- `com.xtc.payapi.constants.PayConstant`
+- `com.xtc.payapi.contact.IPayResponseCallback`
+- `com.xtc.payapi.contact.SendPayMesToXTC`
+- `com.xtc.payapi.paymanager.PayApiManager`
+- `kotlin.ExperimentalUnsignedTypes`
+

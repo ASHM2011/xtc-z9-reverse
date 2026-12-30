@@ -1,0 +1,140 @@
+# CODE_MAP · com.clb.watch.seaworld
+
+- 包名：`com.clb.watch.seaworld`
+- 版本：`1.1.7` ｜ 应用名：海洋世界
+- 源码目录：`apps/com.clb.watch.seaworld/sources`
+- java 文件数：1889
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.bluesky.module.main.ui.SplashActivity`
+
+### activity（55）
+- 导出：2，其中无权限保护：2
+- `com.bluesky.module.main.ui.SplashActivity` [exported] actions=MAIN
+- `com.bluesky.module.main.ui.MainActivity` [exported] actions=VIEW
+- `com.bluesky.module.main.ui.SetVoiceActivity`
+- `com.bluesky.module.main.ui.me.user.LoginActivity`
+- `com.bluesky.module.main.ui.me.user.UserInfoActivity`
+- `com.bluesky.module.main.ui.me.user.UserHeadActivity`
+- `com.bluesky.module.main.ui.me.user.UserHeadCheckActivity`
+- `com.bluesky.module.main.ui.me.exchange.ExchangeCodeActivity`
+- `com.bluesky.module.main.ui.me.sign.SignActivity`
+- `com.bluesky.module.main.ui.me.msg.MsgActivity`
+- `com.bluesky.module.main.ui.me.msg.MsgXtActivity`
+- `com.bluesky.module.main.ui.me.msg.MsgBjActivity`
+- `com.bluesky.module.main.ui.me.msg.BjLookActivity`
+- `com.bluesky.module.main.ui.me.question.QuestionsActivity`
+- `com.bluesky.module.main.ui.me.vip.VipActivity`
+- `com.bluesky.module.main.ui.base.LeaderboardActivity`
+- `com.bluesky.module.main.ui.base.SwapGardenActivity`
+- `com.bluesky.module.main.ui.base.EnterRoomActivity`
+- `com.bluesky.module.main.ui.base.mark.MarkListActivity`
+- `com.bluesky.module.main.ui.base.mark.MarkAddActivity`
+- `com.bluesky.module.main.ui.base.note.NoteListActivity`
+- `com.bluesky.module.main.ui.base.note.MyNoteListActivity`
+- `com.bluesky.module.main.ui.base.deepsea.DeepSeaActivity`
+- `com.bluesky.module.main.ui.base.deepsea.DeepSeaSceneActivity`
+- `com.bluesky.module.main.ui.base.deepsea.SubmarineBuildingActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.game.DeepSeaChallengeActivity`
+- `com.bluesky.module.main.ui.main.ExploreSeaListActivity`
+- `com.bluesky.module.main.ui.main.ExploreSeaQuestionActivity`
+- `com.bluesky.module.main.ui.base.deepsea.DeepSeaStudyActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.game.game2.Game2Activity`
+- `com.bluesky.module.main.ui.base.curiositylab.game.game1.Game1Activity`
+- `com.bluesky.module.main.ui.base.curiositylab.game.game3.Game3Activity`
+- `com.bluesky.module.main.ui.base.curiositylab.CuriosityLabNewActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.shzbs.GameShzbsActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.shzbs.GameShzbsStartActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.shzbs.GameShzbsMatchActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.shzbs.GameShzbsCountDownActivity`
+- `com.bluesky.module.main.ui.me.msg.MsgXtInfoActivity`
+- `com.bluesky.module.main.ui.main.ExploreSeaPayActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.shzbs.GameShzbsPhbActivity`
+- `com.bluesky.module.main.ui.main.ExploreSeaInfoActivity`
+- `com.bluesky.module.main.ui.me.vip.VipPayActivity`
+- `com.bluesky.module.main.ui.SleepActivity`
+- `com.bluesky.module.main.ui.base.deepsea.DeepSeaStudyEndActivity`
+- `com.bluesky.module.main.ui.main.ExploreSeaQuestionEndActivity`
+- `com.bluesky.module.main.ui.base.curiositylab.shzbs.GameShzbsStartEndActivity`
+- `com.bluesky.module.main.ui.base.deepsea.SubmarineInfoActivity`
+- `com.bluesky.module.main.ui.base.RuleActivity`
+- `com.bluesky.module.main.ui.BindWxActivity`
+- `com.bluesky.module.main.ui.WebActivity`
+- `com.bluesky.module.main.ui.me.question.CustomerActivity`
+- `com.bluesky.module.main.ui.me.question.LogoutTipActivity`
+- `com.bluesky.module.main.ui.me.LogoutedActivity`
+- `com.bluesky.module.main.ui.WordInfoActivity`
+- `com.bluesky.module.main.ui.WebYszcActivity`
+
+### provider（1）
+- 导出：0，其中无权限保护：0
+- `androidx.core.content.FileProvider`
+
+## 包结构（Top 25）
+- `com.bumptech.glide`：308
+- `com.bluesky.module`：300
+- `a.a.b`：231
+- `androidx.appcompat.widget`：71
+- `a.a.a`：58
+- `androidx.annotation`：51
+- `androidx.core.view`：48
+- `com.baidu.cloud`：43
+- `androidx.recyclerview.widget`：38
+- `androidx.appcompat.view`：35
+- `okhttp3`：33
+- `androidx.lifecycle`：29
+- `androidx.constraintlayout.solver`：27
+- `b`：27
+- `androidx.core.app`：26
+- `org.litepal.crud`：25
+- `androidx.core.graphics`：23
+- `androidx.fragment.app`：23
+- `retrofit2.http`：23
+- `com.gyf.immersionbar`：22
+- `androidx.core.content`：20
+- `org.litepal.tablemanager`：20
+- `androidx.appcompat.app`：18
+- `okhttp3.internal.framed`：17
+- `androidx.core.widget`：16
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.core.content.FileProvider`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `com.bluesky.module.main.model.GsonMarkSign`
+- `com.bluesky.module.main.model.GsonSign`
+- `com.bluesky.module.main.model.SignEntity`
+- `com.bluesky.module.main.ui.main.ExploreSeaPayActivity`
+- `com.bluesky.module.main.ui.me.sign.SignActivity`
+- `com.bluesky.module.main.ui.me.user.LoginActivity`
+- `com.bluesky.module.main.ui.me.vip.VipPayActivity`
+- `com.google.gson.stream.JsonToken`
+- `com.xtc.payapi.constants.PayConstant`
+- `com.xtc.payapi.contact.IPayResponseCallback`
+- `com.xtc.payapi.contact.SendPayMesToXTC`
+- `com.xtc.payapi.paymanager.PayApiManager`
+- `okhttp3.internal.connection.StreamAllocation`
+- `okhttp3.internal.tls.TrustRootIndex`
+- `org.litepal.annotation.Encrypt`
+- `org.litepal.crud.UpdateHandler`
+- `org.litepal.crud.async.AsyncExecutor`
+- `org.litepal.crud.async.UpdateOrDeleteExecutor`
+- `org.litepal.crud.callback.UpdateOrDeleteCallback`
+- `org.litepal.tablemanager.AssociationUpdater`
+

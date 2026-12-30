@@ -1,0 +1,5 @@
+*.tar.zst -diff -text
+*.tar.zst.part-* -diff -text
+*.dex binary
+*.png binary
+*.jpg binary

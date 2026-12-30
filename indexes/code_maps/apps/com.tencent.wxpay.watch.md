@@ -1,0 +1,183 @@
+# CODE_MAP · com.tencent.wxpay.watch
+
+- 包名：`com.tencent.wxpay.watch`
+- 版本：`1.2.2` ｜ 应用名：微信支付
+- 源码目录：`apps/com.tencent.wxpay.watch/sources`
+- java 文件数：7647
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.tencent.wxpay.watch.KidsPayCardActivity`
+
+### activity（73）
+- 导出：1，其中无权限保护：1
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_02_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_01_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_00_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_09`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_08`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_07`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_06`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_05`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_04`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_03`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_02`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_01`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SIStub_00`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_02_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_01_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_00_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_09`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_08`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_07`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_06`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_05`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_04`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_03`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_02`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_01`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTKStub_00`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_02_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_01_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_00_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_09`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_08`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_07`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_06`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_05`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_04`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_03`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_02`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_01`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$SGTStub_00`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_02_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_01_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_00_T`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_09`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_08`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_07`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_06`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_05`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_04`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_03`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_02`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_01`
+- `com.tencent.tinker.loader.hotplug.ActivityStubs$STDStub_00`
+- `com.tencent.wxpay.watch.biz.settinglist.SettingListActivity` actions=VIEW
+- `com.tencent.wxpay.watch.biz.permission.PermissionActivity` actions=VIEW
+- `com.tencent.wxpay.watch.biz.about.AboutActivity` actions=VIEW
+- `com.tencent.wxpay.watch.biz.setting.SettingActivity` actions=VIEW
+- `com.tencent.wxpay.watch.biz.banquota.QuotaNoticeActivity` actions=VIEW
+- `com.tencent.wxpay.watch.biz.upgrade.UpgradeActivity` actions=VIEW
+- `com.tencent.wxpay.watch.biz.bill.BillListActivity` actions=VIEW
+- `com.tencent.wxpay.watch.biz.uploadlog.UploadLogActivity` actions=VIEW
+- … 其余 13 个见 manifest.txt
+
+### service（8）
+- 导出：0，其中无权限保护：0
+- `com.tencent.wxpay.watch.startup.StartupService`
+- `androidx.room.MultiInstanceInvalidationService`
+- `com.tencent.tinker.lib.service.DefaultTinkerResultService` [perm=BIND_JOB_SERVICE]
+- `com.tencent.tinker.lib.service.TinkerPatchService$InnerService`
+- `com.tencent.tinker.lib.service.TinkerPatchService` [perm=BIND_JOB_SERVICE]
+- `com.tencent.tinker.lib.service.TinkerPatchForeService`
+- `com.tencent.rfix.lib.engine.TinkerResultService` [perm=BIND_JOB_SERVICE]
+- `org.eclipse.paho.android.service.MqttService`
+
+### receiver（1）
+- 导出：1，其中无权限保护：1
+- `com.tencent.wxpay.watch.widget.PayWidget` [exported] actions=APPWIDGET_UPDATE,WidgetProvider
+
+### provider（2）
+- 导出：1，其中无权限保护：1
+- `androidx.lifecycle.ProcessLifecycleOwnerInitializer`
+- `com.tencent.wxpay.watch.widget.PayCardWidgetProvider` [exported]
+
+## 包结构（Top 25）
+- `com.tencent.wxpay`：625
+- `com.tencent.cos`：448
+- `com.bumptech.glide`：319
+- `com.google.android`：268
+- `com.google.zxing`：199
+- `androidx.paging`：175
+- `com.tencent.beacon`：166
+- `kotlinx.coroutines.flow`：157
+- `com.google.protobuf`：150
+- `com.tencent.tinker`：143
+- `kotlinx.coroutines`：138
+- `com.tencent.qmsp`：127
+- `com.tencent.qimei`：121
+- `kotlin.collections`：121
+- `kotlin`：102
+- `com.tencent.rfix`：100
+- `com.tencent.wcdb`：94
+- `t7`：94
+- `androidx.lifecycle`：91
+- `androidx.appcompat.widget`：80
+- `androidx.core.view`：77
+- `com.tencent.bugly`：77
+- `org.eclipse.paho`：75
+- `androidx.room`：73
+- `kotlin.jvm.internal`：73
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.core.content.FileProvider`
+- `androidx.fragment.app.BackStackRecordState`
+- `com.hippo.quickjs.android.JNIHelper`
+- `com.hippo.quickjs.android.NativeCleaner`
+- `com.tencent.beacon.pack.EventRecordV2`
+- `com.tencent.beacon.pack.SocketRequestPackage`
+- `com.tencent.beacon.pack.SocketResponsePackage`
+- `com.tencent.beacon.upload.UploadHandleListener`
+- `com.tencent.bugly.crashreport.crash.jni.NativeCrashHandler`
+- `com.tencent.bugly.crashreport.crash.jni.NativeExceptionHandler`
+- `com.tencent.cos.xml.common.ServerEncryptType`
+- `com.tencent.cos.xml.crypto.EncryptionMaterials`
+- `com.tencent.cos.xml.crypto.EncryptionMaterialsAccessor`
+- `com.tencent.cos.xml.crypto.EncryptionMaterialsFactory`
+- `com.tencent.cos.xml.crypto.EncryptionMaterialsProvider`
+- `com.tencent.cos.xml.crypto.JceEncryptionConstants`
+- `com.tencent.cos.xml.crypto.KMSEncryptionMaterials`
+- `com.tencent.cos.xml.crypto.KMSEncryptionMaterialsProvider`
+- `com.tencent.cos.xml.crypto.MaterialsDescriptionProvider`
+- `com.tencent.cos.xml.crypto.MultipartUploadCryptoContext`
+- `com.tencent.cos.xml.crypto.StaticEncryptionMaterialsProvider`
+- `com.tencent.cos.xml.model.PresignedUrlRequest`
+- `com.tencent.cos.xml.model.bucket.GetBucketLocationRequest`
+- `com.tencent.cos.xml.model.bucket.GetBucketLocationResult`
+- `com.tencent.cos.xml.model.bucket.ListMultiUploadsRequest`
+- `com.tencent.cos.xml.model.bucket.ListMultiUploadsResult`
+- `com.tencent.cos.xml.model.ci.ImageUploadRequest`
+- `com.tencent.cos.xml.model.ci.ImageUploadResult`
+- `com.tencent.cos.xml.model.ci.PicOperationProvider`
+- `com.tencent.cos.xml.model.ci.QRCodeUploadRequest`
+- `com.tencent.cos.xml.model.ci.QRCodeUploadResult`
+- `com.tencent.cos.xml.model.ci.QRCodeUploadResult$PicObject$$XmlAdapter`
+- `com.tencent.cos.xml.model.ci.QRCodeUploadResult$PicUploadResult$$XmlAdapter`
+- `com.tencent.cos.xml.model.object.AbortMultiUploadRequest`
+- `com.tencent.cos.xml.model.object.AbortMultiUploadResult`
+- `com.tencent.cos.xml.model.object.BaseMultipartUploadRequest`
+- `com.tencent.cos.xml.model.object.CompleteMultiUploadRequest`
+- `com.tencent.cos.xml.model.object.CompleteMultiUploadResult`
+- `com.tencent.cos.xml.model.object.InitMultipartUploadRequest`
+- `com.tencent.cos.xml.model.object.InitMultipartUploadResult`
+- `com.tencent.cos.xml.model.object.UploadPartCopyRequest`
+- `com.tencent.cos.xml.model.object.UploadPartCopyResult`
+- `com.tencent.cos.xml.model.object.UploadPartRequest`
+- `com.tencent.cos.xml.model.object.UploadPartResult`
+- `com.tencent.cos.xml.model.object.UploadRequest`
+- `com.tencent.cos.xml.model.tag.ACLAccount`
+- `com.tencent.cos.xml.model.tag.CompleteMultipartUpload`
+- `com.tencent.cos.xml.model.tag.CompleteMultipartUploadResult`
+- `com.tencent.cos.xml.model.tag.CompleteMultipartUploadResult$$XmlAdapter`
+- `com.tencent.cos.xml.model.tag.InitiateMultipartUpload`
+- `com.tencent.cos.xml.model.tag.ListMultipartUploads`
+- `com.tencent.cos.xml.model.tag.LocationConstraint`
+- `com.tencent.cos.xml.model.tag.UrlUploadPolicy`
+- `com.tencent.cos.xml.model.tag.audit.AuditOcrLocation`
+- `com.tencent.cos.xml.model.tag.audit.AuditOcrLocation$$XmlAdapter`
+- `com.tencent.cos.xml.model.tag.pic.PicUploadResult`
+- `com.tencent.cos.xml.model.tag.pic.PicUploadResult$$XmlAdapter`
+- `com.tencent.cos.xml.model.tag.pic.QRCodeLocation`
+- `com.tencent.cos.xml.model.tag.pic.QRCodeLocation$$XmlAdapter`
+- `com.tencent.cos.xml.transfer.BaseUploadPartsTask`
+

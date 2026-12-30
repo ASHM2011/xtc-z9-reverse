@@ -1,0 +1,118 @@
+# CODE_MAP · com.meike.happypoetry
+
+- 包名：`com.meike.happypoetry`
+- 版本：`1.0.12` ｜ 应用名：爱读古诗
+- 源码目录：`apps/com.meike.happypoetry/sources`
+- java 文件数：2496
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.meike.happypoetry.ui.activity.SplashActivity`
+
+### activity（16）
+- 导出：1，其中无权限保护：1
+- `com.meike.happypoetry.ui.activity.QRDisplayActivity`
+- `com.meike.happypoetry.ui.activity.LevelSelectActivity`
+- `com.meike.happypoetry.ui.activity.CustomerServiceActivity`
+- `com.meike.happypoetry.ui.activity.MemberInfoActivity`
+- `com.meike.happypoetry.ui.activity.UserAgreeDetailActivity`
+- `com.meike.happypoetry.ui.activity.AppAgreementActivity`
+- `com.meike.happypoetry.ui.activity.MyInfoActivity`
+- `com.meike.happypoetry.ui.activity.PayQRActivity`
+- `com.meike.happypoetry.ui.activity.PayDetailActivity`
+- `com.meike.happypoetry.ui.activity.LoginActivity`
+- `com.meike.happypoetry.ui.activity.CollectionListActivity`
+- `com.meike.happypoetry.ui.activity.FormulaDetailActivity`
+- `com.meike.happypoetry.ui.activity.FormulaListActivity`
+- `com.meike.happypoetry.ui.activity.GradeListActivity`
+- `com.meike.happypoetry.ui.activity.SplashActivity` [exported] actions=MAIN
+- `com.meike.happypoetry.ui.activity.MainActivity`
+
+## 包结构（Top 25）
+- `ch.qos.logback`：423
+- `com.bumptech.glide`：312
+- `kotlin`：97
+- `kotlin.collections`：95
+- `kotlin.jvm.internal`：84
+- `com.meike.happypoetry`：75
+- `com.google.gson`：69
+- `androidx.core.view`：58
+- `androidx.annotation`：53
+- `kotlin.sequences`：53
+- `androidx.core.graphics`：47
+- `kotlin.text`：41
+- `androidx.recyclerview.widget`：38
+- `okhttp3`：36
+- `com.danikula.videocache`：35
+- `com.xxun.xunstatusbar`：32
+- `org.greenrobot.eventbus`：32
+- `android.support.v4`：31
+- `kotlin.reflect`：31
+- `androidx.core.app`：30
+- `androidx.lifecycle`：29
+- `kotlin.ranges`：29
+- `okio`：28
+- `androidx.core.util`：26
+- `kotlin.io`：26
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.media.VolumeProviderCompatApi21`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `ch.qos.logback.classic.AsyncAppender`
+- `ch.qos.logback.classic.joran.action.RootLoggerAction`
+- `ch.qos.logback.classic.net.SSLSocketAppender`
+- `ch.qos.logback.classic.net.SSLSocketReceiver`
+- `ch.qos.logback.classic.net.SimpleSSLSocketServer`
+- `ch.qos.logback.classic.net.SimpleSocketServer`
+- `ch.qos.logback.classic.net.SocketAppender`
+- `ch.qos.logback.classic.net.SocketNode`
+- `ch.qos.logback.classic.net.SocketReceiver`
+- `ch.qos.logback.classic.net.server.SSLServerSocketAppender`
+- `ch.qos.logback.classic.net.server.SSLServerSocketReceiver`
+- `ch.qos.logback.classic.net.server.ServerSocketAppender`
+- `ch.qos.logback.classic.net.server.ServerSocketReceiver`
+- `ch.qos.logback.classic.pattern.RootCauseFirstThrowableProxyConverter`
+- `ch.qos.logback.core.AsyncAppenderBase`
+- `ch.qos.logback.core.UnsynchronizedAppenderBase`
+- `ch.qos.logback.core.joran.event.SaxEventRecorder`
+- `ch.qos.logback.core.net.AbstractSSLSocketAppender`
+- `ch.qos.logback.core.net.AbstractSocketAppender`
+- `ch.qos.logback.core.net.DefaultSocketConnector`
+- `ch.qos.logback.core.net.LoginAuthenticator`
+- `ch.qos.logback.core.net.SSLSocketAppenderBase`
+- `ch.qos.logback.core.net.SocketConnector`
+- `ch.qos.logback.core.net.SocketConnectorBase`
+- `ch.qos.logback.core.net.server.AbstractServerSocketAppender`
+- `ch.qos.logback.core.net.server.SSLServerSocketAppenderBase`
+- `ch.qos.logback.core.net.server.ServerSocketAppenderBase`
+- `ch.qos.logback.core.net.server.ServerSocketListener`
+- `ch.qos.logback.core.net.ssl.ConfigurableSSLServerSocketFactory`
+- `ch.qos.logback.core.net.ssl.ConfigurableSSLSocketFactory`
+- `ch.qos.logback.core.net.ssl.SSLConfigurableServerSocket`
+- `ch.qos.logback.core.net.ssl.SSLConfigurableSocket`
+- `ch.qos.logback.core.pattern.parser.OptionTokenizer`
+- `ch.qos.logback.core.pattern.parser.Token`
+- `ch.qos.logback.core.pattern.parser.TokenStream`
+- `ch.qos.logback.core.rolling.helper.DateTokenConverter`
+- `ch.qos.logback.core.rolling.helper.DefaultFileProvider`
+- `ch.qos.logback.core.rolling.helper.FileProvider`
+

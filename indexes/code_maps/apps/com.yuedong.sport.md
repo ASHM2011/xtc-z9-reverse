@@ -1,0 +1,173 @@
+# CODE_MAP · com.yuedong.sport
+
+- 包名：`com.yuedong.sport`
+- 版本：`4.0.4` ｜ 应用名：悦动圈
+- 源码目录：`apps/com.yuedong.sport/sources`
+- java 文件数：18208
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.yuedong.sport.page.StartActivity`
+
+### activity（38）
+- 导出：10，其中无权限保护：10
+- `com.google.android.gms.common.api.GoogleApiActivity`
+- `androidx.compose.ui.tooling.PreviewActivity` [exported]
+- `com.soundcloud.android.crop.CropImageActivity`
+- `com.yuedong.sport.ui.base.ActivityCropImgViewer`
+- `com.yuedong.yue.offlinemap.ActivityOffLineMap`
+- `com.amap.loc.diagnose.problem.DiagnoseActivity`
+- `com.yuedong.sport.run.outer.ActivityRunningPopWindow`
+- `com.yuedong.sport.run.outer.VoiceTypeActivity`
+- `com.yuedong.sport.run.outer.RunningSetting`
+- `com.yuedong.sport.run.treasure.ActivityTreasureGuide`
+- `com.yuedong.sport.run.treasure.ActivityTreasureChest`
+- `com.yuedong.sport.run.treasure.ActivityMyKeyDetail`
+- `com.yuedong.sport.main.ActivitySportLockScreen`
+- `com.yuedong.sport.controller.stepdetect.StepTranslucentActivity`
+- `com.yuedong.sport.run.outer.RunningActivity`
+- `com.yuedong.sport.run.inner.InnerRunActivity`
+- `com.yuedong.sport.run.StartRunActivity`
+- `com.yuedong.sport.main.ScreenActivity`
+- `com.yuedong.yuebase.permission.FloatWinPermissionActivity`
+- `com.yuedong.sport.wxapi.WXEntryActivity` [exported]
+- `com.yuedong.sport.page.LittlegeniusLoginActivity` [exported]
+- `com.yuedong.sport.page.HomeActivity` [exported]
+- `com.yuedong.sport.page.TestActivity` [exported]
+- `com.yuedong.sport.page.SetActivity`
+- `com.yuedong.sport.page.ExerciseRunningActivity`
+- `com.yuedong.sport.page.ExerciseResultActivity` [exported]
+- `com.yuedong.sport.page.ExerciseRecordActivity` [exported]
+- `com.yuedong.sport.page.ExerciseStartActivity`
+- `com.yuedong.sport.page.ExerciseSetActivity`
+- `com.yuedong.sport.page.ExerciseRunningSettingSelectActivity`
+- `com.yuedong.sport.page.RunningSettingTypeActivity`
+- `com.yuedong.sport.page.ExericseRunningCourseActivity` [exported]
+- `com.yuedong.sport.page.HistoryRunningActivity` [exported]
+- `com.yuedong.sport.page.SoundSetActivity`
+- `com.yuedong.sport.page.CountDownsActivity`
+- `com.yuedong.sport.page.StartActivity` [exported] actions=MAIN
+- `com.yuedong.sport.util.WebActivity`
+- `com.yuedong.sport.ui.ProtocolDialogActivity`
+
+### service（11）
+- 导出：5，其中无权限保护：4
+- `com.yuedong.sport.controller.deamon.ServiceWakeKeepTicketProcess`
+- `com.yuedong.sport.controller.deamon.ServiceWakeMainProcess`
+- `com.yuedong.sport.run.sync.AccountAuthService` [exported] actions=AccountAuthenticator
+- `com.yuedong.sport.run.sync.AccountSyncService` [exported] actions=SyncAdapter
+- `com.yuedong.yuebase.audio.yodocourse.AudioPlayService`
+- `com.yuedong.yuebase.controller.tools.CMainJobService` [perm=BIND_JOB_SERVICE]
+- `com.yuedong.yuebase.service.YDNotificationService` [exported, perm=BIND_NOTIFICATION_LISTENER_SERVICE] actions=NotificationListenerService
+- `com.amap.api.location.APSService`
+- `com.yuedong.sport.service.VoiceDownloadService`
+- `com.yuedong.sport.service.RejoiceService` [exported] actions=main_sport_service
+- `com.yuedong.sport.controller.stepdetect.ServiceAutoStep` [exported]
+
+### receiver（7）
+- 导出：4，其中无权限保护：3
+- `androidx.profileinstaller.ProfileInstallReceiver` [exported, perm=DUMP] actions=INSTALL_PROFILE,SKIP_FILE
+- `com.yuedong.yuebase.audio.yodocourse.AudioPlayService$FloatBroadCast` [exported] actions=yuedong
+- `com.yuedong.yuebase.receiver.NewCallSMSReceiver` [exported] actions=PHONE_STATE,SMS_RECEIVED
+- `com.yuedong.yue.LocInitPushReceiver`
+- `com.yuedong.umeng.UmPushReceiver`
+- `com.yuedong.sport.service.RejoiceReceiver`
+- `com.yuedong.sport.util.TouchBroadcastReceiver` [exported] actions=ACTION_TOUCH_EVENT
+
+### provider（6）
+- 导出：3，其中无权限保护：3
+- `me.jessyan.autosize.InitProvider`
+- `androidx.startup.InitializationProvider`
+- `com.yuedong.sport.run.sync.AccountSyncProvider`
+- `com.yuedong.sport.common.log.YDLogProvider` [exported]
+- `com.yuedong.sport.cache.SharedPreferenceProvider` [exported]
+- `com.yuedong.yuebase.provider.CooperationContentProvider` [exported]
+
+## 包结构（Top 25）
+- `com.google.android`：1800
+- `androidx.compose.ui`：1717
+- `androidx.compose.foundation`：1293
+- `com.yuedong.sport`：1121
+- `androidx.compose.material`：939
+- `androidx.compose.runtime`：470
+- `androidx.wear.compose`：433
+- `com.yuedong.yuebase`：369
+- `androidx.wear.tiles`：307
+- `androidx.compose.animation`：304
+- `com.bumptech.glide`：304
+- `com.facebook.imagepipeline`：280
+- `kotlinx.coroutines.flow`：268
+- `androidx.core.view`：243
+- `com.google.zxing`：231
+- `com.googlecode.mp4parser`：221
+- `com.loc`：198
+- `com.yuedong.common`：192
+- `com.tencent.smtt`：173
+- `com.airbnb.lottie`：161
+- `com.github.mikephil`：159
+- `com.google.protobuf`：153
+- `kotlinx.coroutines`：148
+- `com.efs.sdk`：145
+- `kotlin.collections`：124
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `android.support.wearable.complications.ComplicationProviderInfo`
+- `android.support.wearable.complications.IComplicationProvider`
+- `android.support.wearable.complications.IProviderInfoService`
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.browser.browseractions.BrowserServiceFileProvider`
+- `androidx.browser.customtabs.CustomTabsSessionToken`
+- `androidx.browser.trusted.Token`
+- `androidx.browser.trusted.TokenContents`
+- `androidx.browser.trusted.TokenStore`
+- `androidx.compose.animation.core.Transition$updateTarget$2`
+- `androidx.compose.animation.core.TransitionKt$updateTransition$1$1`
+- `androidx.compose.animation.core.TransitionKt$updateTransition$1$1$invoke$$inlined$onDispose$1`
+- `androidx.compose.animation.core.TransitionKt$updateTransition$2$1`
+- `androidx.compose.animation.core.TransitionKt$updateTransition$2$1$invoke$$inlined$onDispose$1`
+- `androidx.compose.foundation.Clickable_androidKt$isComposeRootInScrollableContainer$1`
+- `androidx.compose.foundation.MagnifierKt$magnifier$4$sourceCenterInRoot$2$1`
+- `androidx.compose.foundation.gestures.ModifierLocalScrollableContainerProvider`
+- `androidx.compose.foundation.gestures.snapping.LazyListSnapLayoutInfoProviderKt`
+- `androidx.compose.foundation.gestures.snapping.LazyListSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$1`
+- `androidx.compose.foundation.gestures.snapping.LazyListSnapLayoutInfoProviderKt$SnapLayoutInfoProvider$2`
+- `androidx.compose.foundation.gestures.snapping.SnapLayoutInfoProvider`
+- `androidx.compose.foundation.layout.AlignmentLineProvider`
+- `androidx.compose.foundation.lazy.LazyListItemProvider`
+- `androidx.compose.foundation.lazy.LazyListItemProviderImpl`
+- `androidx.compose.foundation.lazy.LazyListItemProviderImpl$Item$1`
+- `androidx.compose.foundation.lazy.LazyListItemProviderKt`
+- `androidx.compose.foundation.lazy.LazyListItemProviderKt$rememberLazyListItemProvider$1$1`
+- `androidx.compose.foundation.lazy.LazyListItemProviderKt$rememberLazyListItemProvider$1$itemProviderState$1`
+- `androidx.compose.foundation.lazy.LazyListItemProviderKt$rememberLazyListItemProvider$nearestItemsRangeState$1$1`
+- `androidx.compose.foundation.lazy.LazyListItemProviderKt$rememberLazyListItemProvider$nearestItemsRangeState$2`
+- `androidx.compose.foundation.lazy.LazyListItemProviderKt$rememberLazyListItemProvider$nearestItemsRangeState$3`
+- `androidx.compose.foundation.lazy.LazyListKt$ScrollPositionUpdater$1`
+- `androidx.compose.foundation.lazy.LazyListKt$rememberLazyListMeasurePolicy$1$1$measuredItemProvider$1`
+- `androidx.compose.foundation.lazy.LazyMeasuredItemProvider`
+- `androidx.compose.foundation.lazy.grid.ComposableSingletons$LazyGridItemProviderKt`
+- `androidx.compose.foundation.lazy.grid.ComposableSingletons$LazyGridItemProviderKt$lambda1$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProvider`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderImpl`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderImpl$Item$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderKt`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderKt$rememberLazyGridItemProvider$1$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderKt$rememberLazyGridItemProvider$1$itemProviderState$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderKt$rememberLazyGridItemProvider$nearestItemsRangeState$1$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderKt$rememberLazyGridItemProvider$nearestItemsRangeState$2`
+- `androidx.compose.foundation.lazy.grid.LazyGridItemProviderKt$rememberLazyGridItemProvider$nearestItemsRangeState$3`
+- `androidx.compose.foundation.lazy.grid.LazyGridKt$ScrollPositionUpdater$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridKt$rememberLazyGridMeasurePolicy$1$1$measuredItemProvider$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridKt$rememberLazyGridMeasurePolicy$1$1$measuredLineProvider$1`
+- `androidx.compose.foundation.lazy.grid.LazyGridSpanLayoutProvider`
+- `androidx.compose.foundation.lazy.grid.LazyGridSpanLayoutProvider$getLineIndexOfItem$lowerBoundBucket$1`
+- `androidx.compose.foundation.lazy.grid.LazyMeasuredItemProvider`
+- `androidx.compose.foundation.lazy.grid.LazyMeasuredLineProvider`
+- `androidx.compose.foundation.lazy.layout.DefaultDelegatingLazyLayoutItemProvider`
+- `androidx.compose.foundation.lazy.layout.DefaultDelegatingLazyLayoutItemProvider$Item$1`
+- `androidx.compose.foundation.lazy.layout.DefaultLazyLayoutItemsProvider`
+- `androidx.compose.foundation.lazy.layout.DefaultLazyLayoutItemsProvider$Item$2`
+- `androidx.compose.foundation.lazy.layout.DefaultLazyLayoutItemsProvider$generateKeyToIndexMap$1$1`
+- `androidx.compose.foundation.lazy.layout.LazyLayoutItemProvider`
+- `androidx.compose.foundation.lazy.layout.LazyLayoutItemProviderKt`
+

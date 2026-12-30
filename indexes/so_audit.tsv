@@ -1,0 +1,1600 @@
+group	app	abi	so	size	elf	ent_f	ent_ro	flags
+apps	com.android.systemui	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.android.systemui	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.appshare.android.ilisten.watch	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+apps	com.appshare.android.ilisten.watch	armeabi-v7a	libmp3lame.so	143360	True	6.68	5.52	
+apps	com.appshare.android.ilisten.watch	armeabi-v7a	libndkbitmap.so	13452	True	5.67	5.33	
+apps	com.appshare.android.ilisten.watch	armeabi-v7a	libumeng-spy.so	200152	True	6.66	5.61	
+apps	com.appshare.android.ilisten.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libacoustictransmitter.so	526232	True	6.61	5.15	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libbase-sync.so	13404	True	6.14	4.9	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libc++_shared.so	571240	True	6.62	4.89	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libdecode100192.so	842308	True	6.79	6.1	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libduktape.so	395004	True	6.88	6.6	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libiotiny-lib.so	6503760	True	7.11	6.46	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libofflinecrypto.so	42600	True	6.27	4.84	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libopenssl.so	1157396	True	6.81	6.36	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libopus.so	220164	True	6.99	7.11	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libopusTool.so	91832	True	6.11	5.11	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libsgmain.so	47063	False	7.78	0.0	ZIP_AS_SO,PROTECT_NAME
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libsgmainso-6.4.163.so	677704	True	7.05	0.0	NO_SECS,PROTECT_NAME
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libwebsyncs.so	333852	True	6.53	5.7	
+apps	com.eg.android.AlipayGphone	armeabi-v7a	libxnn.so	565128	True	7.26	5.57	
+apps	com.haoduyoudu.DailyAccounts	arm64-v8a	libBugly_Native.so	195200	True	6.29	0.0	NO_SECS
+apps	com.haoduyoudu.DailyAccounts	armeabi	libBugly_Native.so	182320	True	6.52	5.16	
+apps	com.haoduyoudu.DailyAccounts	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+apps	com.haoduyoudu.DailyAccounts	arm64-v8a	libmmkv.so	371904	True	6.33	0.0	NO_SECS
+apps	com.haoduyoudu.DailyAccounts	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.haoduyoudu.DailyAccounts	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+apps	com.haoduyoudu.DailyAccounts	x86	libmmkv.so	399520	True	6.26	5.88	
+apps	com.haoduyoudu.DailyAccounts	x86_64	libmmkv.so	413152	True	6.09	0.0	NO_SECS
+apps	com.haoduyoudu.DailyAccounts	arm64-v8a	libsoundtouch.so	501520	True	5.98	0.0	NO_SECS
+apps	com.haoduyoudu.DailyAccounts	armeabi-v7a	libsoundtouch.so	325268	True	6.52	4.26	
+apps	com.haoduyoudu.DailyAccounts	armeabi	libwebp.so	427580	True	6.47	6.66	
+apps	com.haoduyoudu.DailyAccounts	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+apps	com.netease.xtc.cloudmusic	armeabi	libAVEditor.so	104528	True	6.38	5.11	
+apps	com.netease.xtc.cloudmusic	armeabi	libMMASignature.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libMP3Encoder.so	345456	True	6.82	5.58	
+apps	com.netease.xtc.cloudmusic	armeabi	libNeSRAudioRecAndFpExtractor.so	809100	True	7.05	7.44	HIGH_ENT_RODATA
+apps	com.netease.xtc.cloudmusic	armeabi	libNeSRLegacyMath.so	9896	True	1.6	0.0	
+apps	com.netease.xtc.cloudmusic	armeabi	libagora-rtc-sdk-jni.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libaudioplayer.so	137592	True	6.75	5.3	
+apps	com.netease.xtc.cloudmusic	armeabi	libavbase.so	173448	True	6.69	4.96	
+apps	com.netease.xtc.cloudmusic	armeabi	libbilog.so	424616	True	7.02	5.89	
+apps	com.netease.xtc.cloudmusic	armeabi	libbugrpt.so	100200	True	6.45	4.86	
+apps	com.netease.xtc.cloudmusic	armeabi	libc++_shared.so	575328	True	6.64	4.92	
+apps	com.netease.xtc.cloudmusic	armeabi	libffmpeg.so	1973988	True	7.02	7.04	
+apps	com.netease.xtc.cloudmusic	armeabi	libfpGenerate.so	1058368	True	6.97	5.15	PROTECT_NAME
+apps	com.netease.xtc.cloudmusic	armeabi	libgifimage.so	129004	True	6.28	5.28	
+apps	com.netease.xtc.cloudmusic	armeabi	libijkffmpeg.so	5540216	True	7.19	6.72	
+apps	com.netease.xtc.cloudmusic	armeabi	libimagepipeline.so	9940	True	3.74	4.84	
+apps	com.netease.xtc.cloudmusic	armeabi	libmemory_policy.so	2848	True	4.2	2.75	
+apps	com.netease.xtc.cloudmusic	armeabi	libnative-filters.so	13976	True	4.86	4.7	
+apps	com.netease.xtc.cloudmusic	armeabi	libnative-imagetranscoder.so	255700	True	6.89	5.81	
+apps	com.netease.xtc.cloudmusic	armeabi	libncmaudioplayer.so	145820	True	6.68	5.33	
+apps	com.netease.xtc.cloudmusic	armeabi	libndkbitmap.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmAACDec.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmH264Dec.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmMP3Dec.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmMediaCodecJDec.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmMediaCommon.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmMediaGift.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmMediaInfo.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnecmMediaPlayer.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libnesdk.so	930284	True	7.07	7.03	PROTECT_NAME
+apps	com.netease.xtc.cloudmusic	armeabi	libnesec-x86.so	1026804	True	7.26	0.0	PROTECT_NAME
+apps	com.netease.xtc.cloudmusic	armeabi	libnesec.so	651060	True	7.27	0.0	PROTECT_NAME
+apps	com.netease.xtc.cloudmusic	armeabi	libnetmobsec-4.4.7.so	569448	True	7.23	7.68	HIGH_ENT_RODATA,PROTECT_NAME
+apps	com.netease.xtc.cloudmusic	armeabi	libns.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libpatcher.so	0	False	0.0	0.0	EMPTY,PROTECT_NAME
+apps	com.netease.xtc.cloudmusic	armeabi	libpoison.so	541748	True	7.23	0.0	PROTECT_NAME
+apps	com.netease.xtc.cloudmusic	armeabi	libstatic-webp.so	358496	True	6.8	6.13	
+apps	com.netease.xtc.cloudmusic	armeabi	libtracepath.so	0	False	0.0	0.0	EMPTY
+apps	com.netease.xtc.cloudmusic	armeabi	libwebp.so	427580	True	6.47	6.66	
+apps	com.netease.xtc.cloudmusic	armeabi	libxcrash.so	74272	True	4.6	0.0	NO_SECS
+apps	com.netease.xtc.cloudmusic	armeabi	libxcrash_dumper.so	119946	True	4.47	0.0	NO_SECS
+apps	com.netease.xtc.cloudmusic	armeabi	libxyvodsdk.so	0	False	0.0	0.0	EMPTY
+apps	com.qx.wysappmarket	arm64-v8a	libandroidx.graphics.path.so	10096	True	4.69	0.0	NO_SECS
+apps	com.qx.wysappmarket	armeabi-v7a	libandroidx.graphics.path.so	7252	True	5.77	4.71	
+apps	com.qx.wysappmarket	x86	libandroidx.graphics.path.so	9284	True	5.74	4.93	
+apps	com.qx.wysappmarket	x86_64	libandroidx.graphics.path.so	10760	True	4.74	0.0	NO_SECS
+apps	com.qx.wysappmarket	arm64-v8a	libwysappmarket.so	1087560	True	6.22	0.0	NO_SECS
+apps	com.qx.wysappmarket	armeabi-v7a	libwysappmarket.so	690088	True	6.91	5.57	
+apps	com.qx.wysappmarket	x86	libwysappmarket.so	951548	True	6.65	6.05	
+apps	com.qx.wysappmarket	x86_64	libwysappmarket.so	1060264	True	6.11	0.0	NO_SECS
+apps	com.sawa.tidenext	arm64-v8a	libandroidx.graphics.path.so	10096	True	4.69	0.0	NO_SECS
+apps	com.sawa.tidenext	armeabi-v7a	libandroidx.graphics.path.so	7252	True	5.77	4.71	
+apps	com.sawa.tidenext	x86	libandroidx.graphics.path.so	9284	True	5.74	4.93	
+apps	com.sawa.tidenext	x86_64	libandroidx.graphics.path.so	10760	True	4.74	0.0	NO_SECS
+apps	com.sawa.tidenext	arm64-v8a	libxcrash.so	76152	True	6.04	0.0	NO_SECS
+apps	com.sawa.tidenext	armeabi-v7a	libxcrash.so	51044	True	6.42	5.59	
+apps	com.sawa.tidenext	x86	libxcrash.so	67376	True	6.35	5.82	
+apps	com.sawa.tidenext	x86_64	libxcrash.so	76424	True	6.01	0.0	NO_SECS
+apps	com.sawa.tidenext	arm64-v8a	libxcrash_dumper.so	113664	True	6.26	0.0	NO_SECS
+apps	com.sawa.tidenext	armeabi-v7a	libxcrash_dumper.so	75784	True	6.88	5.7	
+apps	com.sawa.tidenext	x86	libxcrash_dumper.so	112540	True	6.34	5.88	
+apps	com.sawa.tidenext	x86_64	libxcrash_dumper.so	117712	True	6.28	0.0	NO_SECS
+apps	com.tencent.upsport	armeabi	libqimei.so	661920	True	6.43	6.86	
+apps	com.tencent.upsport	armeabi	libwebp.so	427580	True	6.47	6.66	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libBugly-rqd.so	169768	True	6.54	5.26	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libbeaconid.so	68640	True	6.75	7.53	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libc++_shared.so	558988	True	6.61	5.13	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libcodepayjni.so	1088520	True	6.73	6.52	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libdeviceidhelper.so	91892	True	6.53	5.75	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libmarsxlog.so	333844	True	7.06	6.6	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libmmkv.so	281168	True	6.68	6.27	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libqbar.so	1147456	True	6.98	5.08	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libqmp.so	129304	True	7.02	7.96	HIGH_ENT_RODATA
+apps	com.tencent.wxpay.watch	armeabi-v7a	libquickjs-android.so	370356	True	6.83	5.69	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libstartup.so	18012	True	6.11	5.13	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libtenpaysc.so	553768	True	6.8	6.7	
+apps	com.tencent.wxpay.watch	armeabi-v7a	libwcdb.so	993716	True	7.13	6.73	
+apps	com.wys.appmarket	arm64-v8a	libPglbizssdk_ml.so	1120672	True	5.92	0.0	NO_SECS
+apps	com.wys.appmarket	arm64-v8a	libavmdl_lite.so	747584	True	6.09	0.0	NO_SECS
+apps	com.wys.appmarket	arm64-v8a	liboctopus.so	339456	True	6.69	0.0	NO_SECS
+apps	com.wys.appmarket	armeabi-v7a	liboctopus.so	264164	True	7.12	5.82	
+apps	com.wys.appmarket	arm64-v8a	libpanglearmor.so	264720	True	6.41	0.0	NO_SECS
+apps	com.wys.appmarket	arm64-v8a	libpangleflipped.so	7384	True	4.22	0.0	NO_SECS
+apps	com.wys.appmarket	armeabi-v7a	libpangleflipped.so	5180	True	5.02	4.73	
+apps	com.wys.appmarket	arm64-v8a	libtobEmbedEncrypt.so	51576	True	5.72	0.0	NO_SECS
+apps	com.wys.appmarket	arm64-v8a	libtt_ugen_layout.so	440672	True	6.04	0.0	NO_SECS
+apps	com.wys.appmarket	arm64-v8a	libttmplayer_lite.so	1502480	True	5.99	0.0	NO_SECS
+apps	com.wys.appmarket	arm64-v8a	libwys-security.so	315760	True	5.85	0.0	NO_SECS
+apps	com.wys.appmarket	armeabi-v7a	libwys-security.so	181864	True	6.59	5.56	
+apps	com.wys.appmarket	x86	libwys-security.so	301156	True	6.39	5.92	
+apps	com.wys.appmarket	x86_64	libwys-security.so	323600	True	5.83	0.0	NO_SECS
+apps	com.xtc.calculator	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.calculator	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.datacenter	armeabi	libBaiduMapSDK_base_v7_6_7.so	398520	True	7.31	7.8	HIGH_ENT_RODATA
+apps	com.xtc.datacenter	armeabi	libPlaceSemantic.so	160048	True	6.57	5.43	
+apps	com.xtc.datacenter	armeabi	libPlaceSemanticLoc7d.so	188860	True	6.95	7.31	HIGH_ENT_RODATA
+apps	com.xtc.datacenter	armeabi	libappLibWifiFinger.so	218684	True	5.69	5.04	
+apps	com.xtc.datacenter	armeabi	libappLibWifiFingerReBuild.so	213564	True	5.68	4.72	
+apps	com.xtc.datacenter	armeabi	libc++_shared.so	872436	True	6.88	6.93	
+apps	com.xtc.datacenter	armeabi	libdataDilution.so	273008	True	5.56	5.29	
+apps	com.xtc.datacenter	armeabi	libgnustl_shared.so	718696	True	6.73	5.46	
+apps	com.xtc.datacenter	armeabi	libindoor.so	1051108	True	6.96	5.34	
+apps	com.xtc.datacenter	armeabi	liblocSDK8b.so	216320	True	6.81	6.65	
+apps	com.xtc.datacenter	armeabi	liblocationbeaconid.so	68832	True	6.75	7.53	
+apps	com.xtc.datacenter	armeabi	liblog.so	7124	True	2.59	0.0	
+apps	com.xtc.datacenter	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.datacenter	armeabi	libnoise.so	99200	True	5.72	5.81	
+apps	com.xtc.datacenter	armeabi	libtencentloc.so	352104	True	6.98	5.6	
+apps	com.xtc.datacenter	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.equitycard	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+apps	com.xtc.equitycard	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.equitycard	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+apps	com.xtc.equitycard	armeabi	libwebp.so	427580	True	6.47	6.66	
+apps	com.xtc.equitycard	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+apps	com.xtc.equitycard	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.growthrecord	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.growthrecord	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.i3launcher	armeabi	libMNN.so	575984	True	6.99	5.71	
+apps	com.xtc.i3launcher	armeabi	libMNN_CL.so	386916	True	6.42	4.96	
+apps	com.xtc.i3launcher	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+apps	com.xtc.i3launcher	armeabi	libc++_shared.so	587624	True	6.63	4.89	
+apps	com.xtc.i3launcher	armeabi	libdiag.so	512860	True	5.66	4.85	
+apps	com.xtc.i3launcher	armeabi	libffavc.so	939844	True	6.27	6.01	
+apps	com.xtc.i3launcher	armeabi	libgdx-box2d.so	206080	True	6.72	5.08	
+apps	com.xtc.i3launcher	armeabi	libgdx.so	226512	True	6.53	4.55	
+apps	com.xtc.i3launcher	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.i3launcher	armeabi	libmnnfacedetection.so	83632	True	6.75	5.88	
+apps	com.xtc.i3launcher	armeabi	libmnnkitcore.so	3025128	True	6.91	7.52	HIGH_ENT_RODATA
+apps	com.xtc.i3launcher	armeabi	libmt-jni.so	13768	True	4.89	4.01	
+apps	com.xtc.i3launcher	armeabi	libnvapi_xtc.so	22088	True	5.82	5.13	
+apps	com.xtc.i3launcher	armeabi	libpag.so	2041888	True	6.98	6.6	
+apps	com.xtc.i3launcher	armeabi	librubbish.so	112388	True	6.68	5.44	
+apps	com.xtc.i3launcher	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+apps	com.xtc.i3launcher	armeabi	libtime_genoff.so	119116	True	5.47	5.13	
+apps	com.xtc.i3launcher	armeabi	libwebp.so	427580	True	6.47	6.66	
+apps	com.xtc.i3launcher	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+apps	com.xtc.i3launcher	armeabi	libxtcSecurity.so	144956	True	6.6	5.12	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libBDSpeechDecoder_V1.so	359680	True	7.11	6.95	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libBaiduMapSDK_base_v7_6_4.so	375920	True	7.26	7.8	HIGH_ENT_RODATA
+apps	com.xtc.navi.ordinary	armeabi-v7a	libBaiduMapSDK_map_for_navi_v7_6_4.so	9505764	True	7.05	6.19	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libLaneSeg.so	74920	True	6.66	5.13	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libNative.so	468632	True	6.64	5.42	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libapp_BaiduNaviApplib.so	10124984	True	7.05	6.05	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libbd_etts.so	3274368	True	7.2	6.44	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libbd_tts_log.so	202392	True	6.79	6.82	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libc++_shared.so	600840	True	6.62	5.16	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libffavc.so	939844	True	6.27	6.01	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libgnustl_shared.so	718696	True	6.73	5.46	
+apps	com.xtc.navi.ordinary	armeabi-v7a	liblocSDK8b.so	223576	True	6.79	6.53	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libpag.so	1788120	True	6.96	6.63	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libtiny_magic.so	54980	True	6.28	6.3	
+apps	com.xtc.navi.ordinary	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+apps	com.xtc.setting	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.setting	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.soundrecorder	arm64-v8a	libmmkv.so	371904	True	6.33	0.0	NO_SECS
+apps	com.xtc.soundrecorder	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.soundrecorder	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+apps	com.xtc.soundrecorder	x86	libmmkv.so	399520	True	6.26	5.88	
+apps	com.xtc.soundrecorder	x86_64	libmmkv.so	413152	True	6.09	0.0	NO_SECS
+apps	com.xtc.soundrecorder	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.soundrecorder	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+apps	com.xtc.stopclock	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.stopclock	armeabi	libxtcSecurity.so	144956	True	6.6	5.12	
+apps	com.xtc.theme	armeabi	libXTCsqlcipherpwd.so	9716	True	5.73	3.91	
+apps	com.xtc.theme	armeabi	libXTCsqlcipherpwd2.so	9668	True	5.5	0.0	
+apps	com.xtc.theme	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.theme	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+apps	com.xtc.theme	armeabi	libwebp.so	427580	True	6.47	6.66	
+apps	com.xtc.theme	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+apps	com.xtc.theme	armeabi	libxtcSecurity.so	144956	True	6.6	5.12	
+apps	com.xtc.timemanager	armeabi	libXTCsqlcipherpwd.so	9716	True	5.73	3.91	
+apps	com.xtc.timemanager	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.timemanager	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+apps	com.xtc.timemanager	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.timemanager	armeabi	libxtc_local_db_crypto.so	149028	True	6.51	5.52	
+apps	com.xtc.weather	armeabi-v7a	libBaiduMapSDK_base_v7_6_4.so	375920	True	7.26	7.8	HIGH_ENT_RODATA
+apps	com.xtc.weather	armeabi-v7a	libBaiduMapSDK_map_v7_6_4.so	6835620	True	7.03	6.12	
+apps	com.xtc.weather	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.45	3.91	
+apps	com.xtc.weather	armeabi-v7a	libc++_shared.so	600840	True	6.62	5.16	
+apps	com.xtc.weather	armeabi-v7a	liblocSDK8b.so	223576	True	6.79	6.53	
+apps	com.xtc.weather	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+apps	com.xtc.weather	armeabi-v7a	libsqlcipher.so	2329056	True	6.74	6.83	
+apps	com.xtc.weather	armeabi-v7a	libtiny_magic.so	54980	True	6.28	6.3	
+apps	com.xtc.weather	armeabi-v7a	libxtcSecurity.so	104060	True	6.16	5.33	
+apps	com.xtc.weather	armeabi-v7a	libxtc_local_db_crypto.so	140836	True	6.64	5.3	
+apps	com.xtc.weichat	armeabi	libAmr_nb.so	124500	True	6.79	6.97	
+apps	com.xtc.weichat	armeabi	libBaiduMapSDK_base_v7_4_2.so	386804	True	7.31	7.77	HIGH_ENT_RODATA
+apps	com.xtc.weichat	armeabi	libBaiduMapSDK_map_v7_4_2.so	3704196	True	7.13	6.28	
+apps	com.xtc.weichat	armeabi	libBaiduSpeechSDK.so	740304	True	7.06	6.78	
+apps	com.xtc.weichat	armeabi	libNativeMD5.so	17904	True	5.28	0.0	
+apps	com.xtc.weichat	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+apps	com.xtc.weichat	armeabi	libXtcEffectCommonLib.so	472808	True	6.6	5.13	
+apps	com.xtc.weichat	armeabi	libamr-codec.so	124084	True	6.91	7.03	
+apps	com.xtc.weichat	armeabi	libbdEASRAndroid.so	433068	True	7.1	6.47	
+apps	com.xtc.weichat	armeabi	libbdSpilWakeup.so	1328644	True	6.75	5.26	
+apps	com.xtc.weichat	armeabi	libbd_easr_s1_merge_normal_20151216.dat.so	2287158	False	7.07	0.0	MODEL_DATA
+apps	com.xtc.weichat	armeabi	libc++_shared.so	657000	True	6.61	4.68	
+apps	com.xtc.weichat	armeabi	libffavc.so	939844	True	6.27	6.01	
+apps	com.xtc.weichat	armeabi	libgdx-box2d.so	206080	True	6.72	5.08	
+apps	com.xtc.weichat	armeabi	libgdx.so	226512	True	6.53	4.55	
+apps	com.xtc.weichat	armeabi	libgnustl_shared.so	735072	True	6.7	5.53	
+apps	com.xtc.weichat	armeabi	libhmacmd5.so	13996	True	5.86	5.02	
+apps	com.xtc.weichat	armeabi	libijkffmpeg.so	4219732	True	6.96	6.66	
+apps	com.xtc.weichat	armeabi	libijkplayer.so	260968	True	6.77	5.17	
+apps	com.xtc.weichat	armeabi	libijksdl.so	218836	True	6.88	5.63	
+apps	com.xtc.weichat	armeabi	liblocSDK8a.so	38808	True	6.31	7.53	
+apps	com.xtc.weichat	armeabi	liblog.so	4868	True	1.6	0.0	
+apps	com.xtc.weichat	armeabi	libmarsxlog.so	108072	True	6.74	5.38	
+apps	com.xtc.weichat	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.weichat	armeabi	libmp3lame.so	255512	True	6.1	5.54	
+apps	com.xtc.weichat	armeabi	libopus.so	386568	True	6.57	7.09	
+apps	com.xtc.weichat	armeabi	libopusTool.so	273336	True	7.03	7.07	
+apps	com.xtc.weichat	armeabi	libpag.so	2041888	True	6.98	6.6	
+apps	com.xtc.weichat	armeabi	librubbish.so	112388	True	6.68	5.44	
+apps	com.xtc.weichat	armeabi	libsoundtouch.so	312700	True	6.72	4.62	
+apps	com.xtc.weichat	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+apps	com.xtc.weichat	armeabi	libvad.dnn.so	40076	False	7.48	0.0	MODEL_DATA
+apps	com.xtc.weichat	armeabi	libvad_check.so	18096	True	5.55	5.05	
+apps	com.xtc.weichat	armeabi	libvolume.so	26344	True	5.46	4.92	
+apps	com.xtc.weichat	armeabi	libvopus.so	18100	True	5.5	5.01	
+apps	com.xtc.weichat	armeabi	libvsfpa.so	267728	True	6.47	7.08	
+apps	com.xtc.weichat	armeabi	libwebp.so	427580	True	6.47	6.66	
+apps	com.xtc.weichat	armeabi	libxtcNativeVideoEditor.so	4794552	True	6.52	6.54	
+apps	com.xtc.weichat	armeabi	libxtcNativeVideoEditorAndroid.so	59020	True	6.11	5.27	
+apps	com.xtc.weichat	armeabi	libxtcNativeVideoRender.so	903516	True	6.77	5.43	
+apps	com.xtc.weichat	armeabi	libxtcNativeVideoRenderAndroid.so	30296	True	6.3	5.11	
+apps	com.xtc.weichat	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+apps	com.xtc.weichat	armeabi	libxtcSecurity.so	144956	True	6.6	5.12	
+apps	com.xtc.weichat	armeabi	libyuv.so	157340	True	6.78	4.66	
+apps	com.xtc.workplan	armeabi	libXTCsqlcipherpwd.so	9716	True	5.73	3.91	
+apps	com.xtc.workplan	armeabi	libmmkv.so	219292	True	6.59	5.58	
+apps	com.xtc.workplan	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+apps	com.xtc.workplan	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+apps	com.xtc.workplan	armeabi	libxtc_local_db_crypto.so	149028	True	6.51	5.52	
+apps	rj.huanli233.lingmarket	arm64-v8a	libandroidx.graphics.path.so	10096	True	4.69	0.0	NO_SECS
+apps	rj.huanli233.lingmarket	armeabi-v7a	libandroidx.graphics.path.so	7252	True	5.77	4.71	
+apps	rj.huanli233.lingmarket	x86_64	libandroidx.graphics.path.so	10760	True	4.74	0.0	NO_SECS
+apps	rj.huanli233.lingmarket	arm64-v8a	libdatastore_shared_counter.so	7112	True	3.95	0.0	NO_SECS
+apps	rj.huanli233.lingmarket	armeabi-v7a	libdatastore_shared_counter.so	4416	True	4.76	3.92	
+apps	rj.huanli233.lingmarket	x86_64	libdatastore_shared_counter.so	6224	True	3.85	0.0	NO_SECS
+apps	rj.huanli233.lingmarket	arm64-v8a	liblingmarket_native.so	10152	True	5.3	0.0	NO_SECS
+apps	rj.huanli233.lingmarket	armeabi-v7a	liblingmarket_native.so	8348	True	6.2	4.41	
+apps	rj.huanli233.lingmarket	x86_64	liblingmarket_native.so	10640	True	5.16	0.0	NO_SECS
+apps	rj.huanli233.lingmarket	arm64-v8a	libspake2.so	28192	True	6.78	0.0	NO_SECS
+apps	rj.huanli233.lingmarket	armeabi-v7a	libspake2.so	28888	True	7.14	7.8	
+apps	rj.huanli233.lingmarket	x86_64	libspake2.so	35128	True	6.39	0.0	NO_SECS
+apps	ru.bluecat.android.xposed.mods.appsettings	arm64-v8a	libappcloner.so	30896	True	5.17	0.0	NO_SECS
+apps	ru.bluecat.android.xposed.mods.appsettings	armeabi-v7a	libappcloner.so	30484	True	5.88	5.11	
+apps	ru.bluecat.android.xposed.mods.appsettings	arm64-v8a	libsandhook-native.so	695144	True	5.68	0.0	NO_SECS
+apps	ru.bluecat.android.xposed.mods.appsettings	armeabi-v7a	libsandhook-native.so	440296	True	6.49	5.49	
+apps	ru.bluecat.android.xposed.mods.appsettings	arm64-v8a	libsandhook.so	338712	True	5.68	0.0	NO_SECS
+apps	ru.bluecat.android.xposed.mods.appsettings	armeabi-v7a	libsandhook.so	198700	True	6.44	5.32	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libRSSupport.so	2184400	True	6.77	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libRSSupport.so	1783824	True	7.2	5.36	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libdictcnaudio.so	227160	True	6.44	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libdictcnaudio.so	169492	True	6.76	5.42	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libdictcndb.so	1062552	True	6.53	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libdictcndb.so	513464	True	6.93	6.74	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libdictcnfont.so	247640	True	6.23	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libdictcnfont.so	140820	True	6.66	5.32	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libhaidiidb.so	1846472	True	6.59	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libhaidiidb.so	895580	True	6.97	6.6	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libhaidiihrc.so	1994464	True	5.67	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libhaidiihrc.so	1406432	True	6.14	4.93	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libhdapplib.so	251856	True	6.26	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libhdapplib.so	136740	True	6.57	4.8	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libhdcklib.so	2164848	True	6.82	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libhdcklib.so	1668744	True	7.18	7.41	HIGH_ENT_RODATA
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libhdhublib.so	312792	True	5.79	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libhdhublib.so	170936	True	6.53	5.4	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libhdlib.so	383328	True	6.96	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libhdlib.so	313288	True	7.08	6.78	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libhdnclib.so	22280	True	5.45	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libhdnclib.so	22104	True	5.92	6.55	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libipdetector.so	9992	True	2.9	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libipdetector.so	13904	True	5.6	5.0	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	assets	libjiagu.so	855500	True	7.82	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	assets	libjiagu_a64.so	1177848	True	7.67	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	assets	libjiagu_x64.so	914088	True	7.63	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	assets	libjiagu_x86.so	814140	True	7.6	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libneonui_shared.so	4193112	True	6.25	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libneonui_shared.so	3411364	True	6.57	6.69	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	libneonuijni_public.so	61936	True	5.73	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	libneonuijni_public.so	47488	True	6.38	5.14	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	librsjni.so	72000	True	5.76	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	arm64-v8a	librsjni_androidx.so	62152	True	6.14	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_learnerdict_17204	armeabi-v7a	librsjni_androidx.so	59280	True	6.51	5.0	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libRSSupport.so	2184400	True	6.77	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libRSSupport.so	1783824	True	7.2	5.36	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libdictcnaudio.so	227160	True	6.44	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libdictcnaudio.so	169492	True	6.76	5.42	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libdictcndb.so	1062552	True	6.53	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libdictcndb.so	513464	True	6.93	6.74	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libdictcnfont.so	247640	True	6.23	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libdictcnfont.so	140820	True	6.66	5.32	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libhaidiidb.so	1846472	True	6.59	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libhaidiidb.so	895580	True	6.97	6.6	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libhaidiihrc.so	1994464	True	5.67	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libhaidiihrc.so	1406432	True	6.14	4.93	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libhdapplib.so	206904	True	5.58	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libhdapplib.so	108124	True	6.17	5.3	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libhdcklib.so	2177136	True	6.8	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libhdcklib.so	1668744	True	7.19	7.41	HIGH_ENT_RODATA
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libhdhublib.so	308808	True	5.79	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libhdhublib.so	168280	True	6.52	5.37	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libhdlib.so	383328	True	6.96	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libhdlib.so	313288	True	7.08	6.78	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libhdnclib.so	22280	True	5.45	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libhdnclib.so	22104	True	5.92	6.55	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libipdetector.so	9992	True	2.9	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libipdetector.so	13904	True	5.6	5.0	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	assets	libjiagu.so	830312	True	7.83	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_necdict_17001	assets	libjiagu_a64.so	1149696	True	7.68	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_necdict_17001	assets	libjiagu_x64.so	834632	True	7.89	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_necdict_17001	assets	libjiagu_x86.so	742452	True	7.9	0.0	NO_SECS,PROTECT_NAME
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libneonui_shared.so	4456056	True	6.24	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libneonui_shared.so	3583416	True	6.59	6.68	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	libneonuijni_public.so	57680	True	5.61	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	libneonuijni_public.so	43328	True	6.35	5.16	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	librsjni.so	72000	True	5.76	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	cn.dictcn.android.digitize.oxford_necdict_17001	arm64-v8a	librsjni_androidx.so	62152	True	6.14	0.0	NO_SECS
+device	cn.dictcn.android.digitize.oxford_necdict_17001	armeabi-v7a	librsjni_androidx.so	59280	True	6.51	5.0	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libRSSupport.so	1783824	True	7.2	5.36	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libdictcnaudio.so	169492	True	6.76	5.42	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libdictcndb.so	513464	True	6.93	6.74	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libdictcnfont.so	140820	True	6.66	5.32	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libhaidiidb.so	895580	True	6.97	6.6	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libhaidiihrc.so	1406432	True	6.14	4.93	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libhdapplib.so	136740	True	6.57	4.79	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libhdcklib.so	1668744	True	7.19	7.41	HIGH_ENT_RODATA
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libhdhublib.so	168280	True	6.52	5.37	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libhdlib.so	313288	True	7.08	6.78	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libhdnclib.so	18008	True	5.76	5.07	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libipdetector.so	13904	True	5.6	5.0	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libmanxi.so	739684	True	6.35	6.93	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libneonui_shared.so	1919156	True	6.84	5.79	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libneonuijni_public.so	35636	True	6.24	4.91	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	librsjni_androidx.so	59280	True	6.51	5.0	
+device	cn.dictcn.android.digitize.sw_gjcydcd_10011	armeabi-v7a	libvmc.so	398252	True	6.89	5.65	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libRSSupport.so	2184400	True	6.77	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libRSSupport.so	1783824	True	7.2	5.36	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libdictcnaudio.so	227160	True	6.44	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libdictcnaudio.so	169492	True	6.76	5.42	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libdictcndb.so	1062552	True	6.53	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libdictcndb.so	513464	True	6.93	6.74	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libdictcnfont.so	247640	True	6.23	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libdictcnfont.so	140820	True	6.66	5.32	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libhaidiidb.so	1846472	True	6.59	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libhaidiidb.so	895580	True	6.97	6.6	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libhaidiihrc.so	1994464	True	5.67	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libhaidiihrc.so	1406432	True	6.14	4.93	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libhdapplib.so	206904	True	5.58	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libhdapplib.so	108124	True	6.17	5.3	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libhdcklib.so	2173040	True	6.81	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libhdcklib.so	1668744	True	7.19	7.41	HIGH_ENT_RODATA
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libhdhublib.so	312792	True	5.79	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libhdhublib.so	170936	True	6.53	5.4	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libhdlib.so	383328	True	6.96	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libhdlib.so	313288	True	7.08	6.78	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libhdnclib.so	22280	True	5.45	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libhdnclib.so	22104	True	5.92	6.55	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libipdetector.so	9992	True	2.9	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libipdetector.so	13904	True	5.6	5.0	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libmxldd.so	955232	True	6.97	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libmxldd.so	992048	True	6.36	6.88	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libneonui_shared.so	4456056	True	6.24	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libneonui_shared.so	3583416	True	6.59	6.68	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libneonuijni_public.so	57680	True	5.61	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libneonuijni_public.so	43328	True	6.35	5.16	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	librsjni.so	72000	True	5.76	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	librsjni_androidx.so	62152	True	6.14	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	librsjni_androidx.so	59280	True	6.51	5.0	
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	arm64-v8a	libvmd.so	389128	True	7.26	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xdhycd_21004	armeabi-v7a	libvmd.so	396928	True	6.87	4.8	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libRSSupport.so	2184400	True	6.77	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libRSSupport.so	1783824	True	7.2	5.36	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libdictcnaudio.so	227160	True	6.44	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libdictcnaudio.so	169492	True	6.76	5.42	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libdictcndb.so	1062552	True	6.53	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libdictcndb.so	513464	True	6.93	6.74	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libdictcnfont.so	247640	True	6.23	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libdictcnfont.so	140820	True	6.66	5.32	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libhaidiidb.so	1846472	True	6.59	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libhaidiidb.so	895580	True	6.97	6.6	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libhaidiihrc.so	1994464	True	5.67	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libhaidiihrc.so	1406432	True	6.14	4.93	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libhdapplib.so	206904	True	5.58	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libhdapplib.so	108124	True	6.17	5.3	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libhdcklib.so	2173040	True	6.81	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libhdcklib.so	1668744	True	7.19	7.41	HIGH_ENT_RODATA
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libhdhublib.so	312792	True	5.79	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libhdhublib.so	170936	True	6.53	5.4	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libhdlib.so	383328	True	6.96	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libhdlib.so	313288	True	7.08	6.78	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libhdnclib.so	22280	True	5.45	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libhdnclib.so	22104	True	5.92	6.55	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libipdetector.so	9992	True	2.9	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libipdetector.so	13904	True	5.6	5.0	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libmxldd.so	955232	True	6.97	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libmxldd.so	992048	True	6.36	6.88	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libneonui_shared.so	4456056	True	6.24	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libneonui_shared.so	3583416	True	6.59	6.68	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libneonuijni_public.so	57680	True	5.61	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libneonuijni_public.so	43328	True	6.35	5.16	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	librsjni.so	72000	True	5.76	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	librsjni_androidx.so	62152	True	6.14	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	librsjni_androidx.so	59280	True	6.51	5.0	
+device	cn.dictcn.android.digitize.swg_xhzd_21003	arm64-v8a	libvmd.so	406936	True	7.28	0.0	NO_SECS
+device	cn.dictcn.android.digitize.swg_xhzd_21003	armeabi-v7a	libvmd.so	431120	True	6.78	4.86	
+device	cn.kuwo.wearplayer	armeabi	libFireEye-rqd.so	309356	True	6.58	5.33	
+device	cn.kuwo.wearplayer	armeabi	libWXVoice.so	136724	True	6.98	7.1	
+device	cn.kuwo.wearplayer	armeabi	libc++_shared.so	657000	True	6.61	4.68	
+device	cn.kuwo.wearplayer	armeabi	libijkffmpeg.so	3154056	True	6.82	6.7	
+device	cn.kuwo.wearplayer	armeabi	libijkplayerV7.so	273408	True	6.77	5.18	
+device	cn.kuwo.wearplayer	armeabi	libijksdlV7.so	222932	True	6.86	5.63	
+device	cn.kuwo.wearplayer	armeabi	libkpk.so	1192044	True	6.32	6.69	
+device	cn.kuwo.wearplayer	armeabi	libkwtool.so	366340	True	6.99	5.4	
+device	cn.kuwo.wearplayer	armeabi	libostar.so	81820	True	6.84	7.32	
+device	cn.kuwo.wearplayer	armeabi	libp2p.so	1869820	True	6.76	5.82	
+device	cn.kuwo.wearplayer	armeabi	libtmachine.so	620320	True	6.66	5.27	
+device	cn.kuwo.wearplayer	armeabi	libtme3a.so	546508	True	7.06	7.13	
+device	cn.kuwo.wearplayer	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.app.android.yingfu.watch	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.app.android.yingfu.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.baicizhan.watch	arm64-v8a	libBugly-ext.so	194840	True	6.25	0.0	NO_SECS
+device	com.baicizhan.watch	armeabi-v7a	libBugly-ext.so	169768	True	6.54	5.26	
+device	com.baicizhan.watch	arm64-v8a	libc++_shared.so	936368	True	6.02	0.0	NO_SECS
+device	com.baicizhan.watch	armeabi-v7a	libc++_shared.so	558988	True	6.61	5.13	
+device	com.baicizhan.watch	arm64-v8a	libmarsxlog.so	649560	True	6.7	0.0	NO_SECS
+device	com.baicizhan.watch	armeabi-v7a	libmarsxlog.so	333844	True	7.07	6.6	
+device	com.baicizhan.watch	arm64-v8a	libwcdb.so	1886968	True	6.4	0.0	NO_SECS
+device	com.baicizhan.watch	armeabi-v7a	libwcdb.so	993716	True	7.13	6.73	
+device	com.baidu.xtc.pan	armeabi-v7a	libBDPrecreate_V1_1.so	22252	True	5.68	5.07	
+device	com.baidu.xtc.pan	armeabi-v7a	libbaiduprotect_sec_jni_facect.so	83532	True	6.57	5.3	PROTECT_NAME
+device	com.baidu.xtc.pan	armeabi-v7a	libbase64encoder_v1_4.so	95884	True	6.17	5.2	
+device	com.baidu.xtc.pan	armeabi-v7a	libfire.so	54620	True	6.26	7.85	
+device	com.baidu.xtc.pan	armeabi-v7a	libmedia_player.so	1392496	True	6.83	5.79	
+device	com.baidu.xtc.pan	armeabi-v7a	libmeta_probe.so	1014092	True	6.86	5.81	
+device	com.baidu.xtc.pan	armeabi-v7a	libmmkv.so	396028	True	6.67	4.98	
+device	com.baidu.xtc.pan	armeabi-v7a	libpassport_core.so	108256	True	6.6	5.17	
+device	com.baidu.xtc.pan	armeabi-v7a	libvastcore.so	12763120	True	7.1	7.05	
+device	com.baidu.xtc.pan	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.changba.watch	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	com.changba.watch	armeabi-v7a	libaudio_sdk.so	7244752	True	7.12	5.76	
+device	com.changba.watch	armeabi-v7a	libcbffmpeg.so	7123736	True	6.53	6.4	
+device	com.changba.watch	assets	libjiagu.so	863728	True	7.76	0.0	NO_SECS,PROTECT_NAME
+device	com.changba.watch	assets	libjiagu_x86.so	761260	True	7.86	0.0	NO_SECS,PROTECT_NAME
+device	com.changba.watch	armeabi-v7a	libsuc.so	61020	True	6.94	7.63	
+device	com.changba.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.fancyar.watchstars	armeabi-v7a	libil2cpp.so	20539204	True	6.02	4.82	
+device	com.fancyar.watchstars	armeabi-v7a	libmain.so	8588	True	5.76	4.99	
+device	com.fancyar.watchstars	armeabi-v7a	libunity.so	12815688	True	7.19	6.29	
+device	com.fancyar.watchstars	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.gan.genius	arm64-v8a	libRSSupport.so	1236904	True	6.42	0.0	NO_SECS
+device	com.gan.genius	armeabi-v7a	libRSSupport.so	866420	True	7.05	5.22	
+device	com.gan.genius	x86	libRSSupport.so	1284312	True	6.54	5.72	
+device	com.gan.genius	x86_64	libRSSupport.so	1301136	True	6.19	0.0	NO_SECS
+device	com.gan.genius	arm64-v8a	libarcore_sdk_c.so	47872	True	5.12	0.0	NO_SECS
+device	com.gan.genius	armeabi-v7a	libarcore_sdk_c.so	34740	True	5.79	4.9	
+device	com.gan.genius	x86	libarcore_sdk_c.so	55120	True	5.68	4.92	
+device	com.gan.genius	x86_64	libarcore_sdk_c.so	47872	True	5.09	0.0	NO_SECS
+device	com.gan.genius	arm64-v8a	libarcore_sdk_jni.so	64136	True	5.85	0.0	NO_SECS
+device	com.gan.genius	armeabi-v7a	libarcore_sdk_jni.so	42912	True	6.14	4.99	
+device	com.gan.genius	x86	libarcore_sdk_jni.so	67336	True	5.92	4.99	
+device	com.gan.genius	x86_64	libarcore_sdk_jni.so	68232	True	5.85	0.0	NO_SECS
+device	com.gan.genius	arm64-v8a	libarsceneview_jni.so	69392	True	5.73	0.0	NO_SECS
+device	com.gan.genius	armeabi-v7a	libarsceneview_jni.so	31248	True	5.8	5.09	
+device	com.gan.genius	x86	libarsceneview_jni.so	67976	True	5.99	5.4	
+device	com.gan.genius	x86_64	libarsceneview_jni.so	69392	True	5.68	0.0	NO_SECS
+device	com.gan.genius	arm64-v8a	libfilament-jni.so	801240	True	6.46	0.0	NO_SECS
+device	com.gan.genius	armeabi-v7a	libfilament-jni.so	558960	True	7.1	6.41	
+device	com.gan.genius	x86	libfilament-jni.so	903020	True	6.61	6.52	
+device	com.gan.genius	x86_64	libfilament-jni.so	883352	True	6.38	0.0	NO_SECS
+device	com.gan.genius	arm64-v8a	libmmkv.so	552264	True	6.21	0.0	NO_SECS
+device	com.gan.genius	armeabi	libmmkv.so	338116	True	6.5	3.92	
+device	com.gan.genius	armeabi-v7a	libmmkv.so	325828	True	6.59	3.92	
+device	com.gan.genius	x86	libmmkv.so	592080	True	6.28	6.39	
+device	com.gan.genius	x86_64	libmmkv.so	585272	True	6.17	0.0	NO_SECS
+device	com.gan.genius	arm64-v8a	librsjni.so	72000	True	5.76	0.0	NO_SECS
+device	com.gan.genius	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	com.gan.genius	x86	librsjni.so	57956	True	6.27	5.06	
+device	com.gan.genius	x86_64	librsjni.so	67912	True	5.94	0.0	NO_SECS
+device	com.gan.genius	arm64-v8a	librsjni_androidx.so	70192	True	5.64	0.0	NO_SECS
+device	com.gan.genius	armeabi-v7a	librsjni_androidx.so	54256	True	6.14	4.97	
+device	com.gan.genius	x86	librsjni_androidx.so	65288	True	5.74	5.09	
+device	com.gan.genius	x86_64	librsjni_androidx.so	74256	True	5.67	0.0	NO_SECS
+device	com.gan.genius	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.gan.genius	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.gan.genius	arm64-v8a	libxgVipSecurity.so	51120	True	6.04	0.0	NO_SECS
+device	com.gan.genius	armeabi	libxgVipSecurity.so	38480	True	6.24	5.32	
+device	com.gan.genius	armeabi-v7a	libxgVipSecurity.so	38492	True	6.2	5.32	
+device	com.gan.genius	mips	libxgVipSecurity.so	74116	True	4.57	5.13	
+device	com.gan.genius	mips64	libxgVipSecurity.so	58712	True	5.48	0.0	NO_SECS
+device	com.gan.genius	x86	libxgVipSecurity.so	50732	True	5.96	5.31	
+device	com.gan.genius	x86_64	libxgVipSecurity.so	51448	True	5.86	0.0	NO_SECS
+device	com.grieferpig.papernome	arm64-v8a	libmmkv.so	371904	True	6.33	0.0	NO_SECS
+device	com.grieferpig.papernome	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.grieferpig.papernome	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.grieferpig.papernome	x86	libmmkv.so	399520	True	6.26	5.88	
+device	com.grieferpig.papernome	x86_64	libmmkv.so	413152	True	6.09	0.0	NO_SECS
+device	com.hhdd.kada.watch	armeabi-v7a	libBaiduSpeechSDK.so	732120	True	7.19	6.75	
+device	com.hhdd.kada.watch	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	com.hhdd.kada.watch	armeabi-v7a	libCryptoKada.so	2148092	True	6.69	5.47	
+device	com.hhdd.kada.watch	armeabi-v7a	libKaDaNative.so	108124	True	6.18	5.32	
+device	com.hhdd.kada.watch	armeabi-v7a	libmp3lame.so	136452	True	6.82	5.53	
+device	com.hhdd.kada.watch	armeabi-v7a	libsls_producer.so	116320	True	6.74	4.96	
+device	com.hhdd.kada.watch	armeabi-v7a	libumeng-spy.so	265592	True	6.31	6.74	
+device	com.hhdd.kada.watch	armeabi-v7a	libvad.dnn.so	40076	False	7.48	0.0	MODEL_DATA
+device	com.hhdd.kada.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.hprt.geniuswatch	armeabi-v7a	libLZO.so	17824	True	5.38	3.12	
+device	com.hprt.geniuswatch	armeabi-v7a	libMD5CheckPrinter.so	17532	True	5.16	7.9	
+device	com.hprt.geniuswatch	armeabi-v7a	libPooolimg.so	7668256	True	7.07	6.12	
+device	com.hprt.geniuswatch	armeabi-v7a	libhprt_printer_helper_cmd.so	70804	True	6.39	3.32	
+device	com.hprt.geniuswatch	armeabi-v7a	libhprt_printer_model.so	21712	True	5.59	4.99	
+device	com.hprt.geniuswatch	armeabi-v7a	libmmkv.so	281168	True	6.69	6.27	
+device	com.hprt.geniuswatch	armeabi-v7a	libumeng-spy.so	358328	True	7.12	5.46	
+device	com.hprt.heyphoto.watch	arm64-v8a	libHprtSecurity.so	51424	True	5.75	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libHprtSecurity.so	38600	True	6.03	5.4	
+device	com.hprt.heyphoto.watch	arm64-v8a	libLZO.so	14000	True	4.96	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libLZO.so	17824	True	5.36	3.12	
+device	com.hprt.heyphoto.watch	arm64-v8a	libMapConvert.so	198712	True	5.6	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libMapConvert.so	108124	True	6.3	5.3	
+device	com.hprt.heyphoto.watch	arm64-v8a	libSignatureValidation.so	211096	True	5.57	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libSignatureValidation.so	108172	True	6.26	5.4	
+device	com.hprt.heyphoto.watch	arm64-v8a	libThrowException.so	5976	True	2.56	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libThrowException.so	13908	True	5.33	5.02	
+device	com.hprt.heyphoto.watch	arm64-v8a	libbase64.so	211072	True	5.55	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libbase64.so	108176	True	6.21	5.29	
+device	com.hprt.heyphoto.watch	arm64-v8a	libc++_shared.so	936368	True	6.02	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libc++_shared.so	558988	True	6.61	5.13	
+device	com.hprt.heyphoto.watch	arm64-v8a	libcms2.so	381440	True	6.18	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libcms2.so	257016	True	6.67	5.63	
+device	com.hprt.heyphoto.watch	arm64-v8a	libcrashsdk.so	647928	True	6.27	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+device	com.hprt.heyphoto.watch	arm64-v8a	libjbig_compress.so	5912	True	3.3	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libjbig_compress.so	13996	True	5.47	5.01	
+device	com.hprt.heyphoto.watch	arm64-v8a	libjbiglib.so	46192	True	5.6	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libjbiglib.so	45936	True	5.58	5.09	
+device	com.hprt.heyphoto.watch	arm64-v8a	libmd5.so	805120	True	6.02	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libmd5.so	485156	True	6.6	5.15	
+device	com.hprt.heyphoto.watch	arm64-v8a	libmmkv.so	487216	True	6.13	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libmmkv.so	281168	True	6.69	6.27	
+device	com.hprt.heyphoto.watch	arm64-v8a	libucrash-core.so	97280	True	6.26	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libucrash-core.so	67588	True	6.7	5.64	
+device	com.hprt.heyphoto.watch	arm64-v8a	libucrash.so	51648	True	5.66	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libucrash.so	34700	True	6.53	5.15	
+device	com.hprt.heyphoto.watch	arm64-v8a	libumeng-spy.so	398472	True	6.04	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libumeng-spy.so	200152	True	6.66	5.61	
+device	com.hprt.heyphoto.watch	arm64-v8a	libumonitor.so	247352	True	5.92	0.0	NO_SECS
+device	com.hprt.heyphoto.watch	armeabi-v7a	libumonitor.so	122584	True	6.73	5.46	
+device	com.igc.main	arm64-v8a	libBugly_Native.so	195200	True	6.29	0.0	NO_SECS
+device	com.igc.main	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	com.igc.main	arm64-v8a	libdata-reporter.so	952968	True	6.03	0.0	NO_SECS
+device	com.igc.main	armeabi-v7a	libdata-reporter.so	595964	True	6.63	5.2	
+device	com.igc.main	arm64-v8a	libdu.so	814936	True	6.01	0.0	NO_SECS
+device	com.igc.main	armeabi-v7a	libdu.so	571892	True	6.56	6.82	
+device	com.igc.main	arm64-v8a	libmmkv.so	483120	True	6.15	0.0	NO_SECS
+device	com.igc.main	armeabi-v7a	libmmkv.so	281168	True	6.68	6.27	
+device	com.igc.main	arm64-v8a	librealm-jni.so	2812064	True	6.33	0.0	NO_SECS
+device	com.igc.main	armeabi-v7a	librealm-jni.so	1725968	True	7.11	6.01	
+device	com.igc.main	arm64-v8a	libumeng-spy.so	463848	True	5.96	0.0	NO_SECS
+device	com.igc.main	armeabi-v7a	libumeng-spy.so	265592	True	6.31	6.74	
+device	com.ihuman.ff.watch	armeabi-v7a	libBugly.so	165628	True	6.55	5.25	
+device	com.ihuman.ff.watch	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	com.ihuman.ff.watch	armeabi-v7a	libmmkv.so	381796	True	6.67	4.95	
+device	com.ihuman.ff.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libMediaSDK.so	315192	True	6.96	7.52	HIGH_ENT_RODATA
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libaiengine.so	510100	True	6.28	6.49	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libconscrypt_jni.so	1275900	True	6.85	6.2	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libgnustl_shared.so	652844	True	6.63	5.13	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	liblamemp3.so	169640	True	6.69	5.59	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	liblogan.so	46560	True	6.55	6.18	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libpl_droidsonroids_gif.so	34276	True	6.57	4.67	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libskegn.so	616364	True	6.45	7.19	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libssound.so	4045636	True	6.26	6.84	
+device	com.ishowedu.peiyin.genius	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.jxw.kdxxj.watch.xwktos	arm64-v8a	libc++_shared.so	1014768	True	6.04	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	libc++_shared.so	560736	True	6.59	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	libdexvmp.so	323616	True	7.0	6.34	PROTECT_NAME
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	libeasylisten.so	5434976	True	6.43	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	arm64-v8a	liblog.so	9448	True	1.11	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	liblog.so	1904	True	4.21	0.0	
+device	com.jxw.kdxxj.watch.xwktos	arm64-v8a	libopus.so	415496	True	6.91	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	libopus.so	341628	True	7.13	7.1	
+device	com.jxw.kdxxj.watch.xwktos	arm64-v8a	libopusenc.so	5672	True	2.02	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	libopusenc.so	5524	True	2.19	0.0	
+device	com.jxw.kdxxj.watch.xwktos	arm64-v8a	libsoe.so	6535840	True	6.45	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	libsoe.so	4716372	True	6.62	5.78	
+device	com.jxw.kdxxj.watch.xwktos	arm64-v8a	libspeech-eval-sdk.so	53552	True	5.94	0.0	NO_SECS
+device	com.jxw.kdxxj.watch.xwktos	armeabi-v7a	libspeech-eval-sdk.so	23584	True	5.84	4.82	
+device	com.kagami.idioms	armeabi-v7a	libssound.so	4045636	True	6.26	6.84	
+device	com.ks.kaishustory.watch	armeabi-v7a	libBugly_Native.so	182308	True	6.51	5.16	
+device	com.ks.kaishustory.watch	armeabi-v7a	libByteVC1_dec.so	403040	True	7.1	4.32	
+device	com.ks.kaishustory.watch	armeabi-v7a	libavmdl.so	1177720	True	6.83	5.43	
+device	com.ks.kaishustory.watch	armeabi-v7a	libavmdlbase.so	112220	True	6.21	5.29	
+device	com.ks.kaishustory.watch	armeabi-v7a	libcachemodule.so	334068	True	6.82	5.58	
+device	com.ks.kaishustory.watch	armeabi-v7a	libcommon_security.so	17700	True	5.78	5.19	
+device	com.ks.kaishustory.watch	armeabi-v7a	libmmkv.so	264724	True	6.66	6.28	
+device	com.ks.kaishustory.watch	armeabi-v7a	libmsc.so	2215900	True	6.83	7.72	HIGH_ENT_RODATA
+device	com.ks.kaishustory.watch	armeabi-v7a	libparams.so	13572	True	5.12	0.0	
+device	com.ks.kaishustory.watch	armeabi-v7a	libpl_droidsonroids_gif.so	30156	True	6.54	4.89	
+device	com.ks.kaishustory.watch	armeabi-v7a	libpreload.so	850656	True	6.92	5.39	
+device	com.ks.kaishustory.watch	armeabi-v7a	libsecurityHelper.so	13744	True	5.7	0.0	
+device	com.ks.kaishustory.watch	armeabi-v7a	libttboringssl.so	227048	True	6.63	5.39	
+device	com.ks.kaishustory.watch	armeabi-v7a	libttcrypto.so	796984	True	6.78	6.47	
+device	com.ks.kaishustory.watch	armeabi-v7a	libttffmpeg.so	2865684	True	7.08	6.46	
+device	com.ks.kaishustory.watch	armeabi-v7a	libttlicense2.so	239312	True	6.64	5.28	
+device	com.ks.kaishustory.watch	armeabi-v7a	libttmplayer.so	1576544	True	6.96	5.39	
+device	com.ks.kaishustory.watch	armeabi-v7a	libttmverify.so	9652	True	5.87	4.57	
+device	com.ks.kaishustory.watch	armeabi-v7a	libttmverifylite.so	17956	True	5.26	4.67	
+device	com.ks.kaishustory.watch	armeabi-v7a	libvcn.so	288452	True	6.69	5.36	
+device	com.ks.kaishustory.watch	armeabi-v7a	libvcnverify.so	5524	True	2.29	0.0	
+device	com.ks.kaishustory.watch	armeabi-v7a	libvcnverifylite.so	13920	True	4.75	5.08	
+device	com.ks.kaishustory.watch	armeabi-v7a	libvideodec.so	38564	True	6.5	6.64	
+device	com.ks.kaishustory.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.kugou.android.watch.lite	armeabi	libFireEye-rqd.so	329900	True	6.58	5.25	
+device	com.kugou.android.watch.lite	armeabi	libc++_shared.so	657000	True	6.61	4.68	
+device	com.kugou.android.watch.lite	armeabi	libcrypto.so	986172	True	6.17	6.29	
+device	com.kugou.android.watch.lite	armeabi	libcrypto_kg.so	904732	True	6.75	6.56	
+device	com.kugou.android.watch.lite	armeabi	libcurl_kg.so	261572	True	6.84	5.74	
+device	com.kugou.android.watch.lite	armeabi	libeffect1.so	132952	True	6.82	6.15	
+device	com.kugou.android.watch.lite	x86	libeffect1.so	214808	True	6.37	6.19	
+device	com.kugou.android.watch.lite	armeabi	libffmpeg.so	1266768	True	6.85	6.58	
+device	com.kugou.android.watch.lite	armeabi	libfft_pitch_native.so	163388	True	6.66	5.26	
+device	com.kugou.android.watch.lite	x86	libfft_pitch_native.so	247272	True	6.35	5.81	
+device	com.kugou.android.watch.lite	armeabi	libfp.so	177924	True	6.69	5.18	
+device	com.kugou.android.watch.lite	armeabi	libfph.so	346012	True	6.96	4.88	
+device	com.kugou.android.watch.lite	armeabi	libj.so	1056148	True	6.46	6.21	
+device	com.kugou.android.watch.lite	armeabi	libjengine.so	1489024	True	6.25	5.61	
+device	com.kugou.android.watch.lite	armeabi	libkgkey.so	22084	True	6.08	4.72	
+device	com.kugou.android.watch.lite	armeabi	libkugouplayer.so	605864	True	6.96	6.45	
+device	com.kugou.android.watch.lite	armeabi	libkugouplayer_covercqt.so	149216	True	6.62	5.5	
+device	com.kugou.android.watch.lite	armeabi	libmarsxlog.so	337952	True	7.03	6.61	
+device	com.kugou.android.watch.lite	armeabi	libmmkv.so	338116	True	6.51	3.93	
+device	com.kugou.android.watch.lite	x86	libmmkv.so	592080	True	6.28	6.4	
+device	com.kugou.android.watch.lite	armeabi	liboaid.so	112280	True	6.32	5.33	
+device	com.kugou.android.watch.lite	armeabi	libshadowhook.so	53068	True	6.61	4.64	
+device	com.kugou.android.watch.lite	armeabi	libssl_kg.so	279232	True	6.53	5.49	
+device	com.kugou.android.watch.lite	armeabi	libtmachine.so	620320	True	6.66	5.27	
+device	com.kugou.android.watch.lite	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.kugou.xtcwatchkgringtone	armeabi	libcrypto.so	986172	True	6.17	6.29	
+device	com.kugou.xtcwatchkgringtone	armeabi	libj.so	1097168	True	6.46	6.22	
+device	com.kugou.xtcwatchkgringtone	armeabi	liblibpag.so	5447512	True	7.12	6.17	
+device	com.kugou.xtcwatchkgringtone	armeabi	liboaid.so	112280	True	6.32	5.33	
+device	com.leoman.poem	armeabi	libX86Bridge.so	17404	True	0.97	0.0	
+device	com.leoman.poem	armeabi-v7a	libX86Bridge.so	17404	True	0.97	0.0	
+device	com.leoman.poem	armeabi	libimagepipeline.so	308908	True	6.54	3.43	
+device	com.leoman.poem	armeabi-v7a	libimagepipeline.so	255672	True	7.01	5.92	
+device	com.leoman.poem	assets	libjiagu.so	713276	True	7.88	0.0	NO_SECS,PROTECT_NAME
+device	com.magic.ball.sport.watch	arm64-v8a	libBugly_Native.so	195200	True	6.29	0.0	NO_SECS
+device	com.magic.ball.sport.watch	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	com.magic.ball.sport.watch	arm64-v8a	libffavc.so	993640	True	6.26	0.0	NO_SECS
+device	com.magic.ball.sport.watch	armeabi-v7a	libffavc.so	939844	True	6.27	6.01	
+device	com.magic.ball.sport.watch	arm64-v8a	libmmkv.so	458448	True	6.08	0.0	NO_SECS
+device	com.magic.ball.sport.watch	armeabi-v7a	libmmkv.so	264736	True	6.66	6.27	
+device	com.magic.ball.sport.watch	arm64-v8a	libpag.so	2530000	True	6.48	0.0	NO_SECS
+device	com.magic.ball.sport.watch	armeabi-v7a	libpag.so	1661128	True	6.98	6.71	
+device	com.magic.ball.sport.watch	arm64-v8a	libumeng-spy.so	464184	True	6.01	0.0	NO_SECS
+device	com.magic.ball.sport.watch	armeabi-v7a	libumeng-spy.so	265740	True	6.28	6.74	
+device	com.magic.ball.sport.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.melody.audio_player_sd	arm64-v8a	libapp.so	9962392	True	7.04	0.0	NO_SECS
+device	com.melody.audio_player_sd	armeabi-v7a	libapp.so	11190864	True	6.66	6.83	
+device	com.melody.audio_player_sd	arm64-v8a	libflutter.so	9935840	True	6.37	0.0	NO_SECS
+device	com.melody.audio_player_sd	armeabi-v7a	libflutter.so	6909076	True	7.1	6.18	
+device	com.melody.audio_player_sd	arm64-v8a	libsqlite3.so	1396920	True	6.62	0.0	NO_SECS
+device	com.melody.audio_player_sd	armeabi-v7a	libsqlite3.so	1396788	True	6.06	6.35	
+device	com.melody.audio_player_sd	x86	libsqlite3.so	1539400	True	6.5	6.59	
+device	com.moji.wear	arm64-v8a	libcrashsdk.so	647928	True	6.27	0.0	NO_SECS
+device	com.moji.wear	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+device	com.moji.wear	arm64-v8a	libencrypt.so	21968	True	5.99	0.0	NO_SECS
+device	com.moji.wear	armeabi-v7a	libencrypt.so	21716	True	6.3	4.84	
+device	com.moji.wear	arm64-v8a	libumeng-spy.so	531048	True	6.61	0.0	NO_SECS
+device	com.moji.wear	armeabi-v7a	libumeng-spy.so	346040	True	7.09	5.5	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libAMapSDK_MAP_v7_2_1.so	2280233	True	7.76	0.0	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libAMapSDK_NAVI_v9_8_2.so	20095508	True	7.01	6.25	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libEncryptLib.so	9364	True	5.9	4.82	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libZBarDecoder.so	95500	True	6.95	6.3	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libaes-jni.so	59924	True	5.49	3.92	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libemvInterface.so	116596	True	6.84	5.51	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libjcore110.so	79240	True	6.55	5.15	
+device	com.mygolbs.mybuswatch	assets	libjiagu.so	845100	True	7.81	0.0	NO_SECS,PROTECT_NAME
+device	com.mygolbs.mybuswatch	assets	libjiagu_x86.so	751124	True	7.89	0.0	NO_SECS,PROTECT_NAME
+device	com.mygolbs.mybuswatch	armeabi-v7a	liblbs.so	15456	True	6.0	5.0	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libmsc.so	2215900	True	6.83	7.72	HIGH_ENT_RODATA
+device	com.mygolbs.mybuswatch	armeabi-v7a	libneonui_shared.so	3890716	True	6.73	6.4	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libneonuijni_public.so	39748	True	6.3	4.93	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libpl_droidsonroids_gif.so	46812	True	6.12	5.13	
+device	com.mygolbs.mybuswatch	armeabi-v7a	libumeng-spy.so	346040	True	7.09	5.5	
+device	com.qingqikeji.blackhorse.xtc	armeabi	libBaiduMapSDK_base_v7_4_2.so	386804	True	7.31	7.77	HIGH_ENT_RODATA
+device	com.qingqikeji.blackhorse.xtc	armeabi	libBaiduMapSDK_map_v7_4_2.so	3704196	True	7.13	6.28	
+device	com.qingqikeji.blackhorse.xtc	armeabi	libgnustl_shared.so	735072	True	6.7	5.53	
+device	com.qingqikeji.blackhorse.xtc	armeabi	liblocSDK8a.so	38808	True	6.31	7.53	
+device	com.qingqikeji.blackhorse.xtc	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.qingqikeji.blackhorse.xtc	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.qiwu.watch	arm64-v8a	libRSSupport.so	2184400	True	6.77	0.0	NO_SECS
+device	com.qiwu.watch	armeabi-v7a	libRSSupport.so	1783824	True	7.2	5.36	
+device	com.qiwu.watch	arm64-v8a	libcrashsdk.so	647928	True	6.27	0.0	NO_SECS
+device	com.qiwu.watch	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+device	com.qiwu.watch	arm64-v8a	libmsc.so	1326136	True	7.01	0.0	NO_SECS
+device	com.qiwu.watch	armeabi-v7a	libmsc.so	1220888	True	6.99	7.85	HIGH_ENT_RODATA
+device	com.qiwu.watch	arm64-v8a	librsjni.so	72000	True	5.76	0.0	NO_SECS
+device	com.qiwu.watch	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	com.qiwu.watch	arm64-v8a	librsjni_androidx.so	62152	True	6.14	0.0	NO_SECS
+device	com.qiwu.watch	armeabi-v7a	librsjni_androidx.so	59280	True	6.51	5.0	
+device	com.qiwu.watch	arm64-v8a	librtmp-jni.so	92072	True	5.95	0.0	NO_SECS
+device	com.qiwu.watch	armeabi-v7a	librtmp-jni.so	67168	True	6.52	5.21	
+device	com.qiwu.watch	arm64-v8a	libumeng-spy.so	464184	True	6.01	0.0	NO_SECS
+device	com.qiwu.watch	armeabi-v7a	libumeng-spy.so	265740	True	6.28	6.74	
+device	com.quark.clouddrive.watch	armeabi-v7a	libclouddrive_upload.so	2576760	True	7.05	6.12	
+device	com.quark.clouddrive.watch	armeabi-v7a	libcrashsdk.so	499956	True	6.35	5.23	
+device	com.quark.clouddrive.watch	armeabi-v7a	libffmpeg.so	3539320	True	6.84	6.87	
+device	com.quark.clouddrive.watch	armeabi-v7a	libglide-webp.so	284376	True	6.65	6.01	
+device	com.quark.clouddrive.watch	armeabi-v7a	libinitHelper.so	13780	True	5.6	4.48	
+device	com.quark.clouddrive.watch	armeabi-v7a	libmarsulog.so	210596	True	6.89	5.34	
+device	com.quark.clouddrive.watch	armeabi-v7a	libsgmain.so	110987	False	7.92	0.0	ZIP_AS_SO,PROTECT_NAME
+device	com.quark.clouddrive.watch	armeabi-v7a	libsgmainso-6.7.250903.so	2499616	True	7.44	0.0	NO_SECS,PROTECT_NAME
+device	com.quark.clouddrive.watch	armeabi-v7a	libsgmainso.version.so	10	False	2.92	0.0	NON_ELF,PROTECT_NAME
+device	com.quark.clouddrive.watch	armeabi-v7a	libtnet-3.1.14.so	205040	True	7.08	6.26	
+device	com.quark.clouddrive.watch	armeabi-v7a	libu3player.so	3436244	True	7.17	6.25	
+device	com.quark.clouddrive.watch	armeabi-v7a	libunet.so	4992232	True	7.18	6.67	
+device	com.quark.clouddrive.watch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.qukan.witisports	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.qukan.witisports	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.qyzqtmz.audiobook	arm64-v8a	libBugly_Native.so	195200	True	6.29	0.0	NO_SECS
+device	com.qyzqtmz.audiobook	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	com.qyzqtmz.audiobook	arm64-v8a	libandroidx.graphics.path.so	10096	True	4.69	0.0	NO_SECS
+device	com.qyzqtmz.audiobook	armeabi-v7a	libandroidx.graphics.path.so	7252	True	5.77	4.71	
+device	com.qyzqtmz.audiobook	arm64-v8a	libumeng-spy.so	398472	True	6.04	0.0	NO_SECS
+device	com.qyzqtmz.audiobook	armeabi-v7a	libumeng-spy.so	200152	True	6.66	5.61	
+device	com.qyzqtmz.audiobook	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.qyzqtmz.audiobook	arm64-v8a	libzxprotect.so	522312	True	6.1	0.0	NO_SECS,PROTECT_NAME
+device	com.qyzqtmz.audiobook	armeabi-v7a	libzxprotect.so	359564	True	6.79	5.7	PROTECT_NAME
+device	com.saker.app.huhuwear	arm64-v8a	libconscrypt_jni.so	2128224	True	6.3	0.0	NO_SECS
+device	com.saker.app.huhuwear	armeabi-v7a	libconscrypt_jni.so	1275900	True	6.85	6.2	
+device	com.saker.app.huhuwear	x86	libconscrypt_jni.so	2238420	True	6.56	6.35	
+device	com.saker.app.huhuwear	x86_64	libconscrypt_jni.so	2509672	True	6.26	0.0	NO_SECS
+device	com.sinyee.babybus.story.xtcwatch	arm64-v8a	libaiolos-native-lib.so	5936	True	3.42	0.0	NO_SECS
+device	com.sinyee.babybus.story.xtcwatch	armeabi-v7a	libaiolos-native-lib.so	14044	True	5.59	5.01	
+device	com.sinyee.babybus.story.xtcwatch	arm64-v8a	libcrashsdk.so	647928	True	6.27	0.0	NO_SECS
+device	com.sinyee.babybus.story.xtcwatch	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+device	com.sinyee.babybus.story.xtcwatch	arm64-v8a	libmmkv.so	552264	True	6.21	0.0	NO_SECS
+device	com.sinyee.babybus.story.xtcwatch	armeabi-v7a	libmmkv.so	325828	True	6.59	3.92	
+device	com.sinyee.babybus.story.xtcwatch	arm64-v8a	libsqlcipher.so	3025232	True	6.29	0.0	NO_SECS
+device	com.sinyee.babybus.story.xtcwatch	armeabi-v7a	libsqlcipher.so	1963316	True	6.59	6.23	
+device	com.sinyee.babybus.story.xtcwatch	arm64-v8a	libumeng-spy.so	464184	True	6.01	0.0	NO_SECS
+device	com.sinyee.babybus.story.xtcwatch	armeabi-v7a	libumeng-spy.so	265740	True	6.28	6.74	
+device	com.sinyee.babybus.story.xtcwatch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.sisensing.wear	arm64-v8a	libdata-handle-lib.so	157960	True	6.32	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libdata-handle-lib.so	128968	True	6.84	5.34	
+device	com.sisensing.wear	x86	libdata-handle-lib.so	165732	True	6.42	5.81	
+device	com.sisensing.wear	x86_64	libdata-handle-lib.so	170512	True	6.23	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libmmkv.so	483120	True	6.15	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libmmkv.so	281168	True	6.68	6.27	
+device	com.sisensing.wear	x86	libmmkv.so	518752	True	6.51	6.91	
+device	com.sisensing.wear	x86_64	libmmkv.so	524312	True	6.18	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-jni-v111.so	206904	True	5.57	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-jni-v111.so	104036	True	6.31	5.28	
+device	com.sisensing.wear	x86	libnative-algorithm-jni-v111.so	202384	True	6.26	5.73	
+device	com.sisensing.wear	x86_64	libnative-algorithm-jni-v111.so	227656	True	5.71	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-jni-v112.so	38944	True	5.78	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-jni-v112.so	108132	True	6.23	5.28	
+device	com.sisensing.wear	x86	libnative-algorithm-jni-v112.so	202380	True	6.3	5.74	
+device	com.sisensing.wear	x86_64	libnative-algorithm-jni-v112.so	231744	True	5.68	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-jni-v112F.so	38944	True	5.57	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-jni-v112F.so	22104	True	5.7	5.06	
+device	com.sisensing.wear	x86	libnative-algorithm-jni-v112F.so	34436	True	5.8	5.06	
+device	com.sisensing.wear	x86_64	libnative-algorithm-jni-v112F.so	35112	True	5.62	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-jni-v113B.so	206904	True	5.62	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-jni-v113B.so	108132	True	6.23	5.28	
+device	com.sisensing.wear	x86	libnative-algorithm-jni-v113B.so	202380	True	6.31	5.74	
+device	com.sisensing.wear	x86_64	libnative-algorithm-jni-v113B.so	231744	True	5.68	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-jni-v115G.so	38944	True	5.68	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-jni-v115G.so	22104	True	5.88	5.06	
+device	com.sisensing.wear	x86	libnative-algorithm-jni-v115G.so	34436	True	5.92	5.06	
+device	com.sisensing.wear	x86_64	libnative-algorithm-jni-v115G.so	35112	True	5.74	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-v1_1_1.so	63312	True	6.01	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-v1_1_1.so	63064	True	6.72	5.22	
+device	com.sisensing.wear	x86	libnative-algorithm-v1_1_1.so	79336	True	6.03	5.59	
+device	com.sisensing.wear	x86_64	libnative-algorithm-v1_1_1.so	75872	True	5.84	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-v1_1_2.so	305208	True	5.82	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-v1_1_2.so	63064	True	6.76	5.23	
+device	com.sisensing.wear	x86	libnative-algorithm-v1_1_2.so	79336	True	6.07	5.6	
+device	com.sisensing.wear	x86_64	libnative-algorithm-v1_1_2.so	75872	True	5.88	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-v1_1_2F.so	63312	True	6.01	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-v1_1_2F.so	63064	True	6.72	5.23	
+device	com.sisensing.wear	x86	libnative-algorithm-v1_1_2F.so	79336	True	5.98	5.61	
+device	com.sisensing.wear	x86_64	libnative-algorithm-v1_1_2F.so	75872	True	5.84	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-v1_1_3_B.so	169808	True	6.63	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-v1_1_3_B.so	136792	True	6.83	5.13	
+device	com.sisensing.wear	x86	libnative-algorithm-v1_1_3_B.so	296424	True	5.72	5.54	
+device	com.sisensing.wear	x86_64	libnative-algorithm-v1_1_3_B.so	215136	True	5.99	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-algorithm-v1_1_5G.so	194384	True	6.51	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-algorithm-v1_1_5G.so	202328	True	6.74	5.04	
+device	com.sisensing.wear	x86	libnative-algorithm-v1_1_5G.so	353768	True	5.56	5.62	
+device	com.sisensing.wear	x86_64	libnative-algorithm-v1_1_5G.so	280672	True	5.7	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-encrypy-decrypt-v110.so	9992	True	3.0	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-encrypy-decrypt-v110.so	13904	True	5.71	5.14	
+device	com.sisensing.wear	x86	libnative-encrypy-decrypt-v110.so	5564	True	5.02	4.18	
+device	com.sisensing.wear	x86_64	libnative-encrypy-decrypt-v110.so	10264	True	3.37	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-sensitivity-v110.so	317520	True	5.95	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-sensitivity-v110.so	194200	True	6.62	5.57	
+device	com.sisensing.wear	x86	libnative-sensitivity-v110.so	329372	True	6.43	5.9	
+device	com.sisensing.wear	x86_64	libnative-sensitivity-v110.so	350552	True	6.06	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libnative-struct2json.so	47040	True	5.4	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libnative-struct2json.so	38548	True	6.1	5.03	
+device	com.sisensing.wear	x86	libnative-struct2json.so	46636	True	5.96	3.77	
+device	com.sisensing.wear	x86_64	libnative-struct2json.so	47304	True	5.73	0.0	NO_SECS
+device	com.sisensing.wear	arm64-v8a	libscannative.so	501992	True	6.35	0.0	NO_SECS
+device	com.sisensing.wear	armeabi-v7a	libscannative.so	313064	True	6.95	6.53	
+device	com.sohu.sohuvideo.watch	arm64-v8a	libCtaApiLib.so	498176	True	6.2	0.0	NO_SECS
+device	com.sohu.sohuvideo.watch	armeabi	libCtaApiLib.so	296828	True	6.87	6.47	
+device	com.sohu.sohuvideo.watch	armeabi-v7a	libCtaApiLib.so	280448	True	6.95	6.46	
+device	com.sohu.sohuvideo.watch	x86	libCtaApiLib.so	509864	True	6.26	6.62	
+device	com.sohu.sohuvideo.watch	x86_64	libCtaApiLib.so	519080	True	6.02	0.0	NO_SECS
+device	com.sohu.sohuvideo.watch	armeabi-v7a	libsofaplayer.so	9273476	True	6.85	6.59	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libFireEye-rqd.so	313452	True	6.52	5.33	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libFormatDetector.so	67352	True	5.73	5.01	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libMpg123.so	223200	True	6.47	6.15	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libNLog.so	74964	True	6.0	5.1	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libQmNativeDataSource.so	34528	True	5.61	5.69	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libRandomUtilJni_v7a.so	17508	True	4.77	0.0	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libaudio_common.so	67296	True	5.61	5.11	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libc++_shared.so	605452	True	6.63	5.16	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libcodec_factory.so	67296	True	5.44	5.04	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libdesdecrypt.so	18000	True	5.62	5.75	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libekey_decrypt.so	111832	True	6.17	5.23	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libextra_decoder_jni.so	63200	True	5.94	5.11	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libextra_mp4_parser.so	84220	True	6.27	5.17	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libfingerprint_jni.so	58596	True	6.37	6.85	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libloudnessInsurer.so	115928	True	5.71	5.15	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libmarsxlog.so	568020	True	7.11	5.45	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libmmkv.so	371332	True	6.81	4.99	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libostar.so	958936	True	7.17	6.99	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libpay_encrypt.so	259476	True	6.7	4.24	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libqm_native_decoder_dts.so	46820	True	5.49	5.14	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libqm_native_decoder_mp3.so	67296	True	5.36	5.13	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libqm_native_decoder_ogg.so	788220	True	4.77	3.84	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libqqmusic_decoder_jni.so	67296	True	5.11	5.09	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libtmachine.so	608032	True	6.69	5.25	
+device	com.tencent.qqmusicwatch	armeabi-v7a	libtp2p.so	2895184	True	6.81	6.23	
+device	com.tencent.taxichild	arm64-v8a	libtencentloc.so	420040	True	6.19	0.0	NO_SECS
+device	com.tencent.taxichild	armeabi-v7a	libtencentloc.so	283168	True	6.91	5.6	
+device	com.tencent.taxichild	arm64-v8a	libtxmapengine.so	10406968	True	6.33	0.0	NO_SECS
+device	com.tencent.taxichild	armeabi-v7a	libtxmapengine.so	6406188	True	7.03	5.73	
+device	com.tencent.taxichild	arm64-v8a	libtxmapvis.so	1411360	True	6.31	0.0	NO_SECS
+device	com.tencent.taxichild	armeabi-v7a	libtxmapvis.so	870192	True	6.79	5.1	
+device	com.tencent.taxichild	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.tgelec.zsxq	armeabi	libmmkv.so	5087012	True	6.13	3.93	
+device	com.tme.karaokewatch	armeabi	libFireEye-rqd.so	309352	True	6.56	5.33	
+device	com.tme.karaokewatch	armeabi	libWXVoice.so	124348	True	6.92	7.09	
+device	com.tme.karaokewatch	armeabi	libWnsLiteNetwork.so	2184872	True	6.8	5.51	
+device	com.tme.karaokewatch	armeabi	libaacEnc_v7a.so	431688	True	6.43	6.4	
+device	com.tme.karaokewatch	armeabi	libaudiobase_jni_v7a.so	432740	True	6.94	5.38	
+device	com.tme.karaokewatch	armeabi	libaudiobase_v7a.so	6074096	True	7.38	7.34	HIGH_ENT_RODATA
+device	com.tme.karaokewatch	armeabi	libbhook_fireeye.so	54956	True	6.49	5.28	
+device	com.tme.karaokewatch	armeabi	libc++_shared.so	657000	True	6.61	4.68	
+device	com.tme.karaokewatch	armeabi	libdesdecrypt.so	17528	True	4.91	4.97	
+device	com.tme.karaokewatch	armeabi	libhuawei_jni_v7a.so	353960	True	6.98	5.35	
+device	com.tme.karaokewatch	armeabi	libm4adec.so	320088	True	6.82	7.38	HIGH_ENT_RODATA
+device	com.tme.karaokewatch	armeabi	libmmkv.so	84112	True	6.58	5.65	
+device	com.tme.karaokewatch	armeabi	libmp4encode_v7a.so	1091596	True	6.36	5.4	
+device	com.tme.karaokewatch	armeabi	libnetbase.so	2313656	True	6.44	6.99	
+device	com.tme.karaokewatch	armeabi	libqmp.so	121112	True	7.01	7.97	HIGH_ENT_RODATA
+device	com.tme.karaokewatch	armeabi	libtensorflowLite.so	1878240	True	7.27	5.43	
+device	com.tme.karaokewatch	armeabi	libunifydownload.so	2457220	True	6.83	6.69	
+device	com.tme.karaokewatch	armeabi	libupload.so	505480	True	6.66	5.9	
+device	com.tme.karaokewatch	armeabi	libwatch_pinyinime.so	81976	True	6.48	5.1	
+device	com.tme.karaokewatch	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.tme.karaokewatch	armeabi	libwxvoiceembed.so	435892	True	7.05	5.6	
+device	com.topjohnwu.magisk	arm64-v8a	libbusybox.so	2107848	True	6.66	0.0	NO_SECS
+device	com.topjohnwu.magisk	armeabi-v7a	libbusybox.so	1461400	True	7.08	6.3	
+device	com.topjohnwu.magisk	x86	libbusybox.so	2230540	True	6.68	6.42	
+device	com.topjohnwu.magisk	x86_64	libbusybox.so	2263640	True	6.6	0.0	NO_SECS
+device	com.topjohnwu.magisk	armeabi-v7a	libmagisk32.so	154452	True	6.88	5.41	
+device	com.topjohnwu.magisk	x86	libmagisk32.so	243420	True	6.29	5.59	
+device	com.topjohnwu.magisk	arm64-v8a	libmagisk64.so	247168	True	5.96	0.0	NO_SECS
+device	com.topjohnwu.magisk	x86_64	libmagisk64.so	254632	True	6.07	0.0	NO_SECS
+device	com.topjohnwu.magisk	arm64-v8a	libmagiskboot.so	631848	True	6.73	0.0	NO_SECS
+device	com.topjohnwu.magisk	armeabi-v7a	libmagiskboot.so	323320	True	7.25	6.91	
+device	com.topjohnwu.magisk	x86	libmagiskboot.so	520268	True	6.66	6.95	
+device	com.topjohnwu.magisk	x86_64	libmagiskboot.so	738496	True	6.5	0.0	NO_SECS
+device	com.topjohnwu.magisk	arm64-v8a	libmagiskinit.so	479592	True	6.67	0.0	NO_SECS
+device	com.topjohnwu.magisk	armeabi-v7a	libmagiskinit.so	210128	True	7.26	7.25	
+device	com.topjohnwu.magisk	x86	libmagiskinit.so	361548	True	6.71	7.28	
+device	com.topjohnwu.magisk	x86_64	libmagiskinit.so	555552	True	6.51	0.0	NO_SECS
+device	com.topjohnwu.magisk	arm64-v8a	libmagiskpolicy.so	328240	True	6.2	0.0	NO_SECS
+device	com.topjohnwu.magisk	armeabi-v7a	libmagiskpolicy.so	218220	True	6.92	4.79	
+device	com.topjohnwu.magisk	x86	libmagiskpolicy.so	350908	True	6.41	5.22	
+device	com.topjohnwu.magisk	x86_64	libmagiskpolicy.so	364720	True	6.35	0.0	NO_SECS
+device	com.ximalayaos.wearkid	armeabi	libXYOSAPI.so	480784	True	6.59	5.37	
+device	com.ximalayaos.wearkid	armeabi	libc++_shared.so	738760	True	6.63	4.95	
+device	com.ximalayaos.wearkid	armeabi	libcrashsdk.so	499904	True	6.33	5.23	
+device	com.ximalayaos.wearkid	armeabi	libdetect.so	132168	True	5.35	5.01	
+device	com.ximalayaos.wearkid	armeabi	libencrypt.so	608016	True	6.7	4.52	
+device	com.ximalayaos.wearkid	armeabi	libhrsc.so	435684	True	7.21	6.24	
+device	com.ximalayaos.wearkid	armeabi	libmarsxlog.so	235076	True	6.72	5.3	
+device	com.ximalayaos.wearkid	armeabi	libmmkv.so	325816	True	6.54	3.92	
+device	com.ximalayaos.wearkid	armeabi	libnative-lib.so	46604	True	6.14	5.28	
+device	com.ximalayaos.wearkid	armeabi	libpl_droidsonroids_gif.so	38364	True	6.23	4.67	
+device	com.ximalayaos.wearkid	armeabi	libumeng-spy.so	444344	True	6.85	5.49	
+device	com.ximalayaos.wearkid	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.ximalayaos.wearkid	armeabi	libxmopendatacrypto.so	30200	True	6.13	5.33	
+device	com.xtc.calendar	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.calendar	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.devicemanager	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.devicemanager	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.devicemanager	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.fm.qingting	arm64-v8a	librtmp-jni.so	87824	True	5.91	0.0	NO_SECS
+device	com.xtc.fm.qingting	armeabi	librtmp-jni.so	75224	True	6.44	5.17	
+device	com.xtc.fm.qingting	armeabi-v7a	librtmp-jni.so	67036	True	6.41	5.17	
+device	com.xtc.fm.qingting	mips	librtmp-jni.so	142092	True	4.36	5.48	
+device	com.xtc.fm.qingting	mips64	librtmp-jni.so	110544	True	5.3	0.0	NO_SECS
+device	com.xtc.fm.qingting	x86	librtmp-jni.so	83360	True	6.27	5.42	
+device	com.xtc.fm.qingting	x86_64	librtmp-jni.so	92192	True	5.69	0.0	NO_SECS
+device	com.xtc.freematch	armeabi	liblibpag.so	5135356	True	7.13	6.46	
+device	com.xtc.freematch	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.freematch	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.freematch	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.funride	armeabi-v7a	libAMapSDK_MAP_v8_1_0.so	5009456	True	7.06	6.52	
+device	com.xtc.funride	armeabi-v7a	libNativeMD5.so	17904	True	5.3	0.0	
+device	com.xtc.funride	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.45	3.91	
+device	com.xtc.funride	armeabi-v7a	libXtcEffectCommonLib.so	472808	True	6.6	5.13	
+device	com.xtc.funride	armeabi-v7a	libcalorie.so	153152	True	6.57	5.45	
+device	com.xtc.funride	armeabi-v7a	libgdx-box2d.so	206080	True	6.72	5.08	
+device	com.xtc.funride	armeabi-v7a	libgdx.so	226512	True	6.53	4.55	
+device	com.xtc.funride	armeabi-v7a	libijkffmpeg.so	4403976	True	6.99	6.59	
+device	com.xtc.funride	armeabi-v7a	libijkplayer.so	260968	True	6.77	5.17	
+device	com.xtc.funride	armeabi-v7a	libijksdl.so	218836	True	6.88	5.63	
+device	com.xtc.funride	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.xtc.funride	armeabi-v7a	libride_v2.so	156424	True	6.58	5.45	
+device	com.xtc.funride	armeabi-v7a	libsqlcipher.so	2329056	True	6.74	6.83	
+device	com.xtc.funride	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.funride	armeabi-v7a	libxtcNativeVideoEditor.so	17003248	True	6.49	6.84	
+device	com.xtc.funride	armeabi-v7a	libxtcNativeVideoEditorAndroid.so	46732	True	6.0	5.28	
+device	com.xtc.funride	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+device	com.xtc.funride	armeabi-v7a	libxtc_local_db_crypto.so	140836	True	6.64	5.3	
+device	com.xtc.funride	armeabi-v7a	libyuv.so	157340	True	6.78	4.66	
+device	com.xtc.habit	armeabi	libXTCsqlcipherpwd.so	9716	True	5.73	3.91	
+device	com.xtc.habit	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.habit	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+device	com.xtc.habit	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.habit	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.habit	armeabi	libxtc_local_db_crypto.so	149028	True	6.51	5.52	
+device	com.xtc.periodhelper	arm64-v8a	libmmkv.so	371904	True	6.33	0.0	NO_SECS
+device	com.xtc.periodhelper	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.periodhelper	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.xtc.periodhelper	x86	libmmkv.so	399520	True	6.26	5.88	
+device	com.xtc.periodhelper	x86_64	libmmkv.so	413152	True	6.09	0.0	NO_SECS
+device	com.xtc.periodhelper	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.periodhelper	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+device	com.xtc.planetarydiary	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+device	com.xtc.planetarydiary	armeabi	libffavc.so	963872	True	6.36	6.02	
+device	com.xtc.planetarydiary	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.planetarydiary	armeabi	libpag.so	2274900	True	7.03	6.64	
+device	com.xtc.planetarydiary	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+device	com.xtc.planetarydiary	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.podcast	armeabi-v7a	libavcodec_neon.so	10857172	True	6.61	6.76	
+device	com.xtc.podcast	armeabi-v7a	libavdevice_neon.so	59280	True	5.81	5.34	
+device	com.xtc.podcast	armeabi-v7a	libavfilter_neon.so	2058316	True	6.04	5.94	
+device	com.xtc.podcast	armeabi-v7a	libavformat_neon.so	2701216	True	6.65	7.25	
+device	com.xtc.podcast	armeabi-v7a	libavutil_neon.so	342036	True	6.08	6.93	
+device	com.xtc.podcast	armeabi-v7a	libconscrypt_jni.so	1284028	True	6.85	6.29	
+device	com.xtc.podcast	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.xtc.podcast	armeabi-v7a	libmobileffmpeg_abidetect.so	30340	True	5.62	4.98	
+device	com.xtc.podcast	armeabi-v7a	libmobileffmpeg_armv7a_neon.so	416776	True	6.15	5.0	
+device	com.xtc.podcast	armeabi-v7a	libswresample_neon.so	223140	True	6.59	6.49	
+device	com.xtc.podcast	armeabi-v7a	libswscale_neon.so	337424	True	6.2	5.6	
+device	com.xtc.podcast	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.podcast	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+device	com.xtc.schedule	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.xtc.schedule	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.schedule	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+device	com.xtc.shakeandshake	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+device	com.xtc.shakeandshake	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.shakeandshake	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+device	com.xtc.shakeandshake	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.sportpk	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.sportpk	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.virtualself	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+device	com.xtc.virtualself	armeabi	libgdx-box2d.so	206080	True	6.72	5.08	
+device	com.xtc.virtualself	armeabi	libgdx.so	226512	True	6.53	4.55	
+device	com.xtc.virtualself	armeabi	libmmkv.so	219292	True	6.59	5.58	
+device	com.xtc.virtualself	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+device	com.xtc.virtualself	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.virtualself	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+device	com.xtc.vlog	armeabi-v7a	libMNN.so	575984	True	6.99	5.71	
+device	com.xtc.vlog	armeabi-v7a	libMNN_CL.so	386916	True	6.42	4.96	
+device	com.xtc.vlog	armeabi-v7a	libNativeMD5.so	17904	True	5.3	0.0	
+device	com.xtc.vlog	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.25	3.91	
+device	com.xtc.vlog	armeabi-v7a	libXtcEffectCommonLib.so	472808	True	6.6	5.13	
+device	com.xtc.vlog	armeabi-v7a	libc++_shared.so	587624	True	6.63	4.89	
+device	com.xtc.vlog	armeabi-v7a	libconscrypt_jni.so	1275900	True	6.85	6.2	
+device	com.xtc.vlog	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+device	com.xtc.vlog	armeabi-v7a	libffavc.so	939844	True	6.27	6.01	
+device	com.xtc.vlog	armeabi-v7a	libijkffmpeg.so	4219732	True	6.96	6.66	
+device	com.xtc.vlog	armeabi-v7a	libijkplayer.so	260968	True	6.77	5.17	
+device	com.xtc.vlog	armeabi-v7a	libijksdl.so	218836	True	6.88	5.63	
+device	com.xtc.vlog	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.xtc.vlog	armeabi-v7a	libmnnfacedetection.so	83632	True	6.75	5.88	
+device	com.xtc.vlog	armeabi-v7a	libmnnkitcore.so	3025128	True	6.91	7.52	HIGH_ENT_RODATA
+device	com.xtc.vlog	armeabi-v7a	libpag.so	2041888	True	6.98	6.6	
+device	com.xtc.vlog	armeabi-v7a	libraphael.so	157500	True	6.33	5.35	
+device	com.xtc.vlog	armeabi-v7a	libsqlcipher.so	2185932	True	6.63	6.8	
+device	com.xtc.vlog	armeabi-v7a	libtensorflowlite_gpu_jni.so	1933804	True	7.03	5.79	
+device	com.xtc.vlog	armeabi-v7a	libtensorflowlite_jni.so	2179528	True	7.15	5.95	
+device	com.xtc.vlog	armeabi-v7a	libucrash-core.so	67588	True	6.7	5.64	
+device	com.xtc.vlog	armeabi-v7a	libucrash.so	34700	True	6.47	5.17	
+device	com.xtc.vlog	armeabi-v7a	libumeng-spy.so	145120	True	6.89	5.3	
+device	com.xtc.vlog	armeabi-v7a	libumonitor.so	122584	True	6.73	5.46	
+device	com.xtc.vlog	armeabi-v7a	libxtcNativeVideoEditor.so	15016300	True	6.45	6.84	
+device	com.xtc.vlog	armeabi-v7a	libxtcNativeVideoEditorAndroid.so	42636	True	6.14	5.31	
+device	com.xtc.vlog	armeabi-v7a	libxtcNativeVideoRender.so	924004	True	6.75	5.43	
+device	com.xtc.vlog	armeabi-v7a	libxtcNativeVideoRenderAndroid.so	38488	True	5.88	5.11	
+device	com.xtc.vlog	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+device	com.xtc.vlog	armeabi-v7a	libyuv.so	157340	True	6.78	4.66	
+device	com.xtc.worldclock	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.45	3.91	
+device	com.xtc.worldclock	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.xtc.worldclock	armeabi-v7a	libsqlcipher.so	2329056	True	6.74	6.83	
+device	com.xtc.worldclock	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.xtc.worldclock	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+device	com.xtc.worldclock	armeabi-v7a	libxtc_local_db_crypto.so	140836	True	6.64	5.3	
+device	com.xtc.xtcime	armeabi-v7a	libMNN.so	1562932	True	7.13	5.62	
+device	com.xtc.xtcime	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.25	3.91	
+device	com.xtc.xtcime	armeabi-v7a	libaudio-fvad.so	11708	True	6.43	5.18	
+device	com.xtc.xtcime	armeabi-v7a	libaudio-opus.so	246968	True	7.11	7.15	
+device	com.xtc.xtcime	armeabi-v7a	libaudio-wrapper.so	111356	True	6.46	5.32	
+device	com.xtc.xtcime	armeabi-v7a	libc++_shared.so	657000	True	6.61	4.68	
+device	com.xtc.xtcime	armeabi-v7a	libconscrypt_jni.so	1284028	True	6.85	6.29	
+device	com.xtc.xtcime	armeabi-v7a	libhmacmd5.so	13996	True	5.86	5.02	
+device	com.xtc.xtcime	armeabi-v7a	libmarsxlog.so	108072	True	6.74	5.38	
+device	com.xtc.xtcime	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+device	com.xtc.xtcime	armeabi-v7a	libopus.so	386568	True	6.57	7.09	
+device	com.xtc.xtcime	armeabi-v7a	libsqlcipher.so	2185932	True	6.63	6.8	
+device	com.xtc.xtcime	armeabi-v7a	libvad_check.so	18096	True	5.55	5.05	
+device	com.xtc.xtcime	armeabi-v7a	libvolume.so	26344	True	5.46	4.92	
+device	com.xtc.xtcime	armeabi-v7a	libvopus.so	18100	True	5.5	5.01	
+device	com.xtc.xtcime	armeabi-v7a	libvsfpa.so	267728	True	6.47	7.08	
+device	com.xtc.xtcime	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+device	com.xtc.xtcime	armeabi-v7a	libxtcime.so	1544000	True	6.91	6.43	
+device	com.xueersi.abczone	arm64-v8a	libchat-native-lib.so	11313896	True	6.24	0.0	NO_SECS
+device	com.xueersi.abczone	armeabi-v7a	libchat-native-lib.so	7277376	True	6.49	5.14	
+device	com.xueersi.abczone	arm64-v8a	libeval_core.so	1964472	True	6.44	0.0	NO_SECS
+device	com.xueersi.abczone	armeabi-v7a	libeval_core.so	1110812	True	7.15	7.51	HIGH_ENT_RODATA
+device	com.xueersi.abczone	arm64-v8a	libeval_license.so	252328	True	5.74	0.0	NO_SECS
+device	com.xueersi.abczone	armeabi-v7a	libeval_license.so	133036	True	6.38	5.88	
+device	com.xueersi.abczone	arm64-v8a	libmmkv.so	483120	True	6.15	0.0	NO_SECS
+device	com.xueersi.abczone	armeabi-v7a	libmmkv.so	281168	True	6.68	6.27	
+device	com.xueersi.abczone	x86	libmmkv.so	518752	True	6.5	6.91	
+device	com.xueersi.abczone	x86_64	libmmkv.so	524312	True	6.18	0.0	NO_SECS
+device	com.xueersi.abczone	armeabi	libwebp.so	427580	True	6.47	6.66	
+device	com.xueersi.abczone	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.xueersi.abczone	arm64-v8a	libxslog.so	38552	True	5.72	0.0	NO_SECS
+device	com.xueersi.abczone	armeabi-v7a	libxslog.so	34208	True	5.98	3.93	
+device	com.xyani.museumtool	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	com.xyani.museumtool	armeabi-v7a	libanimation-decoder-gif.so	161752	True	6.56	5.27	
+device	com.xyani.museumtool	armeabi-v7a	libavif_android.so	691804	True	7.21	6.48	
+device	com.xyani.museumtool	armeabi-v7a	libmmkv.so	396028	True	6.67	4.98	
+device	com.xyani.museumtool	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.youdao.leduwatch	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+device	com.youdao.leduwatch	arm64-v8a	libxcrash.so	76152	True	6.04	0.0	NO_SECS
+device	com.youdao.leduwatch	armeabi-v7a	libxcrash.so	51044	True	6.42	5.59	
+device	com.youdao.leduwatch	arm64-v8a	libxcrash_dumper.so	113664	True	6.26	0.0	NO_SECS
+device	com.youdao.leduwatch	armeabi-v7a	libxcrash_dumper.so	75784	True	6.88	5.7	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libRSSupport.so	2184400	True	6.77	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libRSSupport.so	1783824	True	7.2	5.36	
+device	com.ytchildwatch.cnr.okii	x86	libRSSupport.so	1504188	True	6.44	5.63	
+device	com.ytchildwatch.cnr.okii	x86_64	libRSSupport.so	1475264	True	6.19	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libRendererCore.so	2611936	True	7.36	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libRendererCore.so	2267216	True	7.6	7.68	HIGH_ENT_RODATA
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libavcodec.so	1716088	True	6.62	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libavcodec.so	2007280	True	6.45	6.57	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libavfilter.so	2375536	True	5.69	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libavfilter.so	2240696	True	6.03	5.97	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libavformat.so	2960456	True	6.41	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libavformat.so	2750940	True	6.49	6.63	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libavs3dec.so	370664	True	6.94	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libavs3dec.so	251524	True	7.12	7.25	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libavutil.so	326464	True	6.04	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libavutil.so	342024	True	6.09	6.93	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libcrashsdk.so	547944	True	6.28	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi	libcrashsdk.so	415892	True	6.33	5.21	
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libcrashsdk.so	407740	True	6.34	5.21	
+device	com.ytchildwatch.cnr.okii	x86	libcrashsdk.so	497776	True	6.27	5.75	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libmmkv.so	483120	True	6.15	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libmmkv.so	281168	True	6.68	6.27	
+device	com.ytchildwatch.cnr.okii	x86	libmmkv.so	518752	True	6.51	6.91	
+device	com.ytchildwatch.cnr.okii	x86_64	libmmkv.so	524312	True	6.18	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	arm64-v8a	librsjni.so	72000	True	5.76	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	librsjni.so	59888	True	6.55	5.11	
+device	com.ytchildwatch.cnr.okii	x86	librsjni.so	57956	True	6.27	5.06	
+device	com.ytchildwatch.cnr.okii	x86_64	librsjni.so	67912	True	5.94	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	arm64-v8a	librsjni_androidx.so	62152	True	6.14	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	librsjni_androidx.so	59280	True	6.51	5.0	
+device	com.ytchildwatch.cnr.okii	x86	librsjni_androidx.so	61300	True	5.9	5.07	
+device	com.ytchildwatch.cnr.okii	x86_64	librsjni_androidx.so	66280	True	5.98	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libswresample.so	71280	True	5.81	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libswresample.so	79424	True	6.11	5.72	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libswscale.so	243376	True	6.77	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libswscale.so	312896	True	6.28	5.64	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libumeng-spy.so	239848	True	6.17	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi	libumeng-spy.so	141024	True	6.86	5.26	
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libumeng-spy.so	141024	True	6.85	5.26	
+device	com.ytchildwatch.cnr.okii	x86	libumeng-spy.so	231172	True	6.27	5.91	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libytplayer.so	416248	True	6.61	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libytplayer.so	264144	True	6.83	7.12	
+device	com.ytchildwatch.cnr.okii	arm64-v8a	libytrecord.so	215104	True	5.61	0.0	NO_SECS
+device	com.ytchildwatch.cnr.okii	armeabi-v7a	libytrecord.so	112232	True	6.27	5.37	
+device	com.yuedong.sport	armeabi-v7a	libBugly.so	153160	True	6.61	5.25	
+device	com.yuedong.sport	armeabi-v7a	libcrashsdk.so	491764	True	6.33	5.23	
+device	com.yuedong.sport	armeabi-v7a	libgenius_blur.so	13412	True	5.31	0.0	
+device	com.yuedong.sport	armeabi-v7a	libgifimage.so	165644	True	6.66	4.97	
+device	com.yuedong.sport	armeabi-v7a	libimagepipeline.so	9728	True	3.6	4.84	
+device	com.yuedong.sport	armeabi-v7a	libmmkv.so	281168	True	6.68	6.27	
+device	com.yuedong.sport	armeabi-v7a	libnative-filters.so	17884	True	5.51	4.72	
+device	com.yuedong.sport	armeabi-v7a	libnative-imagetranscoder.so	300544	True	6.96	5.72	
+device	com.yuedong.sport	armeabi-v7a	libshell-super.com.yuedong.sport.so	226672	True	6.97	5.43	PROTECT_NAME
+device	com.yuedong.sport	armeabi-v7a	libshella-4.5.4.1.so	6004	True	6.47	0.0	NO_SECS,PROTECT_NAME
+device	com.yuedong.sport	armeabi-v7a	libstatic-webp.so	411500	True	6.86	6.19	
+device	com.yuedong.sport	armeabi-v7a	libumeng-spy.so	341944	True	7.09	5.51	
+device	com.zx.kidwatch.cgm	arm64-v8a	libImSDK.so	3889864	True	6.52	0.0	NO_SECS
+device	com.zx.kidwatch.cgm	armeabi-v7a	libImSDK.so	2460200	True	7.11	5.22	
+device	com.zx.kidwatch.cgm	arm64-v8a	libandroidx.graphics.path.so	10096	True	4.69	0.0	NO_SECS
+device	com.zx.kidwatch.cgm	armeabi-v7a	libandroidx.graphics.path.so	7252	True	5.77	4.71	
+device	com.zx.kidwatch.cgm	arm64-v8a	libcxm_logan.so	60728	True	6.13	0.0	NO_SECS
+device	com.zx.kidwatch.cgm	armeabi-v7a	libcxm_logan.so	42876	True	6.69	6.25	
+device	com.zx.kidwatch.cgm	arm64-v8a	libcxm_protocol.so	1368560	True	5.77	0.0	NO_SECS
+device	com.zx.kidwatch.cgm	armeabi-v7a	libcxm_protocol.so	860228	True	6.5	5.63	
+device	com.zx.kidwatch.cgm	arm64-v8a	libsecsdk.so	396048	True	7.02	0.0	NO_SECS
+device	com.zx.kidwatch.cgm	armeabi-v7a	libsecsdk.so	273556	True	7.06	0.0	
+device	com.zx.kidwatch.cgm	arm64-v8a	libsqlcipher.so	3625392	True	6.36	0.0	NO_SECS
+device	com.zx.kidwatch.cgm	armeabi-v7a	libsqlcipher.so	2240372	True	6.68	6.16	
+device	ink.bishen.bishenwatch	arm64-v8a	libBaiduSpeechSDK.so	1134440	True	6.38	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libBaiduSpeechSDK.so	711640	True	7.19	6.76	
+device	ink.bishen.bishenwatch	arm64-v8a	libbdEASRAndroid.so	646712	True	6.42	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libbdEASRAndroid.so	424876	True	7.1	6.47	
+device	ink.bishen.bishenwatch	arm64-v8a	libbdSpilWakeup.so	1771536	True	6.44	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libbdSpilWakeup.so	1394188	True	6.8	5.26	
+device	ink.bishen.bishenwatch	arm64-v8a	libbd_easr_s1_merge_normal_20151216.dat.so	2287158	False	7.07	0.0	MODEL_DATA
+device	ink.bishen.bishenwatch	armeabi-v7a	libbd_easr_s1_merge_normal_20151216.dat.so	2287158	False	7.07	0.0	MODEL_DATA
+device	ink.bishen.bishenwatch	arm64-v8a	libcrashsdk.so	647928	True	6.27	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libcrashsdk.so	491764	True	6.32	5.23	
+device	ink.bishen.bishenwatch	arm64-v8a	libmmkv.so	716840	True	5.94	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libmmkv.so	381828	True	6.67	4.95	
+device	ink.bishen.bishenwatch	arm64-v8a	libneonui_shared.so	4414888	True	6.23	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libneonui_shared.so	3546552	True	6.58	6.69	
+device	ink.bishen.bishenwatch	arm64-v8a	libneonuijni_public.so	53568	True	5.61	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libneonuijni_public.so	43320	True	6.04	4.83	
+device	ink.bishen.bishenwatch	arm64-v8a	libumeng-spy.so	531048	True	6.61	0.0	NO_SECS
+device	ink.bishen.bishenwatch	armeabi-v7a	libumeng-spy.so	346040	True	7.09	5.5	
+device	ink.bishen.bishenwatch	arm64-v8a	libvad.dnn.so	40076	False	7.48	0.0	MODEL_DATA
+device	ink.bishen.bishenwatch	armeabi-v7a	libvad.dnn.so	40076	False	7.48	0.0	MODEL_DATA
+device	io.moreless.tide.okii	armeabi-v7a	libBugly_Native.so	182320	True	6.52	5.16	
+device	io.moreless.tide.okii	armeabi-v7a	libc++_shared.so	558988	True	6.61	5.13	
+device	io.moreless.tide.okii	armeabi-v7a	libconscrypt_jni.so	1284028	True	6.85	6.29	
+device	io.moreless.tide.okii	armeabi-v7a	libmarsxlog.so	333844	True	7.07	6.6	
+device	io.moreless.tide.okii	armeabi-v7a	libumeng-spy.so	200152	True	6.66	5.61	
+device	io.moreless.tide.okii	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+sys	XTCAlarmClock	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCAlarmClock	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCAlbum	armeabi-v7a	libBDPrecreate_V1_1.so	22252	True	5.68	5.07	
+sys	XTCAlbum	armeabi-v7a	libMGBeauty.so	403372	True	7.16	6.56	
+sys	XTCAlbum	armeabi-v7a	libMNN.so	575984	True	6.99	5.71	
+sys	XTCAlbum	armeabi-v7a	libMNN_CL.so	386916	True	6.42	4.96	
+sys	XTCAlbum	armeabi-v7a	libMegviiBeautify-jni.so	46620	True	6.22	5.09	
+sys	XTCAlbum	armeabi-v7a	libMegviiBeautifyImage.so	50736	True	6.2	5.09	
+sys	XTCAlbum	armeabi-v7a	libMegviiFacepp-0.5.2.so	317080	True	6.68	4.59	
+sys	XTCAlbum	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.25	3.91	
+sys	XTCAlbum	armeabi-v7a	libXtcEffectCommonLib.so	472808	True	6.6	5.13	
+sys	XTCAlbum	armeabi-v7a	libafterprocessing.so	480044	True	6.68	5.24	
+sys	XTCAlbum	armeabi-v7a	libavcodec.so	11214440	True	6.56	6.85	
+sys	XTCAlbum	armeabi-v7a	libavcodec_neon.so	11460304	True	6.59	6.85	
+sys	XTCAlbum	armeabi-v7a	libavdevice.so	46896	True	5.64	5.2	
+sys	XTCAlbum	armeabi-v7a	libavdevice_neon.so	46896	True	5.74	5.2	
+sys	XTCAlbum	armeabi-v7a	libavfilter.so	2298252	True	6.02	5.95	
+sys	XTCAlbum	armeabi-v7a	libavfilter_neon.so	2298252	True	6.04	5.95	
+sys	XTCAlbum	armeabi-v7a	libavformat.so	1800088	True	6.03	5.44	
+sys	XTCAlbum	armeabi-v7a	libavformat_neon.so	1800088	True	6.04	5.44	
+sys	XTCAlbum	armeabi-v7a	libavutil.so	342036	True	6.07	6.93	
+sys	XTCAlbum	armeabi-v7a	libavutil_neon.so	342036	True	6.08	6.93	
+sys	XTCAlbum	armeabi-v7a	libc++_shared.so	587624	True	6.63	4.89	
+sys	XTCAlbum	armeabi-v7a	libconscrypt_jni.so	1284028	True	6.85	6.29	
+sys	XTCAlbum	armeabi-v7a	libffavc.so	979696	True	6.38	6.31	
+sys	XTCAlbum	armeabi-v7a	libgpupixel.so	999276	True	6.9	5.42	
+sys	XTCAlbum	armeabi-v7a	libjni-bndsdk.so	7212840	True	6.77	6.54	
+sys	XTCAlbum	armeabi-v7a	libjni_gifflen.so	110204	True	6.44	5.3	
+sys	XTCAlbum	armeabi-v7a	liblowImageEnhance.so	161368	True	6.57	5.42	
+sys	XTCAlbum	armeabi-v7a	libmars-face-kit.so	1861368	True	6.98	5.66	
+sys	XTCAlbum	armeabi-v7a	libmegface_meglive.so	2967416	True	7.04	5.38	
+sys	XTCAlbum	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCAlbum	armeabi-v7a	libmnnfacedetection.so	83632	True	6.75	5.88	
+sys	XTCAlbum	armeabi-v7a	libmnnkitcore.so	3025128	True	6.91	7.52	HIGH_ENT_RODATA
+sys	XTCAlbum	armeabi-v7a	libmobileffmpeg.so	416768	True	6.15	5.0	
+sys	XTCAlbum	armeabi-v7a	libmobileffmpeg_abidetect.so	30340	True	5.57	5.0	
+sys	XTCAlbum	armeabi-v7a	libmobileffmpeg_armv7a_neon.so	416768	True	6.15	5.0	
+sys	XTCAlbum	armeabi-v7a	libpag.so	2512364	True	7.03	6.52	
+sys	XTCAlbum	armeabi-v7a	libpl_droidsonroids_gif.so	42636	True	6.23	5.13	
+sys	XTCAlbum	armeabi-v7a	libpldroid_amix.so	251428	True	5.38	5.66	
+sys	XTCAlbum	armeabi-v7a	libsqlcipher.so	2329056	True	6.74	6.83	
+sys	XTCAlbum	armeabi-v7a	libswresample.so	75236	True	6.04	5.65	
+sys	XTCAlbum	armeabi-v7a	libswresample_neon.so	75236	True	6.24	5.65	
+sys	XTCAlbum	armeabi-v7a	libswscale.so	337424	True	6.19	5.61	
+sys	XTCAlbum	armeabi-v7a	libswscale_neon.so	337424	True	6.2	5.61	
+sys	XTCAlbum	armeabi-v7a	libtensorflowlite_jni.so	2733316	True	7.21	5.46	
+sys	XTCAlbum	armeabi-v7a	libvad.dnn.so	40076	False	7.48	0.0	MODEL_DATA
+sys	XTCAlbum	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+sys	XTCAlbum	armeabi-v7a	libxtcNativeVideoEditor.so	17081072	True	6.49	6.84	
+sys	XTCAlbum	armeabi-v7a	libxtcNativeVideoEditorAndroid.so	59020	True	6.05	5.27	
+sys	XTCAlbum	armeabi-v7a	libxtcResGuard.so	22096	True	5.78	5.08	
+sys	XTCAlbum	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+sys	XTCAlbum	armeabi-v7a	libxtc_hdr.so	428128	True	6.96	5.44	
+sys	XTCAlbum	armeabi-v7a	libyuv-decoder.so	13904	True	5.82	5.0	
+sys	XTCAlbum	armeabi-v7a	libyuv.so	157340	True	6.78	4.66	
+sys	XTCAppUpdate	armeabi	libBsPatchYwl5320.so	294892	True	6.19	4.92	
+sys	XTCAppUpdate	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCAppUpdate	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCAppUpdate	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+sys	XTCAppUpdate	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCBleAddFriends	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCBleAddFriends	armeabi	libpag.so	1788120	True	6.96	6.63	
+sys	XTCBleAddFriends	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCCamera	armeabi-v7a	libBaiduSpeechSDK.so	768984	True	7.2	6.84	
+sys	XTCCamera	armeabi-v7a	libMGBeauty.so	403372	True	7.16	6.56	
+sys	XTCCamera	armeabi-v7a	libMNN.so	575984	True	6.99	5.71	
+sys	XTCCamera	armeabi-v7a	libMNN_CL.so	386916	True	6.42	4.96	
+sys	XTCCamera	armeabi-v7a	libMegviiBeautify-jni.so	46620	True	6.22	5.09	
+sys	XTCCamera	armeabi-v7a	libMegviiBeautifyImage.so	50736	True	6.2	5.09	
+sys	XTCCamera	armeabi-v7a	libMegviiFacepp-0.5.2.so	317080	True	6.68	4.59	
+sys	XTCCamera	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.25	3.91	
+sys	XTCCamera	armeabi-v7a	libXtcEffectCommonLib.so	472808	True	6.6	5.13	
+sys	XTCCamera	armeabi-v7a	libc++_shared.so	587624	True	6.63	4.89	
+sys	XTCCamera	armeabi-v7a	libconscrypt_jni.so	1275900	True	6.85	6.2	
+sys	XTCCamera	armeabi-v7a	libdoavad.so	1271472	True	7.13	5.5	
+sys	XTCCamera	armeabi-v7a	libjni_gifflen.so	113220	True	6.35	5.3	
+sys	XTCCamera	armeabi-v7a	libjni_mosaic.so	268052	True	6.78	5.61	
+sys	XTCCamera	armeabi-v7a	libjni_snapcammosaic.so	223328	True	6.86	5.73	
+sys	XTCCamera	armeabi-v7a	liblibpag.so	5447512	True	7.12	6.17	
+sys	XTCCamera	armeabi-v7a	libmegface_meglive.so	2967416	True	7.04	5.38	
+sys	XTCCamera	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCCamera	armeabi-v7a	libmnnfacedetection.so	83632	True	6.75	5.88	
+sys	XTCCamera	armeabi-v7a	libmnnkitcore.so	3025128	True	6.91	7.52	HIGH_ENT_RODATA
+sys	XTCCamera	armeabi-v7a	libpl_droidsonroids_gif.so	42636	True	6.23	5.13	
+sys	XTCCamera	armeabi-v7a	libpldroid_amix.so	251428	True	5.38	5.66	
+sys	XTCCamera	armeabi-v7a	libpldroid_shortvideo_core.so	682080	True	5.85	5.48	
+sys	XTCCamera	armeabi-v7a	libsqlcipher.so	2185932	True	6.63	6.8	
+sys	XTCCamera	armeabi-v7a	libtensorflowlite_gpu_jni.so	1933804	True	7.03	5.79	
+sys	XTCCamera	armeabi-v7a	libtensorflowlite_jni.so	2179528	True	7.15	5.95	
+sys	XTCCamera	armeabi-v7a	libvad.dnn.so	40076	False	7.48	0.0	MODEL_DATA
+sys	XTCCamera	armeabi-v7a	libxtcNativeVideoRender.so	932240	True	6.76	5.44	
+sys	XTCCamera	armeabi-v7a	libxtcNativeVideoRenderAndroid.so	38488	True	5.88	5.11	
+sys	XTCCamera	armeabi-v7a	libxtcResGuard.so	22096	True	5.78	5.08	
+sys	XTCCamera	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+sys	XTCCamera	armeabi-v7a	libyuv.so	157340	True	6.78	4.66	
+sys	XTCCardPack	armeabi	libSnbNfcRaw.so	3198252	True	6.22	5.27	
+sys	XTCCardPack	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCCardPack	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCCloudService	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCCloudService	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCCloudService	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+sys	XTCCloudService	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCDatacenter	armeabi	libBaiduMapSDK_base_v7_6_7.so	398520	True	7.31	7.8	HIGH_ENT_RODATA
+sys	XTCDatacenter	armeabi	libPlaceSemantic.so	160048	True	6.57	5.43	
+sys	XTCDatacenter	armeabi	libPlaceSemanticLoc7d.so	188860	True	6.95	7.31	HIGH_ENT_RODATA
+sys	XTCDatacenter	armeabi	libappLibWifiFinger.so	38564	True	6.34	5.04	
+sys	XTCDatacenter	armeabi	libappLibWifiFingerReBuild.so	38564	True	6.21	4.72	
+sys	XTCDatacenter	armeabi	libc++_shared.so	872436	True	6.88	6.93	
+sys	XTCDatacenter	armeabi	libdataDilution.so	38564	True	6.55	5.29	
+sys	XTCDatacenter	armeabi	libgnustl_shared.so	718696	True	6.73	5.46	
+sys	XTCDatacenter	armeabi	libindoor.so	1051108	True	6.96	5.34	
+sys	XTCDatacenter	armeabi	liblocSDK8b.so	216320	True	6.81	6.65	
+sys	XTCDatacenter	armeabi	liblocationbeaconid.so	68832	True	6.75	7.53	
+sys	XTCDatacenter	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCDatacenter	armeabi	libnoise.so	79628	True	6.57	5.19	
+sys	XTCDatacenter	armeabi	libtencentloc.so	352104	True	6.98	5.6	
+sys	XTCDatacenter	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCFunPhoto	armeabi-v7a	libMNN.so	575984	True	6.99	5.71	
+sys	XTCFunPhoto	armeabi-v7a	libMNN_CL.so	386916	True	6.42	4.96	
+sys	XTCFunPhoto	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.25	3.91	
+sys	XTCFunPhoto	armeabi-v7a	libXtcEffectCommonLib.so	472808	True	6.6	5.13	
+sys	XTCFunPhoto	armeabi-v7a	libc++_shared.so	587624	True	6.63	4.89	
+sys	XTCFunPhoto	armeabi-v7a	libconscrypt_jni.so	1284028	True	6.85	6.29	
+sys	XTCFunPhoto	armeabi-v7a	libffavc.so	939844	True	6.27	6.01	
+sys	XTCFunPhoto	armeabi-v7a	libmediapipe_tasks_vision_jni.so	8465324	True	7.16	5.88	
+sys	XTCFunPhoto	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCFunPhoto	armeabi-v7a	libmnnfacedetection.so	83632	True	6.75	5.88	
+sys	XTCFunPhoto	armeabi-v7a	libmnnkitcore.so	3025128	True	6.91	7.52	HIGH_ENT_RODATA
+sys	XTCFunPhoto	armeabi-v7a	libpag.so	2041888	True	6.98	6.6	
+sys	XTCFunPhoto	armeabi-v7a	libpl_droidsonroids_gif.so	42636	True	6.23	5.13	
+sys	XTCFunPhoto	armeabi-v7a	libsegment.so	2092548	True	7.01	5.75	
+sys	XTCFunPhoto	armeabi-v7a	libsqlcipher.so	2185932	True	6.63	6.8	
+sys	XTCFunPhoto	armeabi-v7a	libtensorflowlite_gpu_jni.so	1933804	True	7.03	5.79	
+sys	XTCFunPhoto	armeabi-v7a	libtensorflowlite_jni.so	2179528	True	7.15	5.95	
+sys	XTCFunPhoto	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+sys	XTCFunPhoto	armeabi-v7a	libxtcNativeVideoEditor.so	17076976	True	6.49	6.84	
+sys	XTCFunPhoto	armeabi-v7a	libxtcNativeVideoEditorAndroid.so	59020	True	6.05	5.27	
+sys	XTCFunPhoto	armeabi-v7a	libxtcNativeVideoRender.so	903516	True	6.77	5.43	
+sys	XTCFunPhoto	armeabi-v7a	libxtcNativeVideoRenderAndroid.so	30296	True	6.3	5.11	
+sys	XTCFunPhoto	armeabi-v7a	libxtcResGuard.so	22096	True	5.78	5.08	
+sys	XTCFunPhoto	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+sys	XTCFunPhoto	armeabi-v7a	libyuv.so	157340	True	6.78	4.66	
+sys	XTCHealthCheck	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCHealthCheck	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCHealthCheck	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCIntelligentIdentify	armeabi	libBDSpeechDecoder_V1.so	410136	True	6.74	5.57	
+sys	XTCIntelligentIdentify	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCIntelligentIdentify	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCIntelligentIdentify	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+sys	XTCIntelligentIdentify	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCLauncher	armeabi	libMNN.so	575984	True	6.99	5.71	
+sys	XTCLauncher	armeabi	libMNN_CL.so	386916	True	6.42	4.96	
+sys	XTCLauncher	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCLauncher	armeabi	libc++_shared.so	587624	True	6.63	4.89	
+sys	XTCLauncher	armeabi	libdiag.so	512860	True	5.66	4.85	
+sys	XTCLauncher	armeabi	libffavc.so	939844	True	6.27	6.01	
+sys	XTCLauncher	armeabi	libgdx-box2d.so	206080	True	6.72	5.08	
+sys	XTCLauncher	armeabi	libgdx.so	226512	True	6.53	4.55	
+sys	XTCLauncher	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCLauncher	armeabi	libmnnfacedetection.so	83632	True	6.75	5.88	
+sys	XTCLauncher	armeabi	libmnnkitcore.so	3025128	True	6.91	7.52	HIGH_ENT_RODATA
+sys	XTCLauncher	armeabi	libmt-jni.so	13768	True	4.89	4.01	
+sys	XTCLauncher	armeabi	libnvapi_xtc.so	22088	True	5.82	5.13	
+sys	XTCLauncher	armeabi	libpag.so	2041888	True	6.98	6.6	
+sys	XTCLauncher	armeabi	librubbish.so	112388	True	6.68	5.44	
+sys	XTCLauncher	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+sys	XTCLauncher	armeabi	libtime_genoff.so	119116	True	5.47	5.13	
+sys	XTCLauncher	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCLauncher	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+sys	XTCLauncher	armeabi	libxtcSecurity.so	144956	True	6.6	5.12	
+sys	XTCMessage	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCMessage	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCMessage	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+sys	XTCMessage	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCMigration	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCMigration	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCMoment	armeabi	libNativeMD5.so	17904	True	5.28	0.0	
+sys	XTCMoment	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCMoment	armeabi	libXtcEffectCommonLib.so	485096	True	6.61	5.13	
+sys	XTCMoment	armeabi	libffavc.so	939844	True	6.27	6.01	
+sys	XTCMoment	armeabi	libgdx-box2d.so	206080	True	6.72	5.08	
+sys	XTCMoment	armeabi	libgdx.so	226512	True	6.53	4.55	
+sys	XTCMoment	armeabi	libijkffmpeg.so	4219732	True	6.96	6.66	
+sys	XTCMoment	armeabi	libijkplayer.so	260968	True	6.77	5.17	
+sys	XTCMoment	armeabi	libijksdl.so	218836	True	6.88	5.63	
+sys	XTCMoment	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCMoment	armeabi	libpag.so	2041888	True	6.98	6.6	
+sys	XTCMoment	armeabi	librubbish.so	112360	True	6.62	5.28	
+sys	XTCMoment	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+sys	XTCMoment	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCMoment	armeabi	libxtcNativeVideoEditor.so	17621792	True	6.5	6.84	
+sys	XTCMoment	armeabi	libxtcNativeVideoEditorAndroid.so	210572	True	6.08	5.26	
+sys	XTCMoment	armeabi	libxtcNativeVideoRender.so	1342944	True	6.86	5.36	
+sys	XTCMoment	armeabi	libxtcNativeVideoRenderAndroid.so	54872	True	6.19	5.11	
+sys	XTCMoment	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+sys	XTCMoment	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCMoment	armeabi	libyuv.so	157340	True	6.78	4.66	
+sys	XTCMotion	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCMotion	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCMotion	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+sys	XTCMotion	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+sys	XTCMotion	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCPersonalCenter	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCPersonalCenter	armeabi	libgdx-box2d.so	206080	True	6.72	5.08	
+sys	XTCPersonalCenter	armeabi	libgdx.so	226512	True	6.53	4.55	
+sys	XTCPersonalCenter	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCPersonalCenter	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+sys	XTCPersonalCenter	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCPersonalCenter	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+sys	XTCPersonalCenter	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCPhotoLearn	armeabi-v7a	libNative.so	2663288	True	7.13	6.11	
+sys	XTCPhotoLearn	armeabi-v7a	libc++_shared.so	600840	True	6.62	5.16	
+sys	XTCPhotoLearn	arm64-v8a	libconscrypt_jni.so	2103592	True	6.28	0.0	NO_SECS
+sys	XTCPhotoLearn	armeabi-v7a	libconscrypt_jni.so	1284028	True	6.85	6.29	
+sys	XTCPhotoLearn	x86	libconscrypt_jni.so	2267028	True	6.55	6.44	
+sys	XTCPhotoLearn	x86_64	libconscrypt_jni.so	2501432	True	6.27	0.0	NO_SECS
+sys	XTCPhotoLearn	arm64-v8a	libdict-parser.so	949632	True	6.08	0.0	NO_SECS
+sys	XTCPhotoLearn	armeabi-v7a	libdict-parser.so	572320	True	6.69	6.34	
+sys	XTCPhotoLearn	armeabi-v7a	libhiai.so	50868	True	6.41	5.02	
+sys	XTCPhotoLearn	armeabi-v7a	libhiai_ir.so	563000	True	6.82	5.27	
+sys	XTCPhotoLearn	armeabi-v7a	libhiai_ir_build.so	22144	True	5.93	5.11	
+sys	XTCPhotoLearn	arm64-v8a	libmmkv.so	371904	True	6.33	0.0	NO_SECS
+sys	XTCPhotoLearn	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCPhotoLearn	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCPhotoLearn	x86	libmmkv.so	399520	True	6.26	5.88	
+sys	XTCPhotoLearn	x86_64	libmmkv.so	413152	True	6.09	0.0	NO_SECS
+sys	XTCPhotoLearn	armeabi-v7a	libpaddle_light_api_shared.so	2480340	True	7.06	5.38	
+sys	XTCPhotoLearn	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCPhotoLearn	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+sys	XTCSelfTest	armeabi-v7a	libAppMagTest.so	17960	True	5.92	5.0	
+sys	XTCSelfTest	armeabi-v7a	libc++.so	603228	True	6.67	4.58	
+sys	XTCSelfTest	armeabi-v7a	libnative-compass.so	3448	True	4.42	0.0	
+sys	XTCService	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.25	3.91	
+sys	XTCService	armeabi-v7a	libconscrypt_jni.so	1275900	True	6.85	6.2	
+sys	XTCService	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCService	armeabi-v7a	libpl_droidsonroids_gif.so	42636	True	6.23	5.13	
+sys	XTCService	armeabi-v7a	librubbish.so	108264	True	6.7	5.26	
+sys	XTCService	armeabi-v7a	libsqlcipher.so	2185932	True	6.63	6.8	
+sys	XTCService	armeabi-v7a	libtensorflowlite_gpu_jni.so	1741056	True	7.0	5.79	
+sys	XTCService	armeabi-v7a	libtensorflowlite_jni.so	1908492	True	7.17	6.02	
+sys	XTCService	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+sys	XTCSetting	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCSetting	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCSport	armeabi-v7a	libAMapSDK_MAP_v8_1_0.so	5009456	True	7.06	6.52	
+sys	XTCSport	armeabi-v7a	libNativeMD5.so	17904	True	5.3	0.0	
+sys	XTCSport	armeabi-v7a	libXtcEffectCommonLib.so	473260	True	6.56	5.14	
+sys	XTCSport	armeabi-v7a	libbadminton_v2.so	189852	True	6.7	5.42	
+sys	XTCSport	armeabi-v7a	libbasketball.so	187356	True	6.74	5.98	
+sys	XTCSport	armeabi-v7a	libcalorie.so	181776	True	6.7	5.36	
+sys	XTCSport	armeabi-v7a	libclimb.so	183780	True	6.7	5.37	
+sys	XTCSport	armeabi-v7a	libffavc.so	939844	True	6.27	6.01	
+sys	XTCSport	armeabi-v7a	libgdx-box2d.so	206080	True	6.72	5.08	
+sys	XTCSport	armeabi-v7a	libgdx.so	226512	True	6.53	4.55	
+sys	XTCSport	armeabi-v7a	libgps-distance.so	180276	True	6.7	5.36	
+sys	XTCSport	armeabi-v7a	libijkffmpeg.so	4219732	True	6.96	6.66	
+sys	XTCSport	armeabi-v7a	libijkplayer.so	260968	True	6.77	5.17	
+sys	XTCSport	armeabi-v7a	libijksdl.so	218836	True	6.88	5.63	
+sys	XTCSport	armeabi-v7a	libimage_processing_util_jni.so	20368	True	6.56	4.2	
+sys	XTCSport	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCSport	armeabi-v7a	libopen_swimming.so	198924	True	6.77	6.49	
+sys	XTCSport	armeabi-v7a	libpag.so	1661128	True	6.98	6.71	
+sys	XTCSport	armeabi-v7a	libride_v2.so	184216	True	6.7	5.37	
+sys	XTCSport	armeabi-v7a	librun_nd03_outdoor.so	199164	True	6.75	5.79	
+sys	XTCSport	armeabi-v7a	libsitup.so	181456	True	6.7	5.39	
+sys	XTCSport	armeabi-v7a	libskate.so	181548	True	6.7	5.36	
+sys	XTCSport	armeabi-v7a	libskiing.so	183256	True	6.7	5.36	
+sys	XTCSport	armeabi-v7a	libskiing_indoor.so	199252	True	6.69	5.36	
+sys	XTCSport	armeabi-v7a	libskipping-3axis.so	182840	True	6.71	5.39	
+sys	XTCSport	armeabi-v7a	libskipping.so	182116	True	6.7	5.39	
+sys	XTCSport	armeabi-v7a	libswimming.so	199284	True	6.77	6.49	
+sys	XTCSport	armeabi-v7a	libtable-tennis.so	189388	True	6.76	6.33	
+sys	XTCSport	armeabi-v7a	libtennis.so	189352	True	6.69	5.44	
+sys	XTCSport	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+sys	XTCSport	armeabi-v7a	libxtcNativeVideoEditor.so	15004012	True	6.46	6.84	
+sys	XTCSport	armeabi-v7a	libxtcNativeVideoEditorAndroid.so	42636	True	5.98	5.29	
+sys	XTCSport	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+sys	XTCSport	armeabi-v7a	libxtc_golf.so	184520	True	6.71	5.36	
+sys	XTCSport	armeabi-v7a	libxtc_rock_climb.so	180812	True	6.7	5.36	
+sys	XTCSport	armeabi-v7a	libxtc_run_walk.so	213508	True	6.79	5.79	
+sys	XTCSport	armeabi-v7a	libyuv.so	157340	True	6.78	4.66	
+sys	XTCSystemUI	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCSystemUI	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCSystemUpdate	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCSystemUpdate	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCTheme	armeabi	libXTCsqlcipherpwd.so	9716	True	5.73	3.91	
+sys	XTCTheme	armeabi	libXTCsqlcipherpwd2.so	9668	True	5.5	0.0	
+sys	XTCTheme	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCTheme	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+sys	XTCTheme	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCTheme	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+sys	XTCTheme	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCTimeManager	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCTimeManager	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCTimeMemory	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCTimeMemory	armeabi	libmp3lame.so	156904	True	6.7	5.53	
+sys	XTCTimeMemory	armeabi	libopusTool.so	269384	True	7.07	7.08	
+sys	XTCTimeMemory	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCTimeMemory	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCVAssistant	armeabi-v7a	libAmr_nb.so	124500	True	6.79	6.97	
+sys	XTCVAssistant	armeabi-v7a	libXTCsqlcipherpwd.so	9716	True	5.25	3.91	
+sys	XTCVAssistant	armeabi-v7a	libamr-codec.so	124084	True	6.91	7.03	
+sys	XTCVAssistant	armeabi-v7a	libaudio-fvad.so	11708	True	6.43	5.18	
+sys	XTCVAssistant	armeabi-v7a	libaudio-opus.so	246968	True	7.11	7.15	
+sys	XTCVAssistant	armeabi-v7a	libaudio-wrapper.so	111356	True	6.46	5.32	
+sys	XTCVAssistant	armeabi-v7a	libc++_shared.so	657000	True	6.61	4.68	
+sys	XTCVAssistant	armeabi-v7a	libconscrypt_jni.so	1284028	True	6.85	6.29	
+sys	XTCVAssistant	armeabi-v7a	libffavc.so	979696	True	6.38	6.31	
+sys	XTCVAssistant	armeabi-v7a	libhmacmd5.so	13996	True	5.86	5.02	
+sys	XTCVAssistant	armeabi-v7a	libmarsxlog.so	108072	True	6.74	5.38	
+sys	XTCVAssistant	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCVAssistant	armeabi-v7a	libmp3lame.so	255512	True	6.1	5.54	
+sys	XTCVAssistant	armeabi-v7a	libopus.so	386568	True	6.57	7.09	
+sys	XTCVAssistant	armeabi-v7a	libopusTool.so	273336	True	7.03	7.07	
+sys	XTCVAssistant	armeabi-v7a	libpag.so	2294208	True	7.03	6.6	
+sys	XTCVAssistant	armeabi-v7a	libsoundtouch.so	312700	True	6.72	4.62	
+sys	XTCVAssistant	armeabi-v7a	libsqlcipher.so	2185932	True	6.63	6.8	
+sys	XTCVAssistant	armeabi-v7a	libvad_check.so	18096	True	5.55	5.05	
+sys	XTCVAssistant	armeabi-v7a	libvolume.so	26344	True	5.46	4.92	
+sys	XTCVAssistant	armeabi-v7a	libvopus.so	18100	True	5.5	5.01	
+sys	XTCVAssistant	armeabi-v7a	libvsfpa.so	267728	True	6.47	7.08	
+sys	XTCVAssistant	armeabi-v7a	libwebp.so	427580	True	6.47	6.66	
+sys	XTCVAssistant	armeabi-v7a	libxtcSecurity.so	104060	True	6.33	5.33	
+sys	XTCVideoChat	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCVideoChat	armeabi	libagora-fdkaac.so	468444	True	7.05	6.55	
+sys	XTCVideoChat	armeabi	libagora-ffmpeg.so	800084	True	6.89	6.0	
+sys	XTCVideoChat	armeabi	libagora-rtc-sdk.so	11594308	True	7.2	6.31	
+sys	XTCVideoChat	armeabi	libagora-soundtouch.so	87208	True	6.02	5.23	
+sys	XTCVideoChat	armeabi	libagora_audio_beauty_extension.so	1694568	True	5.5	7.65	HIGH_ENT_RODATA
+sys	XTCVideoChat	armeabi	libagora_dav1d.so	887652	True	6.79	6.5	
+sys	XTCVideoChat	armeabi	libagora_drm_loader_extension.so	99652	True	6.1	5.26	
+sys	XTCVideoChat	armeabi	libagora_udrm3_extension.so	0	False	0.0	0.0	EMPTY
+sys	XTCVideoChat	armeabi	libaosl.so	346892	True	6.76	5.42	
+sys	XTCVideoChat	armeabi	libdiag.so	512860	True	5.66	4.85	
+sys	XTCVideoChat	armeabi	libliteavsdk.so	5000872	True	7.19	6.45	
+sys	XTCVideoChat	armeabi	liblog.so	283016	True	5.46	5.06	
+sys	XTCVideoChat	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCVideoChat	armeabi	libmt-jni.so	13768	True	4.89	4.01	
+sys	XTCVideoChat	armeabi	libnrtc_engine.so	3987644	True	6.78	6.43	
+sys	XTCVideoChat	armeabi	libnrtc_network.so	2267040	True	6.74	5.32	
+sys	XTCVideoChat	armeabi	libnvapi_xtc.so	22088	True	5.82	5.13	
+sys	XTCVideoChat	armeabi	libsqlcipher.so	2394580	True	6.59	6.83	
+sys	XTCVideoChat	armeabi	libtime_genoff.so	119116	True	5.47	5.13	
+sys	XTCVideoChat	armeabi	libtraeimp-rtmp.so	1757524	True	7.21	7.26	
+sys	XTCVideoChat	armeabi	libtxffmpeg.so	1627828	True	7.02	6.5	
+sys	XTCVideoChat	armeabi	libtxsoundtouch.so	121276	True	6.34	5.25	
+sys	XTCVideoChat	armeabi	libutils.so	99928	True	6.61	5.18	
+sys	XTCVideoChat	armeabi	libvideo_dec.so	1076396	True	7.06	6.94	
+sys	XTCVideoChat	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCVideoChat	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCVideoChat	armeabi	libyuv.so	645792	True	6.17	5.62	
+sys	XTCVideoChat	armeabi	libyuvutil.so	616764	True	6.16	5.61	
+sys	XTCWeather	armeabi-v7a	libBaiduMapSDK_base_v7_6_4.so	375920	True	7.26	7.8	HIGH_ENT_RODATA
+sys	XTCWeather	armeabi-v7a	libBaiduMapSDK_map_v7_6_4.so	6835620	True	7.03	6.12	
+sys	XTCWeather	armeabi-v7a	libc++_shared.so	600840	True	6.62	5.16	
+sys	XTCWeather	armeabi-v7a	liblocSDK8b.so	223576	True	6.79	6.53	
+sys	XTCWeather	armeabi-v7a	libmmkv.so	211100	True	6.69	5.51	
+sys	XTCWeather	armeabi-v7a	libtiny_magic.so	54980	True	6.28	6.3	
+sys	XTCWeather	armeabi-v7a	libxtcSecurity.so	104060	True	6.16	5.33	
+sys	XTCWeichat	armeabi	libAmr_nb.so	124500	True	6.79	6.97	
+sys	XTCWeichat	armeabi	libBaiduMapSDK_base_v7_4_2.so	386804	True	7.31	7.77	HIGH_ENT_RODATA
+sys	XTCWeichat	armeabi	libBaiduMapSDK_map_v7_4_2.so	3704196	True	7.13	6.28	
+sys	XTCWeichat	armeabi	libBaiduSpeechSDK.so	740304	True	7.06	6.78	
+sys	XTCWeichat	armeabi	libNativeMD5.so	17904	True	5.28	0.0	
+sys	XTCWeichat	armeabi	libXTCsqlcipherpwd.so	9668	True	5.5	0.0	
+sys	XTCWeichat	armeabi	libXtcEffectCommonLib.so	485096	True	6.61	5.13	
+sys	XTCWeichat	armeabi	libamr-codec.so	124084	True	6.91	7.03	
+sys	XTCWeichat	armeabi	libbdEASRAndroid.so	433068	True	7.1	6.47	
+sys	XTCWeichat	armeabi	libbdSpilWakeup.so	1328644	True	6.75	5.26	
+sys	XTCWeichat	armeabi	libbd_easr_s1_merge_normal_20151216.dat.so	2287158	False	7.07	0.0	MODEL_DATA
+sys	XTCWeichat	armeabi	libc++_shared.so	657000	True	6.61	4.68	
+sys	XTCWeichat	armeabi	libffavc.so	939844	True	6.27	6.01	
+sys	XTCWeichat	armeabi	libgdx-box2d.so	206080	True	6.72	5.08	
+sys	XTCWeichat	armeabi	libgdx.so	226512	True	6.53	4.55	
+sys	XTCWeichat	armeabi	libgnustl_shared.so	735072	True	6.7	5.53	
+sys	XTCWeichat	armeabi	libhmacmd5.so	13996	True	5.86	5.02	
+sys	XTCWeichat	armeabi	libijkffmpeg.so	4219732	True	6.96	6.66	
+sys	XTCWeichat	armeabi	libijkplayer.so	260968	True	6.77	5.17	
+sys	XTCWeichat	armeabi	libijksdl.so	218836	True	6.88	5.63	
+sys	XTCWeichat	armeabi	liblocSDK8a.so	38808	True	6.31	7.53	
+sys	XTCWeichat	armeabi	libmarsxlog.so	108072	True	6.74	5.38	
+sys	XTCWeichat	armeabi	libmmkv.so	219292	True	6.59	5.58	
+sys	XTCWeichat	armeabi	libmp3lame.so	255512	True	6.1	5.54	
+sys	XTCWeichat	armeabi	libopus.so	386568	True	6.57	7.09	
+sys	XTCWeichat	armeabi	libopusTool.so	273336	True	7.03	7.07	
+sys	XTCWeichat	armeabi	libpag.so	2041888	True	6.98	6.6	
+sys	XTCWeichat	armeabi	librubbish.so	112360	True	6.62	5.28	
+sys	XTCWeichat	armeabi	libsoundtouch.so	312700	True	6.72	4.62	
+sys	XTCWeichat	armeabi	libsqlcipher.so	2185892	True	6.67	6.8	
+sys	XTCWeichat	armeabi	libvad.dnn.so	40076	False	7.48	0.0	MODEL_DATA
+sys	XTCWeichat	armeabi	libvad_check.so	18096	True	5.55	5.05	
+sys	XTCWeichat	armeabi	libvolume.so	26344	True	5.46	4.92	
+sys	XTCWeichat	armeabi	libvopus.so	18100	True	5.5	5.01	
+sys	XTCWeichat	armeabi	libvsfpa.so	267728	True	6.47	7.08	
+sys	XTCWeichat	armeabi	libwebp.so	427580	True	6.47	6.66	
+sys	XTCWeichat	armeabi	libxtcNativeVideoEditor.so	17621792	True	6.5	6.84	
+sys	XTCWeichat	armeabi	libxtcNativeVideoEditorAndroid.so	210572	True	6.08	5.26	
+sys	XTCWeichat	armeabi	libxtcNativeVideoRender.so	1342944	True	6.86	5.36	
+sys	XTCWeichat	armeabi	libxtcNativeVideoRenderAndroid.so	54872	True	6.19	5.11	
+sys	XTCWeichat	armeabi	libxtcResGuard.so	17944	True	5.93	4.82	
+sys	XTCWeichat	armeabi	libxtcSecurity.so	144956	True	6.61	5.12	
+sys	XTCWeichat	armeabi	libyuv.so	157340	True	6.78	4.66	
